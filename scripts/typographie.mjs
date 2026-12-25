@@ -19,7 +19,7 @@
 import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
-const racine = new URL('..', import.meta.url).pathname;
+const racine = decodeURIComponent(new URL('..', import.meta.url).pathname);
 const sortie = join(racine, 'out');
 
 const INSECABLE = ' ';

@@ -51,6 +51,7 @@ const SECRETS = [
   'Message de test automatise',
   '06 11 22 33 44',
   'contact@nadirbensalah.com',
+  'contact@nadirbensalah.fr',
   '06 10 35 42 59',
 ];
 

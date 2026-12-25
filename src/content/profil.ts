@@ -10,12 +10,12 @@
 export const profil = {
   nom: 'Nadir Ben Salah',
   /** Le titre exact du profil LinkedIn : les deux doivent rester identiques. */
-  titre: 'Lead React Native Developer · Product Engineer',
+  titre: 'Chef de projet informatique · Product Engineer',
   ville: 'Amiens',
   region: 'Hauts-de-France',
   pays: 'France',
   enseigne: 'Capmedia Digital',
-  email: 'contact@nadirbensalah.com',
+  email: 'contact@nadirbensalah.fr',
   telephone: '+33 6 10 35 42 59',
   telephoneLien: 'tel:+33610354259',
   whatsapp: 'https://wa.me/33610354259',
@@ -29,9 +29,9 @@ export const profil = {
 
 export const disponibilite = {
   /** Ce qui est ouvert, sans hiérarchie implicite. */
-  ouvertA: ['CDI', 'Mission freelance', 'Remote ou déplacements'],
+  ouvertA: ['CDI', 'Mission longue durée', 'Présentiel, hybride ou télétravail'],
   distanceParis: 'à 1 h 20 de Paris',
-  mobilite: 'Amiens, à 1 h 20 de Paris. Remote ou déplacements.',
+  mobilite: 'Amiens, à 1 h 20 de Paris. Présentiel, hybride ou télétravail.',
   delaiReponse: '24 h',
 } as const;
 
@@ -47,18 +47,19 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
-    poste: 'Développeur React Native & Product Engineer · indépendant',
+    poste: 'Chef de projet informatique & Product Engineer · indépendant',
     entreprise: 'Capmedia Digital',
     debut: 'Juillet 2024',
     fin: 'Aujourd’hui',
     courant: true,
     faits: [
       'Entreprise individuelle en France, doublée d’une SUARL en Tunisie. Créée en juillet 2024, pendant mes derniers mois chez Decayeux, et devenue mon activité principale à mon départ en octobre.',
-      'Conception et développement d’applications mobiles en React Native et TypeScript, de l’idée à la publication sur les stores.',
-      'Applications publiées sur l’App Store, conçues et développées de l’idée à la mise en vente.',
-      'Développement de plateformes web, de solutions SaaS et d’applications métier sur mesure.',
-      'Création d’API REST et de services backend avec Node.js, Firebase et Supabase.',
-      'Prise en charge complète du cycle : cadrage, architecture, développement, tests, revue Apple, mise en production et maintenance.',
+      'Pilotage de ForgeMe depuis 2025, une application de productivité sur iOS, Android et le web. Je suis l’interlocuteur direct du dirigeant sur les sujets techniques, fonctionnels et stratégiques.',
+      'Recueil des besoins, spécifications, chiffrage, planification, arbitrages budgétaires, coordination des intervenants et suivi des livraisons.',
+      'Architecture logicielle et cloud, conception UX/UI, développement mobile, web et backend.',
+      'Déploiement, supervision et gestion des incidents en production. Abonnements et paiements avec Stripe et RevenueCat.',
+      'Conception de Capmedia Hub, la plateforme où mes clients suivent leurs demandes, les anomalies, les livraisons et les résultats des tests.',
+      'Huit applications mobiles conçues et publiées, dont deux entièrement en Swift.',
       'Développement propulsé par l’IA : des agents (Claude Code, Codex) interviennent sur l’implémentation, l’analyse, les tests et la documentation, dans un périmètre que je définis. Je relis et je valide chaque livraison.',
     ],
   },
@@ -135,6 +136,20 @@ export type GroupeCompetences = {
 
 export const competences: GroupeCompetences[] = [
   {
+    titre: 'Pilotage de projet',
+    ceQueCaPermet:
+      'Transformer un besoin en périmètre clair, chiffré et planifié, puis tenir ce cadre jusqu’à la mise en production.',
+    outils: [
+      'Recueil des besoins',
+      'Spécifications',
+      'Chiffrage',
+      'Planification',
+      'Arbitrages budgétaires',
+      'Coordination',
+      'Suivi des livraisons',
+    ],
+  },
+  {
     titre: 'Mobile',
     ceQueCaPermet:
       'Construire une application iOS et Android depuis une seule base de code, et descendre en natif quand le framework ne suffit plus.',
@@ -147,6 +162,7 @@ export const competences: GroupeCompetences[] = [
       'ActivityKit',
       'App Intents',
       'WidgetKit',
+      'Apple Watch',
     ],
   },
   {
@@ -167,21 +183,23 @@ export const competences: GroupeCompetences[] = [
       'Cloud Functions',
       'Supabase',
       'PostgreSQL',
-      'MongoDB',
+      'Cloudflare',
       'API REST',
     ],
   },
   {
-    titre: 'Livraison',
+    titre: 'Qualité & production',
     ceQueCaPermet:
-      'Amener le produit jusqu’aux utilisateurs : signature, revue Apple, publication, mises à jour et suivi après la mise en ligne.',
-    outils: ['App Store Connect', 'Google Play Console', 'CI/CD', 'GitHub Actions', 'Monitoring'],
-  },
-  {
-    titre: 'Qualité',
-    ceQueCaPermet:
-      'Prouver qu’une version fonctionne avant qu’un utilisateur ne la touche : tests automatiques, parcours complets, vrais téléphones.',
-    outils: ['Jest', 'Playwright', 'Maestro', 'XCTest', 'Revue de code'],
+      'Prouver qu’une version fonctionne avant qu’un utilisateur ne la touche, la publier, puis surveiller ce qui se passe une fois en ligne.',
+    outils: [
+      'Jest',
+      'Playwright',
+      'Maestro',
+      'Sentry',
+      'CI/CD',
+      'App Store Connect',
+      'Google Play Console',
+    ],
   },
   {
     titre: 'Développement propulsé par l’IA',
@@ -197,6 +215,11 @@ export const competences: GroupeCompetences[] = [
  */
 export const preuves = [
   {
+    titre: 'Je pilote, et je sais construire',
+    texte:
+      'Besoins, spécifications, chiffrage, planning, budget, livraisons. Comme je développe aussi, je sais ce que coûte une demande avant de la promettre.',
+  },
+  {
     titre: 'Je vais jusqu’à la mise en ligne',
     texte:
       'Mes applications sont passées par la revue Apple et sont téléchargeables aujourd’hui. Ce n’est pas un dépôt Git : c’est un produit que n’importe qui peut installer.',
@@ -211,9 +234,26 @@ export const preuves = [
     texte:
       'Une application de vol qui ne passe aucun appel réseau. Un horodateur en 3,3 Mo. Un carnet de santé vérifiable en mode avion. La contrainte est décidée avant la première ligne de code.',
   },
-  {
-    titre: 'Je prends le produit, pas seulement le ticket',
-    texte:
-      'Cadrage, arbitrages, architecture, interface, backend, publication, puis les mises à jour. Sur mes propres applications, il n’y a personne d’autre pour le faire.',
-  },
 ];
+
+/**
+ * L'exemple concret du profil LinkedIn : ForgeMe. Deux colonnes, ce qui se
+ * pilote et ce qui se construit. Les chiffres de tests viennent des bancs du
+ * projet (décembre 2026).
+ */
+export const exempleForgeMe = {
+  piloter: [
+    'Recueil des besoins et rédaction des spécifications',
+    'Chiffrage, planification et arbitrages budgétaires',
+    'Coordination des intervenants et suivi des livraisons',
+    'Analyse de l’acquisition, de la conversion et de la rétention',
+  ],
+  construire: [
+    'Architecture logicielle et cloud',
+    'Conception UX/UI et développement iOS, Android et web',
+    'Abonnements et paiements avec Stripe et RevenueCat',
+    'Déploiement, supervision et gestion des incidents en production',
+  ],
+  tests:
+    'La campagne de tests couvre 48 familles fonctionnelles, 216 scénarios et plus de 2 500 tests automatisés, complétés par des tests avec de vrais utilisateurs.',
+} as const;

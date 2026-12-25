@@ -83,7 +83,7 @@ export default function Pied() {
               {profil.nom}
             </div>
             <p className="t-petit t-2" style={{ maxWidth: 260 }}>
-              Lead React Native Developer & Product Engineer à {profil.ville}. iOS, Android et web.
+              Chef de projet informatique & Product Engineer à {profil.ville}. Web, iOS et Android.
             </p>
             <div style={{ display: 'flex', gap: 'var(--e-3)', marginTop: 'var(--e-4)' }}>
               <a

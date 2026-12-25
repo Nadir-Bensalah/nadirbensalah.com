@@ -12,7 +12,7 @@ import LienEvitement from '@/components/LienEvitement';
 export const metadata: Metadata = {
   title: 'Qui je suis',
   description:
-    'Lead React Native Developer et Product Engineer à Amiens. Le parcours, la façon de travailler, et ce qu’une année à publier mes propres applications m’a appris.',
+    'Chef de projet informatique et Product Engineer à Amiens. Le parcours, la façon de travailler, et ce qu’une année à publier mes propres applications m’a appris.',
   alternates: alternatives('/a-propos'),
   openGraph: {
     title: 'Qui je suis · Nadir Ben Salah',
@@ -57,8 +57,8 @@ export default function APropos() {
           <div className="sections">
             <section className="article-corps">
               <p style={{ fontSize: 19 }}>
-                Je m’appelle Nadir Ben Salah. Je développe des applications mobiles et des
-                plateformes web depuis Amiens, et j’exerce sous l’enseigne {profil.enseigne}.
+                Je m’appelle Nadir Ben Salah. Je pilote et je construis des applications mobiles et
+                des plateformes web depuis Amiens, sous l’enseigne {profil.enseigne}.
               </p>
 
               <h2>Ce qu’une année à publier m’a appris</h2>
@@ -86,6 +86,13 @@ export default function APropos() {
               </p>
 
               <h2>Ce que je fais, concrètement</h2>
+              <p>
+                Je prends un projet au moment du besoin et je le mène jusqu’à la production :
+                spécifications, chiffrage, planning, budget, livraisons, puis suivi une fois en
+                ligne. C’est mon rôle sur ForgeMe depuis 2025, en lien direct avec le dirigeant.
+                J’interviens aussi comme jury professionnel pour deux titres du développement web et
+                mobile.
+              </p>
               <p>
                 React Native et TypeScript pour le tronc commun, Swift ou Kotlin pour tout ce que le
                 framework ne sait pas faire : widgets, Live Activities, App Intents, Apple Watch,
@@ -116,9 +123,9 @@ export default function APropos() {
 
               <h2>Où j’en suis</h2>
               <p>
-                Je suis indépendant aujourd’hui, et ouvert à un CDI ou à une mission freelance. Je
-                suis basé à {profil.ville}, {disponibilite.distanceParis}, en remote ou en
-                déplacement.
+                Je suis indépendant aujourd’hui, et ouvert à un CDI ou à une mission longue durée.
+                Je suis basé à {profil.ville}, {disponibilite.distanceParis}, en présentiel, en
+                hybride ou en télétravail.
               </p>
             </section>
 

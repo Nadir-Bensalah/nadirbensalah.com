@@ -12,12 +12,12 @@ import { alternatives } from '@/lib/langues';
 import LienEvitement from '@/components/LienEvitement';
 
 export const metadata: Metadata = {
-  title: 'Lead React Native Developer Who Writes the Swift Too',
+  title: 'React Native Developer Who Writes the Swift Too',
   description:
     'Live Activities, App Intents, widgets and Watch apps added to React Native projects. Eight apps on the App Store. Remote from France, UK hours.',
   alternates: alternatives('/en'),
   openGraph: {
-    title: 'Lead React Native Developer who writes the Swift too',
+    title: 'React Native Developer who writes the Swift too',
     description:
       'Native iOS features in React Native apps: Live Activities, App Intents, widgets, Watch. Shipped in production.',
     url: '/en',
@@ -48,6 +48,7 @@ export default function EnHome() {
         address: { '@type': 'PostalAddress', addressLocality: 'Amiens', addressCountry: 'FR' },
         sameAs: [profileEn.linkedin, profileEn.github, 'https://capmedia.app'],
         knowsAbout: [
+          'IT project management',
           'React Native',
           'Swift',
           'ActivityKit',

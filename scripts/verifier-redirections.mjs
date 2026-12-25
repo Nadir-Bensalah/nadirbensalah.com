@@ -16,7 +16,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const racine = new URL('..', import.meta.url).pathname;
+const racine = decodeURIComponent(new URL('..', import.meta.url).pathname);
 const htaccess = readFileSync(join(racine, 'public', '.htaccess'), 'utf8');
 const sortie = join(racine, 'out');
 

@@ -51,11 +51,11 @@ const inter = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Nadir Ben Salah · Lead React Native Developer & Product Engineer · Amiens',
+    default: 'Nadir Ben Salah · Chef de projet informatique · Amiens',
     template: '%s · Nadir Ben Salah',
   },
   description:
-    'Lead React Native Developer et Product Engineer à Amiens. Produits iOS, Android et web livrés de bout en bout, de la définition du besoin à la mise en production. Huit applications publiées sur l’App Store.',
+    'Chef de projet informatique et Product Engineer à Amiens. Applications web, iOS et Android pilotées du besoin à la production. Huit applications publiées.',
   applicationName: profil.nom,
   authors: [{ name: profil.nom, url: siteUrl }],
   creator: profil.nom,
@@ -83,8 +83,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Nadir Ben Salah · Lead React Native Developer & Product Engineer',
-    description: 'Applications iOS et Android conçues, développées et publiées de bout en bout.',
+    title: 'Nadir Ben Salah · Chef de projet informatique & Product Engineer',
+    description:
+      'Pilotage et réalisation d’applications web, iOS et Android, du besoin à la production.',
     images: ['/assets/images/og.png'],
   },
   robots: {

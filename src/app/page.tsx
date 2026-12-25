@@ -7,6 +7,7 @@ import Apparait from '@/components/Apparait';
 import IntroHeros from '@/components/IntroHeros';
 import RangeeApps from '@/components/RangeeApps';
 import CarteApp from '@/components/CarteApp';
+import ExempleForgeMe from '@/components/ExempleForgeMe';
 import SelecteurIntention from '@/components/SelecteurIntention';
 import BarreCollante from '@/components/BarreCollante';
 import { apps } from '@/content/apps';
@@ -15,14 +16,14 @@ import { alternatives } from '@/lib/langues';
 import LienEvitement from '@/components/LienEvitement';
 
 export const metadata: Metadata = {
-  title: 'Nadir Ben Salah · Lead React Native Developer & Product Engineer · Amiens',
+  title: 'Nadir Ben Salah · Chef de projet informatique · Amiens',
   description:
-    'Lead React Native Developer et Product Engineer à Amiens. Produits iOS, Android et web livrés de bout en bout, de la définition du besoin à la mise en production. Huit applications publiées sur l’App Store.',
+    'Chef de projet informatique et Product Engineer à Amiens. Applications web, iOS et Android pilotées du besoin à la production. Huit applications publiées.',
   alternates: alternatives('/'),
   openGraph: {
-    title: 'Nadir Ben Salah · Lead React Native Developer & Product Engineer',
+    title: 'Nadir Ben Salah · Chef de projet informatique & Product Engineer',
     description:
-      'Applications iOS et Android conçues, développées et publiées de bout en bout. React Native, TypeScript, Swift.',
+      'Pilotage technique et fonctionnel d’applications web, iOS et Android, du besoin à la production.',
     url: '/',
     images: ['/assets/images/og.png'],
     type: 'profile',
@@ -78,6 +79,8 @@ export default function Accueil() {
         },
         sameAs: [profil.linkedin, profil.github, profil.capmedia],
         knowsAbout: [
+          'Gestion de projet informatique',
+          'Architecture logicielle',
           'React Native',
           'TypeScript',
           'React',
@@ -105,7 +108,7 @@ export default function Accueil() {
       '@type': 'WebSite',
       '@id': `${profil.site}/#site`,
       url: profil.site,
-      name: `${profil.nom} · Lead React Native Developer`,
+      name: `${profil.nom} · Chef de projet informatique`,
       inLanguage: 'fr-FR',
       publisher: { '@id': `${profil.site}/#personne` },
     },
@@ -151,8 +154,11 @@ export default function Accueil() {
                 </div>
 
                 <div data-intro>
-                  <h1 className="t-display" style={{ marginTop: 'var(--e-4)' }}>
-                    Lead React&nbsp;Native Developer
+                  <h1
+                    className="t-display"
+                    style={{ marginTop: 'var(--e-4)', fontSize: 'clamp(36px, 5vw, 58px)' }}
+                  >
+                    Chef de projet informatique
                     <br />& Product&nbsp;Engineer.
                   </h1>
                 </div>
@@ -162,10 +168,10 @@ export default function Accueil() {
                     className="t-lead"
                     style={{ marginTop: 'var(--e-5)', maxWidth: 620, marginInline: 'auto' }}
                   >
-                    Je conçois et je livre des produits iOS, Android et web de bout en bout, du
-                    besoin jusqu’à la mise en production. J’intègre des agents IA à mon
-                    développement, sous ma supervision. Les huit applications présentées ici sont
-                    installables aujourd’hui.
+                    Je pilote des applications web, iOS et Android, du recueil des besoins jusqu’à
+                    la production, et je sais les construire. Des agents IA accélèrent mon travail,
+                    sous ma supervision. Les huit applications présentées ici sont installables
+                    aujourd’hui.
                   </p>
                 </div>
 
@@ -187,7 +193,7 @@ export default function Accueil() {
                       Voir mes réalisations
                     </Link>
                     <Link prefetch={false} href="/contact" className="btn btn-secondaire btn-large">
-                      Parler d’un projet
+                      Parler d’un poste ou d’un projet
                     </Link>
                   </div>
                 </div>
@@ -207,6 +213,9 @@ export default function Accueil() {
           <div className="sections" style={{ paddingBottom: 'var(--e-8)' }}>
             {/* ── INTENTION ────────────────────────────────────────────── */}
             <SelecteurIntention />
+
+            {/* ── L'EXEMPLE CONCRET ────────────────────────────────────── */}
+            <ExempleForgeMe />
 
             {/* ── PREUVES ──────────────────────────────────────────────── */}
             <section className="section" aria-labelledby="titre-preuves">
@@ -438,9 +447,9 @@ export default function Accueil() {
                   Si vous cherchez quelqu’un comme moi, parlons-en.
                 </h2>
                 <p className="t-lead" style={{ marginBottom: 'var(--e-5)' }}>
-                  Ouvert à un CDI ou à une mission freelance. Basé à {profil.ville},{' '}
-                  {disponibilite.distanceParis}, en remote ou en déplacement. Je réponds sous{' '}
-                  {disponibilite.delaiReponse}.
+                  Ouvert à un CDI ou à une mission longue durée. Basé à {profil.ville},{' '}
+                  {disponibilite.distanceParis}, en présentiel, en hybride ou en télétravail. Je
+                  réponds sous {disponibilite.delaiReponse}.
                 </p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--e-3)' }}>
                   <Link prefetch={false} href="/contact" className="btn btn-principal btn-large">

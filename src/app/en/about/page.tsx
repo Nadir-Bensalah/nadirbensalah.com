@@ -9,13 +9,13 @@ import { alternatives } from '@/lib/langues';
 import LienEvitement from '@/components/LienEvitement';
 
 export const metadata: Metadata = {
-  title: 'About Nadir Ben Salah · Lead React Native Developer & Product Engineer',
+  title: 'About · IT Project Manager & Product Engineer',
   description:
     'Independent developer in France. How I work, my hours relative to London and New York, and what I take on. English and French.',
   alternates: alternatives('/en/about'),
   openGraph: {
     title: 'How I work',
-    description: 'Lead React Native Developer and Product Engineer in France, working remotely.',
+    description: 'IT Project Manager and Product Engineer in France, working remotely.',
     url: '/en/about',
     images: ['/assets/images/og.png'],
     locale: 'en_GB',
@@ -56,8 +56,9 @@ export default function About() {
           <div className="sections">
             <section className="article-corps">
               <p style={{ fontSize: 19 }}>
-                I am Nadir Ben Salah. I build mobile apps from Amiens, in northern France, and I
-                have been doing this kind of work for about ten years.
+                I am Nadir Ben Salah. I run and build web and mobile projects from Amiens, in
+                northern France, from the first brief to production. Since 2025 I have been running
+                ForgeMe, a productivity app on iOS, Android and the web.
               </p>
 
               <h2>What a year of publishing taught me</h2>

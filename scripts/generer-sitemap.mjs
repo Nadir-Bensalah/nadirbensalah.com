@@ -15,7 +15,7 @@
 import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
-const racine = new URL('..', import.meta.url).pathname;
+const racine = decodeURIComponent(new URL('..', import.meta.url).pathname);
 const dossierSortie = join(racine, 'out');
 const site = (process.env.NEXT_PUBLIC_SITE_URL || 'https://nadirbensalah.com').replace(/\/$/, '');
 

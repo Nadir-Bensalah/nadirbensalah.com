@@ -203,7 +203,7 @@ export default function AmiensMobile() {
                   ],
                   [
                     'Des arbitrages rapides',
-                    'Une question technique trouve sa réponse dans l’heure, pas après un aller-retour entre un chef de projet et une équipe.',
+                    'Une question technique trouve sa réponse dans l’heure, parce que la même personne pilote le projet et écrit le code.',
                   ],
                   [
                     'Une limite assumée',

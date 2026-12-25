@@ -111,8 +111,8 @@ export default function FreelanceAmiens() {
               <h1 className="t-h1">Développeur freelance à Amiens.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
                 Applications mobiles, plateformes web et outils métier sur mesure. Vous parlez
-                directement à la personne qui développe : pas de commercial, pas de chef de projet
-                intermédiaire, pas de sous-traitance.
+                directement à la personne qui pilote et qui développe : pas de commercial, pas
+                d’intermédiaire, pas de sous-traitance.
               </p>
 
               <div

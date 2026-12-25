@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Entete from '@/components/Entete';
 import Pied from '@/components/Pied';
 import Apparait from '@/components/Apparait';
+import ExempleForgeMe from '@/components/ExempleForgeMe';
 import CarteApp from '@/components/CarteApp';
 import BoutonCv from '@/components/BoutonCv';
 import { appParSlug } from '@/content/apps';
@@ -30,8 +31,8 @@ const questions = [
     r: 'Parce que j’ai voulu vérifier que je savais mener un produit seul, du premier écran jusqu’à la revue Apple. Huit applications plus tard, la réponse est documentée. Ce n’est pas une position de repli : c’est une période où j’ai appris ce qu’un poste salarié ne m’aurait pas appris aussi vite, notamment la publication, la maintenance et l’arbitrage de périmètre.',
   },
   {
-    q: 'Pouvez-vous prendre les rênes d’un produit ?',
-    r: 'C’est ce que je fais sur chacune de mes applications : il n’y a personne d’autre, ni designer, ni chef de projet, ni DevOps. Cadrage, architecture, interface, développement mobile et backend, publication, correctifs : toutes les décisions techniques et produit passent par moi, et j’en assume les conséquences en production. C’est le cœur d’un rôle de lead. Le travail à plusieurs sur une même base de code, je l’ai pratiqué deux ans chez Decayeux.',
+    q: 'Pouvez-vous prendre les rênes d’un projet ?',
+    r: 'C’est ce que je fais sur ForgeMe depuis 2025. Je recueille les besoins du dirigeant, je les transforme en spécifications, je chiffre, je planifie et j’arbitre le budget, puis je suis les livraisons jusqu’en production. Comme je développe aussi, je sais ce que coûte une demande avant de la promettre. Le travail à plusieurs sur une même base de code, je l’ai pratiqué deux ans chez Decayeux.',
   },
   {
     q: 'Avez-vous déjà travaillé en équipe et en entreprise ?',
@@ -43,19 +44,19 @@ const questions = [
   },
   {
     q: 'Êtes-vous disponible, et où ?',
-    r: `Disponible immédiatement : je suis indépendant, il n’y a aucun préavis à purger. Basé à ${profil.ville}, ${disponibilite.distanceParis}, en remote ou en déplacement.`,
+    r: `Disponible immédiatement : je suis indépendant, il n’y a aucun préavis à purger. Basé à ${profil.ville}, ${disponibilite.distanceParis}, en présentiel, en hybride ou en télétravail.`,
   },
   {
     q: 'Pourquoi un CDI, après avoir monté votre propre structure ?',
-    r: 'Parce que je veux travailler sur un produit plus gros que ce qu’une personne seule peut porter, et avec des gens qui relisent mon code. Construire seul apprend beaucoup, mais personne ne me contredit et personne ne me montre une autre façon de faire. Ce que je cherche en équipe, c’est exactement ce qui me manque aujourd’hui : de la revue, des arbitrages discutés, et une échelle d’utilisateurs que je n’atteins pas seul. Je souhaite conserver mes projets personnels, et définir clairement leur place avec mon futur employeur.',
+    r: 'Parce que je veux piloter un produit plus gros que ce qu’une personne seule peut porter, avec une équipe autour. Travailler seul apprend beaucoup, mais personne ne me contredit et personne ne me montre une autre façon de faire. Ce que je cherche, c’est exactement ce qui me manque aujourd’hui : des arbitrages discutés, des métiers que je ne couvre pas, et une échelle d’utilisateurs que je n’atteins pas seul. Je souhaite conserver mes projets personnels, et définir clairement leur place avec mon futur employeur.',
   },
   {
     q: 'Comment utilisez-vous l’IA ?',
     r: 'Comme un multiplicateur d’exécution, pas comme un pilote automatique. Claude Code, Codex et des agents spécialisés prennent en charge une partie de l’implémentation, de l’analyse, des tests et de la documentation. Je fixe leur périmètre, leurs contraintes et leurs objectifs, puis je relis et je valide. Ce qui part en production passe les mêmes tests que le reste, et c’est moi qui en réponds.',
   },
   {
-    q: 'Codez-vous encore, ou gérez-vous ?',
-    r: 'Je code tous les jours. Les applications présentées ici, leur backend et leurs mises à jour, c’est moi qui les écris.',
+    q: 'Pilotez-vous, ou codez-vous ?',
+    r: 'Les deux. Je pilote le périmètre, le budget et le planning, et je code tous les jours : les applications présentées ici, leur backend et leurs mises à jour, c’est moi qui les écris. La part de technique se règle ensuite selon ce que votre équipe a déjà.',
   },
 ];
 
@@ -155,7 +156,10 @@ export default function Cdi() {
               >
                 {[
                   ['Poste', profil.titre],
-                  ['Spécialité', 'React Native, TypeScript, iOS, Android & web'],
+                  [
+                    'Périmètre',
+                    'Pilotage technique et fonctionnel, applications web, iOS et Android',
+                  ],
                   [
                     'Parcours',
                     'Premières missions en 2015, activité régulière depuis 2020, mobile React Native depuis 2022',
@@ -163,8 +167,9 @@ export default function Cdi() {
                   ['Disponibilité', 'Immédiate, sans préavis'],
                   ['Localisation', `${profil.ville}, ${profil.region}`],
                   ['Mobilité', disponibilite.mobilite],
-                  ['Ouvert à', disponibilite.ouvertA.join(', ')],
+                  ['Ouvert à', 'CDI ou mission longue durée'],
                   ['Formation', 'Master MIAGE · UPJV Amiens'],
+                  ['Jury', 'Jury professionnel pour deux titres du développement web et mobile'],
                   ['Réponse', `Sous ${disponibilite.delaiReponse}`],
                 ].map(([cle, valeur]) => (
                   <div key={cle}>
@@ -180,6 +185,9 @@ export default function Cdi() {
                 ))}
               </dl>
             </Apparait>
+
+            {/* ── L'EXEMPLE CONCRET ────────────────────────────────────── */}
+            <ExempleForgeMe />
 
             {/* ── LA PREUVE ────────────────────────────────────────────── */}
             <section className="section" aria-labelledby="t-preuve">
@@ -230,8 +238,7 @@ export default function Cdi() {
                 </h2>
                 <p className="t-lead" style={{ maxWidth: 680 }}>
                   Ce que je cherche en équipe : un produit plus gros que ce qu’une personne seule
-                  peut porter, des gens qui relisent mon code, et des arbitrages qu’on discute au
-                  lieu de les trancher tout seul.
+                  peut porter, et des arbitrages qu’on discute au lieu de les trancher tout seul.
                 </p>
               </div>
 
