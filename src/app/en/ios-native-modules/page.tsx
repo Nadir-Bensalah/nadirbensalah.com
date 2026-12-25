@@ -27,20 +27,20 @@ export const metadata: Metadata = {
 
 /**
  * Chaque module décrit une capacité réellement livrée, avec l'application qui
- * le prouve. Rien ici n'est théorique : les huit apps sont sur l'App Store.
+ * le prouve. Rien ici n'est théorique : les apps citées sont sur l'App Store.
  */
 const modules = [
   {
     api: 'ActivityKit',
     title: 'Live Activities and the Dynamic Island',
-    body: 'A countdown, a delivery, a match score that stays on the Lock Screen and in the Dynamic Island without anyone reopening the app. Three layouts to get right — compact, minimal, expanded — and update budgets Apple enforces quietly.',
+    body: 'A countdown, a delivery, a match score that stays on the Lock Screen and in the Dynamic Island without anyone reopening the app. Three layouts to get right (compact, minimal, expanded) and update budgets Apple enforces quietly.',
     proof: 'Shipped in Ticket, a parking timer, and in Qindil for prayer times.',
     app: 'ticket',
   },
   {
     api: 'App Intents',
     title: 'Siri, Shortcuts and the Control Center',
-    body: 'Actions your app exposes to the system: a Siri phrase, a Shortcuts block, a Control Center button that works without unlocking the phone. Since WWDC 2026 this is the only route — SiriKit is deprecated, and apps still using it are invisible to the new Siri.',
+    body: 'Actions your app exposes to the system: a Siri phrase, a Shortcuts block, a Control Center button that works without unlocking the phone. Since WWDC 2026 this is the only route: SiriKit is deprecated, and apps still using it are invisible to the new Siri.',
     proof:
       'Ticket starts a parking session from Siri, from an NFC tag, or from the Control Center.',
     app: 'ticket',

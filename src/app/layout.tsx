@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     template: '%s · Nadir Ben Salah',
   },
   description:
-    'Chef de projet informatique et Product Engineer à Amiens. Applications web, iOS et Android pilotées du besoin à la production. Huit applications publiées.',
+    'Chef de projet informatique et Product Engineer à Amiens. Applications web, iOS et Android pilotées du besoin à la production. Neuf applications publiées.',
   applicationName: profil.nom,
   authors: [{ name: profil.nom, url: siteUrl }],
   creator: profil.nom,

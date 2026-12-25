@@ -6,7 +6,7 @@
  * et non de la donnée. Ce fichier sert à lister, ordonner et relier.
  *
  * Principe éditorial : chaque guide s'appuie sur quelque chose de réellement
- * vécu en publiant huit applications. Quand un chiffre est cité, il vient
+ * vécu en publiant neuf applications. Quand un chiffre est cité, il vient
  * soit d'une source publique nommée, soit d'une application de ce site.
  */
 
@@ -26,9 +26,9 @@ export type Guide = {
 export const guides: Guide[] = [
   {
     slug: 'react-native-ou-natif',
-    titre: 'React Native ou natif : ce que j’ai constaté après huit applications',
+    titre: 'React Native ou natif : ce que j’ai constaté après neuf applications',
     description:
-      'Pas un comparatif de fonctionnalités : ce qui a réellement exigé du natif sur huit applications publiées, et ce qui ne l’a pas exigé.',
+      'Pas un comparatif de fonctionnalités : ce qui a réellement exigé du natif sur neuf applications publiées, et ce qui ne l’a pas exigé.',
     intention:
       'Fondateur ou CTO qui doit choisir une technologie avant de lancer un développement.',
     publieLe: '2026-09-19',

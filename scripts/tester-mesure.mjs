@@ -851,7 +851,7 @@ for (const r of resultats) {
 
 // Contrôles positifs : sans eux, l'absence de fuite ne prouverait rien.
 // 1. Le replay est lisible : on y retrouve un texte de page ordinaire.
-const replayLisible = resultats.some((r) => aplatit(r.replays).includes('Mission freelance'));
+const replayLisible = resultats.some((r) => aplatit(r.replays).includes('Missions'));
 // 2. La saisie a bien été enregistrée, et masquée : des événements de
 //    saisie existent, et leur texte n'est fait que d'astérisques.
 const saisies = [];

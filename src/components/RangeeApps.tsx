@@ -3,13 +3,13 @@ import Link from 'next/link';
 import { apps } from '@/content/apps';
 
 /**
- * Les huit icônes en éventail : la preuve, avant même la première phrase.
+ * Les icônes en éventail : la preuve, avant même la première phrase.
  *
  * Chaque tuile est un lien réel vers son étude de cas. La rotation est
  * purement décorative et se désactive sous prefers-reduced-motion.
  *
  * C'est une vraie liste : un <li> qui contient un <a>. Porter role="listitem"
- * directement sur le lien écraserait son rôle de lien, et les huit tuiles
+ * directement sur le lien écraserait son rôle de lien, et les tuiles
  * sortiraient de la liste des liens des lecteurs d'écran.
  */
 export default function RangeeApps({ langue = 'fr' }: { langue?: 'fr' | 'en' }) {
@@ -18,10 +18,7 @@ export default function RangeeApps({ langue = 'fr' }: { langue?: 'fr' | 'en' }) 
   const en = langue === 'en';
   return (
     <>
-      <ul
-        className="rangee-apps"
-        aria-label={en ? 'Eight published apps' : 'Les huit applications publiées'}
-      >
+      <ul className="rangee-apps" aria-label={en ? 'My apps' : 'Mes applications'}>
         {apps.map((app, i) => (
           <li key={app.slug} className="tuile-app" style={{ ['--i' as string]: i }}>
             <Link
@@ -62,10 +59,9 @@ export default function RangeeApps({ langue = 'fr' }: { langue?: 'fr' | 'en' }) 
         }
         .tuile-app {
           flex: none;
-          /* Huit tuiles et sept espaces doivent tenir dans la largeur utile.
-             Un minimum de 38 px debordait a 320 px : on borne plutot par le
-             calcul, (100% - 7 espaces) / 8, ce qui tient par construction. */
-          width: min(calc((100% - 7 * var(--espace-tuiles)) / 8), 68px);
+          /* Toutes les tuiles et leurs espaces doivent tenir dans la largeur utile :
+             on borne par le calcul, qui suit le nombre d'applications. */
+          width: min(calc((100% - ${apps.length - 1} * var(--espace-tuiles)) / ${apps.length}), 68px);
           aspect-ratio: 1;
           border-radius: clamp(9px, 2.2vw, 16px);
           overflow: hidden;
@@ -77,21 +73,30 @@ export default function RangeeApps({ langue = 'fr' }: { langue?: 'fr' | 'en' }) 
         .tuile-app a { display: block; width: 100%; height: 100%; }
         .tuile-app img { width: 100%; height: 100%; border-radius: inherit; }
         .tuile-app:nth-child(1) { --r: -10deg; --y: 14px; }
-        .tuile-app:nth-child(2) { --r: -7deg;  --y: 6px; }
-        .tuile-app:nth-child(3) { --r: -4deg;  --y: 1px; }
-        .tuile-app:nth-child(4) { --r: -1deg;  --y: -3px; --s: 1.05; }
-        .tuile-app:nth-child(5) { --r: 2deg;   --y: -3px; --s: 1.05; }
-        .tuile-app:nth-child(6) { --r: 5deg;   --y: 1px; }
-        .tuile-app:nth-child(7) { --r: 8deg;   --y: 6px; }
-        .tuile-app:nth-child(8) { --r: 11deg;  --y: 14px; }
+        .tuile-app:nth-child(2) { --r: -8deg; --y: 8px; }
+        .tuile-app:nth-child(3) { --r: -6deg; --y: 4px; }
+        .tuile-app:nth-child(4) { --r: -3deg; --y: 0px; }
+        .tuile-app:nth-child(5) { --r: -1deg; --y: -3px; --s: 1.05; }
+        .tuile-app:nth-child(6) { --r: 1deg; --y: -3px; --s: 1.05; }
+        .tuile-app:nth-child(7) { --r: 3deg; --y: 0px; }
+        .tuile-app:nth-child(8) { --r: 6deg; --y: 4px; }
+        .tuile-app:nth-child(9) { --r: 8deg; --y: 8px; }
+        .tuile-app:nth-child(10) { --r: 11deg; --y: 14px; }
         .tuile-app:hover,
         .tuile-app:focus-within {
           transform: rotate(0deg) translateY(-6px) scale(1.12);
           z-index: 2;
           box-shadow: var(--ombre-flottant);
         }
-        @media (max-width: 420px) {
-          .rangee-apps { --espace-tuiles: 6px; }
+        /* Sur téléphone, deux rangées de cinq : sur une seule ligne, les tuiles
+           deviendraient trop petites pour le doigt. */
+        @media (max-width: 560px) {
+          .rangee-apps {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 52px));
+            gap: 12px;
+          }
+          .tuile-app { width: 100%; --y: 0px !important; --s: 1 !important; }
         }
         @media (prefers-reduced-motion: reduce) {
           .tuile-app,

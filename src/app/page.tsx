@@ -18,7 +18,7 @@ import LienEvitement from '@/components/LienEvitement';
 export const metadata: Metadata = {
   title: 'Nadir Ben Salah · Chef de projet informatique · Amiens',
   description:
-    'Chef de projet informatique et Product Engineer à Amiens. Applications web, iOS et Android pilotées du besoin à la production. Huit applications publiées.',
+    'Chef de projet informatique et Product Engineer à Amiens. Applications web, iOS et Android pilotées du besoin à la production. Neuf applications publiées.',
   alternates: alternatives('/'),
   openGraph: {
     title: 'Nadir Ben Salah · Chef de projet informatique & Product Engineer',
@@ -148,7 +148,7 @@ export default function Accueil() {
                     }}
                   >
                     <span className="point-vert" aria-hidden />
-                    Huit applications en ligne sur l’App&nbsp;Store, toutes conçues, développées et
+                    Neuf applications en ligne sur l’App&nbsp;Store, toutes conçues, développées et
                     publiées par mes soins
                   </p>
                 </div>
@@ -170,7 +170,7 @@ export default function Accueil() {
                   >
                     Je pilote des applications web, iOS et Android, du recueil des besoins jusqu’à
                     la production, et je sais les construire. Des agents IA accélèrent mon travail,
-                    sous ma supervision. Les huit applications présentées ici sont installables
+                    sous ma supervision. Neuf des dix applications présentées ici sont installables
                     aujourd’hui.
                   </p>
                 </div>
@@ -225,8 +225,8 @@ export default function Accueil() {
                   Livrer, c’est un métier à part entière.
                 </h2>
                 <p className="t-lead" style={{ maxWidth: 620 }}>
-                  Beaucoup de développeurs écrivent du code. Le travail commence vraiment au moment
-                  où il faut le mettre entre les mains de quelqu’un.
+                  Beaucoup de projets s’arrêtent à une démonstration qui marche. Le travail commence
+                  vraiment au moment où il faut la mettre entre les mains de quelqu’un.
                 </p>
               </div>
 

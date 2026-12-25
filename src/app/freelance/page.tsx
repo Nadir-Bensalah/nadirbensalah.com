@@ -5,18 +5,18 @@ import Entete from '@/components/Entete';
 import Pied from '@/components/Pied';
 import Apparait from '@/components/Apparait';
 import CarteApp from '@/components/CarteApp';
-import { apps } from '@/content/apps';
+import { appParSlug } from '@/content/apps';
 import { profil } from '@/content/profil';
 import { alternatives } from '@/lib/langues';
 import LienEvitement from '@/components/LienEvitement';
 
 export const metadata: Metadata = {
-  title: 'Mission freelance · de l’idée à la production',
+  title: 'Missions · de l’idée à la production',
   description:
-    'Développeur freelance mobile et full-stack : application iOS et Android, plateforme web, backend, API et publication sur les stores.',
+    'Chef de projet informatique et Product Engineer en mission : cadrage, pilotage et réalisation d’applications web, iOS et Android.',
   alternates: alternatives('/freelance'),
   openGraph: {
-    title: 'Mission freelance · Nadir Ben Salah',
+    title: 'Missions · Nadir Ben Salah',
     description: 'Votre produit, de l’idée jusqu’à la mise en ligne sur les stores.',
     url: '/freelance',
     images: ['/assets/images/og.png'],
@@ -24,6 +24,11 @@ export const metadata: Metadata = {
 };
 
 const prestations = [
+  {
+    titre: 'Pilotage de projet',
+    texte:
+      'Recueil des besoins, spécifications, chiffrage, planning, budget, coordination des intervenants et suivi des livraisons jusqu’en production.',
+  },
   {
     titre: 'Application mobile iOS & Android',
     texte:
@@ -45,14 +50,9 @@ const prestations = [
       'Une application React Native existante à reprendre, à stabiliser ou à publier. C’est souvent le cas le plus urgent, et le plus fréquent.',
   },
   {
-    titre: 'Publication sur les stores',
+    titre: 'Publication et suivi',
     texte:
-      'Compte développeur, signature, fiche, captures, questionnaire de confidentialité, revue Apple. L’étape la plus sous-estimée, et celle qui bloque le plus de premières soumissions.',
-  },
-  {
-    titre: 'Maintenance & évolutions',
-    texte:
-      'Corrections, mises à jour de version iOS, évolutions fonctionnelles. Une application livrée n’est pas une application terminée.',
+      'Signature, fiches, confidentialité, revue Apple, puis corrections et évolutions. Une application livrée n’est pas une application terminée.',
   },
 ];
 
@@ -76,12 +76,12 @@ const etapes = [
 ];
 
 export default function Freelance() {
-  const vitrine = [apps[0], apps[2], apps[5]];
+  const vitrine = ['forgeme', 'dealou', 'amiens-bus-velam'].map((s) => appParSlug(s)!);
 
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
-    serviceType: 'Développement d’applications mobiles et web',
+    serviceType: 'Pilotage et développement d’applications mobiles et web',
     provider: { '@type': 'Person', name: profil.nom, url: profil.site },
     areaServed: { '@type': 'Country', name: 'France' },
     availableChannel: {
@@ -111,20 +111,20 @@ export default function Freelance() {
                 Accueil
               </Link>
               <span aria-hidden> › </span>
-              <span>Freelance</span>
+              <span>Missions</span>
             </nav>
 
             <div style={{ maxWidth: 740 }}>
               <p className="etiquette" style={{ marginBottom: 'var(--e-3)' }}>
-                Mission freelance
+                Missions
               </p>
               <h1 className="t-h1">
                 Vous avez un produit à construire. Je peux le prendre de l’idée à la production.
               </h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                Pas seulement le développement : le cadrage, les arbitrages, l’interface, le
-                backend, la publication et ce qui vient après. Sur mes propres applications, j’ai
-                fait toute la chaîne sans personne d’autre.
+                Je pilote le projet et je le construis : cadrage, chiffrage, planning, arbitrages,
+                interface, développement, publication, et ce qui vient après. C’est mon rôle sur
+                ForgeMe depuis 2025.
               </p>
 
               <div
@@ -155,8 +155,8 @@ export default function Freelance() {
                   Un interlocuteur, pas une chaîne de sous-traitance.
                 </h2>
                 <p className="t-lead" style={{ maxWidth: 640 }}>
-                  Vous parlez à la personne qui écrit le code, qui prend les décisions techniques et
-                  qui répond quand quelque chose casse.
+                  Vous parlez à la personne qui pilote le projet, qui prend les décisions techniques
+                  et qui répond quand quelque chose casse.
                 </p>
               </div>
 
@@ -236,8 +236,7 @@ export default function Freelance() {
                 <p className="t-corps t-2" style={{ marginBottom: 'var(--e-4)' }}>
                   J’exerce sous l’enseigne {profil.enseigne}. C’est le cadre qui émet les devis et
                   les factures, et qui porte les projets plus larges, avec les prestations de site
-                  web et d’automatisation. Pour une mission de développement, l’interlocuteur reste
-                  le même : moi.
+                  web et d’automatisation. Pour une mission, l’interlocuteur reste le même : moi.
                 </p>
                 <a
                   href={profil.capmedia}

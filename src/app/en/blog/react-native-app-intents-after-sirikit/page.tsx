@@ -89,8 +89,8 @@ export default function Post() {
         In <Link href="/realisations/ticket">Ticket</Link>, a parking timer, I used the second
         approach: starting a session from Siri, from the Control Center or from an NFC tag on the
         dashboard has to work without unlocking the phone, so the intent writes to a shared store
-        and the app catches up later. The shared surface is deliberately tiny — a start time and a
-        duration — because every field you share is a field that can drift.
+        and the app catches up later. The shared surface is deliberately tiny (a start time and a
+        duration) because every field you share is a field that can drift.
       </p>
       <p>
         Ticket is fully native, so in its case both sides of that store are Swift. In a React Native
@@ -126,8 +126,8 @@ export default function Post() {
       <p>
         It is worth it when the action is something people do repeatedly, in a hurry, often with
         their hands full. Parking, timers, logging something, starting a session. If your action
-        does not fit that description, spend the week on something else — and I would rather tell
-        you that now than invoice you for it.
+        does not fit that description, spend the week on something else. I would rather tell you
+        that now than invoice you for it.
       </p>
     </ArticlePage>
   );

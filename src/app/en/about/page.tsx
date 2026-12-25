@@ -11,7 +11,7 @@ import LienEvitement from '@/components/LienEvitement';
 export const metadata: Metadata = {
   title: 'About · IT Project Manager & Product Engineer',
   description:
-    'Independent developer in France. How I work, my hours relative to London and New York, and what I take on. English and French.',
+    'IT project manager and product engineer in France. How I work, my hours relative to London and New York, and what I take on. English and French.',
   alternates: alternatives('/en/about'),
   openGraph: {
     title: 'How I work',
@@ -70,13 +70,13 @@ export default function About() {
                 at.
               </p>
               <p>
-                The other seven came out roughly a year later, between 7 August and 2 September
-                2026, after eleven months of building them in parallel. Each one was chosen to force
-                a constraint the previous ones had not. A flight computer that must make{' '}
-                <strong>no network call at all</strong>, because there is no signal in a cockpit. A
-                parking timer that has to live in the Dynamic Island, so Swift, and fit in 3.3 MB. A
-                pet health record you can verify in airplane mode, because claiming a server does
-                not exist is easy and proving it is not.
+                Seven more came out roughly a year later, between 7 August and 2 September 2026,
+                after eleven months of building them in parallel. Dealou followed in December. Each
+                one was chosen to force a constraint the previous ones had not. A flight computer
+                that must make <strong>no network call at all</strong>, because there is no signal
+                in a cockpit. A parking timer that has to live in the Dynamic Island, so Swift, and
+                fit in 3.3 MB. A pet health record you can verify in airplane mode, because claiming
+                a server does not exist is easy and proving it is not.
               </p>
               <p>
                 That has become how I work: decide the constraint before the first line of code,

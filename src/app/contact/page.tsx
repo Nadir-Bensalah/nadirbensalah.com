@@ -12,11 +12,11 @@ import LienEvitement from '@/components/LienEvitement';
 export const metadata: Metadata = {
   title: 'Me contacter',
   description:
-    'Un projet d’application, une mission, un poste ou une question technique. Réponse sous 24 h, et je dis quand ce n’est pas pour moi.',
+    'Un poste, une mission, un projet d’application ou une question technique. Réponse sous 24 h, et je dis quand ce n’est pas pour moi.',
   alternates: alternatives('/contact'),
   openGraph: {
     title: 'Me contacter · Nadir Ben Salah',
-    description: 'Un projet, une mission ou un poste. Réponse sous 24 h.',
+    description: 'Un poste, une mission ou un projet. Réponse sous 24 h.',
     url: '/contact',
     images: ['/assets/images/og.png'],
   },
@@ -66,9 +66,9 @@ export default function Contact() {
               </p>
               <h1 className="t-h1">Dites-moi ce que vous cherchez.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                Un projet à construire, une mission, un poste, ou simplement une question technique.
-                Je réponds sous {disponibilite.delaiReponse}, et je vous dis franchement quand ce
-                n’est pas pour moi.
+                Un poste, une mission longue, un projet à mener, ou simplement une question
+                technique. Je réponds sous {disponibilite.delaiReponse}, et je vous dis franchement
+                quand ce n’est pas pour moi.
               </p>
             </div>
 
@@ -106,8 +106,9 @@ export default function Contact() {
                       color: 'var(--texte-2)',
                     }}
                   >
-                    <li>Ce que le produit doit faire, en une ou deux phrases.</li>
-                    <li>Pour qui, et sur quelle plateforme.</li>
+                    <li>Pour un poste : l’intitulé, le lieu et l’équipe.</li>
+                    <li>Pour un projet : ce que le produit doit faire, en une ou deux phrases.</li>
+
                     <li>Votre contrainte de temps, si vous en avez une.</li>
                     <li>Ce qui existe déjà, s’il y a un existant.</li>
                   </ul>
@@ -115,8 +116,7 @@ export default function Contact() {
 
                 <div>
                   <p className="t-petit t-3">
-                    {profil.ville}, {profil.pays}. Travail à distance sans difficulté, et
-                    déplacements possibles.
+                    {profil.ville}, {profil.pays}. Présentiel, hybride ou télétravail.
                   </p>
                 </div>
               </aside>

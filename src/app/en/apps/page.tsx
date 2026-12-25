@@ -13,10 +13,10 @@ import LienEvitement from '@/components/LienEvitement';
 export const metadata: Metadata = {
   title: 'Apps I’ve Shipped on the App Store',
   description:
-    'Eight apps published on the App Store, from ActivityKit and App Intents to SwiftData and a SwiftUI Watch companion. What each one demanded.',
+    'Nine apps published on the App Store, from ActivityKit and App Intents to SwiftData and a SwiftUI Watch companion. What each one demanded.',
   alternates: alternatives('/en/apps'),
   openGraph: {
-    title: 'Eight apps on the App Store',
+    title: 'Nine apps on the App Store',
     description:
       'Designed, built and shipped end to end. Live Activities, App Intents, widgets, Watch, NFC, offline-first.',
     url: '/en/apps',
@@ -37,7 +37,7 @@ export default function Apps() {
       name: a.nom,
       applicationCategory: 'MobileApplication',
       operatingSystem: `iOS ${a.iosMini}+`,
-      url: a.appStoreUrl,
+      url: a.bientot && a.site ? a.site : a.appStoreUrl,
       author: { '@type': 'Person', name: profileEn.name },
     })),
   };
@@ -70,14 +70,14 @@ export default function Apps() {
               <p className="etiquette" style={{ marginBottom: 'var(--e-3)' }}>
                 The proof
               </p>
-              <h1 className="t-h1">Eight apps on the App&nbsp;Store.</h1>
+              <h1 className="t-h1">Nine apps on the App&nbsp;Store, a tenth on its way.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                All designed, built and shipped by me. All of them downloadable today. Each case
-                study covers the constraint it started from, what that forced on the architecture,
-                and what the project demonstrates.
+                All designed and built by me. Nine are downloadable today, and Voilà is in App
+                Review. Each case study covers the constraint it started from, what that forced on
+                the architecture, and what the project demonstrates.
               </p>
               <p className="t-petit t-3" style={{ marginTop: 'var(--e-4)' }}>
-                Figures taken from the App&nbsp;Store on 19 September 2026. No ratings and no
+                Figures taken from the App&nbsp;Store on 25 December 2026. No ratings and no
                 download numbers are shown: the real sample is far too small to mean anything, and
                 inventing one would be worse than showing nothing.
               </p>
@@ -93,8 +93,8 @@ export default function Apps() {
                   The apps
                 </h2>
                 <p className="t-lead" style={{ maxWidth: 640 }}>
-                  Designed, built, shipped and maintained alone. Nobody else to arbitrate, draw, fix
-                  or answer App Review.
+                  From the idea to release, and everything after: trade-offs, interface, code, App
+                  Review and updates.
                 </p>
               </div>
               <div className="grille grille-3">

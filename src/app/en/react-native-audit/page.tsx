@@ -9,7 +9,7 @@ import { alternatives } from '@/lib/langues';
 import LienEvitement from '@/components/LienEvitement';
 
 export const metadata: Metadata = {
-  title: 'React Native Code Audit — Fixed Scope, One Week',
+  title: 'React Native Code Audit: Fixed Scope, One Week',
   description:
     'An independent audit of your React Native codebase: architecture, performance, native modules and App Store risk. A prioritised report, not a sales pitch.',
   alternates: alternatives('/en/react-native-audit'),

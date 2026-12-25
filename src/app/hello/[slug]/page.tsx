@@ -158,7 +158,7 @@ export default async function Hello({ params }: { params: Params }) {
                     Me contacter
                   </Link>
                   <Link href="/realisations" className="btn btn-secondaire btn-large">
-                    Voir les huit applications
+                    Voir toutes les applications
                   </Link>
                 </div>
               </div>

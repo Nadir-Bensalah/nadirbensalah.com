@@ -97,7 +97,7 @@ export default function BarreCollante() {
             style={{ flex: 1 }}
             tabIndex={visible ? 0 : -1}
           >
-            Parler d’un projet
+            Me contacter
           </Link>
         </>
       )}

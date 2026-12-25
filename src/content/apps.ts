@@ -1,14 +1,13 @@
 /**
- * Les 8 applications publiées sur l'App Store.
+ * Les applications publiées sur l'App Store, et celles qui arrivent.
  *
- * SOURCE DE VÉRITÉ : API iTunes Lookup, relevée le 19 septembre 2026.
+ * SOURCE DE VÉRITÉ : API iTunes Lookup, relevée le 25 décembre 2026.
  * Chaque champ factuel (prix, date, version, taille, iOS minimum) vient de
  * la fiche App Store réelle. Les descriptions sont reformulées à partir du
  * texte de la fiche, jamais inventées.
  *
  * RÈGLE : aucune note, aucun téléchargement, aucun revenu n'est affiché.
- * Les 8 apps totalisent 6 notes réelles (1, 2 et 3 sur trois apps, 0 sur les
- * cinq autres). Afficher « 5/5 » sur un effectif pareil tromperait le lecteur.
+ * L'effectif réel de notes est trop faible. Afficher « 5/5 » sur un effectif pareil tromperait le lecteur.
  */
 
 export type App = {
@@ -23,6 +22,8 @@ export type App = {
   categoryEn: string;
   appStoreId: string;
   appStoreUrl: string;
+  /** Vrai tant que l’application n’est pas téléchargeable : aucun lien App Store affiché. */
+  bientot?: boolean;
   /** Date de première mise en ligne sur l'App Store (ISO). */
   sortie: string;
   version: string;
@@ -59,11 +60,110 @@ export type App = {
     /** Ce qui permet d'affirmer que c'est réglé. */
     verification: string;
   };
+  /** Mon rôle, quand il diffère de celui d’une application personnelle. */
+  role?: string;
   /** Site officiel du produit, s'il existe. */
   site?: string;
 };
 
 export const apps: App[] = [
+  {
+    slug: 'dealou',
+    nom: 'Dealou : bons plans du jour',
+    nomCourt: 'Dealou',
+    baseline: 'Les vraies promos du jour, triées par la communauté.',
+    baselineEn: 'The day’s real deals, sorted by the people who use them.',
+    categorie: 'Shopping',
+    categoryEn: 'Shopping',
+    appStoreId: '6848095867',
+    appStoreUrl: 'https://apps.apple.com/fr/app/id6848095867',
+    sortie: '2026-12-18',
+    version: '1.2',
+    majLe: '2026-12-20',
+    prix: 'Gratuit',
+    tailleMo: 33.7,
+    iosMini: '15.1',
+    langues: ['Français'],
+    icone: '/assets/apps/dealou.webp',
+    captures: [
+      '/assets/shots/dealou-1.webp',
+      '/assets/shots/dealou-2.webp',
+      '/assets/shots/dealou-3.webp',
+      '/assets/shots/dealou-4.webp',
+    ],
+    probleme:
+      'Tout semble en promotion, et il faut des heures pour trier. Dealou repère les offres du jour sur Amazon.fr, affiche le vendeur et le stock, et laisse la communauté voter.',
+    pourQui:
+      'Acheteurs qui veulent savoir vite si une promotion vaut le coup, avec ou sans compte.',
+    technique: [
+      'Un seul produit sur deux supports : le site dealou.fr et l’application iPhone, reliés par la même API',
+      'Prix, vendeur et disponibilité relevés chez Amazon, avec l’heure du relevé affichée',
+      'Panier partagé entre le site et l’application, envoyé en une fois vers Amazon',
+      'Scan de code-barres en magasin pour voir si le produit est en promotion',
+      'Rappel programmé avant la fin d’une offre limitée',
+      'Connexion sans mot de passe : code par e-mail, Apple ou Google, et passage du téléphone à l’ordinateur par QR code',
+      'Votes, commentaires, discussions et listes de cadeaux partagées, avec un espace de modération',
+    ],
+    stack: ['React Native', 'TypeScript', 'Node.js', 'Cloudflare', 'SQL'],
+    demontre: [
+      'Mener de front un site, une application, une API et un outil d’administration',
+      'Cadrer un produit autour de règles imposées : conditions d’Amazon, modération, données personnelles',
+      'Livrer vite, puis corriger vite : trois versions publiées en trois jours',
+    ],
+    saillant:
+      'Site en ligne le 13 décembre 2026, application sur l’App Store le 18 : cinq jours entre les deux.',
+    site: 'https://dealou.fr',
+  },
+  {
+    slug: 'voila',
+    nom: 'Voilà : Cartes fidélité',
+    nomCourt: 'Voilà',
+    baseline: 'Vous entrez dans le magasin, la bonne carte est déjà là.',
+    baselineEn: 'You walk into the shop, and the right loyalty card is already there.',
+    categorie: 'Shopping',
+    categoryEn: 'Shopping',
+    appStoreId: '6851716989',
+    appStoreUrl: 'https://apps.apple.com/fr/app/id6851716989',
+    // Le jour de la sortie : retirer « bientot », renseigner sortie, version,
+    // majLe et tailleMo, et passer « neuf » à « dix » dans les textes du site.
+    bientot: true,
+    sortie: '',
+    version: '',
+    majLe: '',
+    prix: 'Gratuit, avec achat unique',
+    tailleMo: 0,
+    iosMini: '18.0',
+    langues: ['Français'],
+    icone: '/assets/apps/voila.webp',
+    captures: [
+      '/assets/shots/voila-1.webp',
+      '/assets/shots/voila-2.webp',
+      '/assets/shots/voila-3.webp',
+      '/assets/shots/voila-4.webp',
+    ],
+    probleme:
+      'À la caisse, on cherche sa carte de fidélité pendant que la file attend. Voilà affiche la bonne en arrivant dans le magasin, code-barres prêt à scanner.',
+    pourQui: 'Toute personne qui a plus de cartes de fidélité que de place dans son portefeuille.',
+    technique: [
+      'Arrivée en magasin détectée sur l’iPhone, parmi plus de 56 000 magasins français embarqués dans l’application',
+      'iOS ne surveille que 20 zones à la fois : l’application garde les magasins les plus proches et les renouvelle en route',
+      'Live Activity pendant les courses : la carte et la liste sur l’écran verrouillé, et la carte change avec le magasin',
+      'Lecture de plusieurs cartes sur une seule photo, avec Vision',
+      'Application Apple Watch, widget, bouton du Centre de contrôle et commandes Siri',
+      'Synchronisation et portefeuille à deux par l’iCloud des utilisateurs, sans compte ni serveur',
+      'Codes confidentiels gardés dans le trousseau, affichés après Face ID',
+    ],
+    stack: ['Swift', 'SwiftUI', 'ActivityKit', 'CloudKit', 'Vision', 'App Intents', 'watchOS'],
+    demontre: [
+      'Bâtir un produit sur une limite du système, et la rendre invisible pour l’utilisateur',
+      'Partager des données entre deux personnes sans héberger aucune donnée',
+      'Tenir un écosystème Apple complet : iPhone, montre, widget, Siri et écran verrouillé',
+    ],
+    saillant:
+      'La position ne quitte jamais l’iPhone : elle est comparée sur place à la liste des magasins, sans aucun serveur.',
+    site: 'https://nadir-bensalah.github.io/voila/',
+  },
+
   {
     slug: 'ticket',
     nom: 'Ticket · Horodateur & Parking',
@@ -168,10 +268,10 @@ export const apps: App[] = [
     appStoreId: '6802407427',
     appStoreUrl: 'https://apps.apple.com/fr/app/id6802407427',
     sortie: '2026-08-18',
-    version: '1.3.1',
-    majLe: '2026-09-08',
+    version: '1.4',
+    majLe: '2026-10-21',
     prix: 'Gratuit, avec achat unique',
-    tailleMo: 36.5,
+    tailleMo: 39,
     iosMini: '15.1',
     langues: ['Français'],
     icone: '/assets/apps/bus-amiens.webp',
@@ -402,12 +502,13 @@ export const apps: App[] = [
     ],
     stack: ['React Native', 'React', 'Firebase', 'Firestore', 'Cloud Functions', 'Node.js'],
     demontre: [
-      'Tenir un périmètre imposé, avec son calendrier et ses arbitrages',
+      'Piloter un projet client : besoins, spécifications, chiffrage, planning et arbitrages budgétaires',
       'Tenir un écosystème complet : mobile, web et fonctions serveur',
       'Assurer le suivi après la mise en ligne : l’application a été mise à jour un mois après sa sortie',
     ],
     saillant:
       'Le projet le plus large de cette sélection : mobile, web et back-office, maintenu après la mise en ligne.',
+    role: 'Pilotage du projet client, conception, développement, publication et suivi',
     site: 'https://forgeme.net/fr',
   },
   {
@@ -448,7 +549,7 @@ export const apps: App[] = [
       'C’est l’application qui m’a appris ce qu’Apple regarde vraiment en revue',
     ],
     saillant:
-      'Ma première application publiée, en septembre 2025. Les sept suivantes sont toutes sorties un an plus tard, entre le 7 août et le 2 septembre 2026.',
+      'Ma première application publiée, en septembre 2025. Les suivantes sont toutes sorties à partir d’août 2026.',
   },
 ];
 

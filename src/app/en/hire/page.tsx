@@ -11,12 +11,12 @@ import { alternatives } from '@/lib/langues';
 import LienEvitement from '@/components/LienEvitement';
 
 export const metadata: Metadata = {
-  title: 'Hire a React Native Developer, Remote',
+  title: 'Hire an IT Project Manager & Product Engineer',
   description:
-    'Freelance or full-time React Native developer, available remotely. European invoicing, overlapping hours with the UK and US East Coast.',
+    'IT project manager and product engineer in France, for contracts and full-time roles. European invoicing, hours that overlap with the UK and US East Coast.',
   alternates: alternatives('/en/hire'),
   openGraph: {
-    title: 'Available for React Native contracts and full-time roles',
+    title: 'Available for project management and product roles',
     description:
       'Remote from France. European invoicing, UK hours, four hours of overlap with New York.',
     url: '/en/hire',
@@ -26,6 +26,10 @@ export const metadata: Metadata = {
 };
 
 const fits = [
+  {
+    title: 'A web or mobile project that needs an owner',
+    body: 'Requirements, specifications, estimates, planning, budget, coordination and delivery. This is what I have been doing on ForgeMe since 2025, and I can build part of it myself.',
+  },
   {
     title: 'A native feature nobody on the team can build',
     body: 'Live Activities, App Intents, a widget, a Watch app. Usually a short, sharply defined engagement: I write the Swift, bridge it, and hand it back documented.',
@@ -37,10 +41,6 @@ const fits = [
   {
     title: 'Reinforcing a team that already exists',
     body: 'Code review, pairing on the native layer, setting up the release pipeline. The aim is that the team keeps going without me.',
-  },
-  {
-    title: 'A full product, from nothing',
-    body: 'Scoping, interface, mobile, backend, release. This is what I do on my own apps, so it is the shape I know best. It suits a small company more than a large one.',
   },
 ];
 
@@ -88,7 +88,7 @@ export default function Hire() {
               <p className="etiquette" style={{ marginBottom: 'var(--e-3)' }}>
                 Availability
               </p>
-              <h1 className="t-h1">Available for React Native contracts and full-time roles.</h1>
+              <h1 className="t-h1">Available for project management and product roles.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
                 Remote from France. One hour ahead of London, four usable hours with New York. I
                 invoice as a registered European sole trader, which for a UK or US company is an

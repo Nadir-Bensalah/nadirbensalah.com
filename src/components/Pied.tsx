@@ -15,9 +15,9 @@ const colonnes = [
   {
     titre: 'Travailler ensemble',
     liens: [
-      { libelle: 'Mission freelance', href: '/freelance' },
       { libelle: 'Recrutement & CDI', href: '/cdi' },
-      { libelle: 'Développeur à Amiens', href: '/developpeur-application-mobile-amiens' },
+      { libelle: 'Missions', href: '/freelance' },
+      { libelle: 'Applications à Amiens', href: '/developpeur-application-mobile-amiens' },
       { libelle: 'Soumettre un problème', href: '/challenge' },
     ],
   },

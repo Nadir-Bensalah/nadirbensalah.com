@@ -92,7 +92,7 @@ export default function Introuvable() {
               >
                 {[
                   ['Qui je suis', '/a-propos'],
-                  ['Mission freelance', '/freelance'],
+                  ['Missions', '/freelance'],
                   ['Recrutement & CDI', '/cdi'],
                   ['Expertise React Native', '/expertise-react-native'],
                   ['Les guides', '/guides'],

@@ -5,7 +5,7 @@ import Entete from '@/components/Entete';
 import Pied from '@/components/Pied';
 import Apparait from '@/components/Apparait';
 import CarteApp from '@/components/CarteApp';
-import { apps } from '@/content/apps';
+import { appParSlug } from '@/content/apps';
 import { profil } from '@/content/profil';
 import { alternatives } from '@/lib/langues';
 import LienEvitement from '@/components/LienEvitement';
@@ -58,7 +58,7 @@ const interventions = [
 ];
 
 export default function Expertise() {
-  const vitrine = [apps[0], apps[2], apps[5]];
+  const vitrine = ['ticket', 'amiens-bus-velam', 'isogonic'].map((s) => appParSlug(s)!);
 
   const schema = {
     '@context': 'https://schema.org',
@@ -100,7 +100,7 @@ export default function Expertise() {
               </p>
               <h1 className="t-h1">Expertise React Native : audit, conseil, reprise de projet.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                Huit applications mobiles publiées sur l’App&nbsp;Store : six en React Native, deux
+                Neuf applications mobiles publiées sur l’App&nbsp;Store : sept en React Native, deux
                 entièrement en Swift. Trois des applications React Native embarquent du code natif
                 Swift ou Kotlin. Quand un projet React Native se bloque, c’est presque toujours à
                 l’un des endroits que je connais bien.

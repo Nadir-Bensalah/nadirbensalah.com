@@ -55,7 +55,7 @@ export default function Post() {
       <p>
         <strong>Shareable:</strong> nothing of your JavaScript, but plenty of your thinking. The
         data model, the business rules, the formatting conventions. If your prayer time calculation
-        lives in TypeScript, you will be writing it again in Swift — so keep it small and well
+        lives in TypeScript, you will be writing it again in Swift, so keep it small and well
         specified, and write tests on both sides that assert the same fixtures.
       </p>
       <p>
@@ -89,8 +89,8 @@ export default function Post() {
 
       <h2>The complication, which is the real reason to do this</h2>
       <p>
-        The app on the watch is the smaller half of the value. The complication — the number on the
-        watch face itself — is what people actually use, because it needs no interaction at all.
+        The app on the watch is the smaller half of the value. The complication, the number on the
+        watch face itself, is what people actually use, because it needs no interaction at all.
       </p>
       <p>
         Complications have their own update budget, tighter than Live Activities. The same lesson

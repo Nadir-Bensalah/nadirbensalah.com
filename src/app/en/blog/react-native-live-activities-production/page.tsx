@@ -88,7 +88,7 @@ export default function Post() {
 
       <h2>Buttons on the Lock Screen need App Intents</h2>
       <p>
-        A Live Activity with interactive buttons is where this gets genuinely useful — &quot;add 15
+        A Live Activity with interactive buttons is where this gets genuinely useful: &quot;add 15
         minutes&quot; without unlocking the phone. Those buttons are App Intents, which run in yet
         another process and cannot touch your JavaScript either.
       </p>

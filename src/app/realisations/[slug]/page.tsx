@@ -39,13 +39,17 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 function Fiche({ app }: { app: App }) {
   const lignes: [string, string][] = [
     ['Catégorie', app.categorie],
-    ['En ligne depuis', dateFr(app.sortie)],
-    ['Version', `${app.version} (mise à jour le ${dateFr(app.majLe)})`],
+    ...(app.bientot
+      ? ([['Statut', 'En examen chez Apple, bientôt sur l’App Store']] as [string, string][])
+      : ([
+          ['En ligne depuis', dateFr(app.sortie)],
+          ['Version', `${app.version} (mise à jour le ${dateFr(app.majLe)})`],
+          ['Poids', `${app.tailleMo} Mo`],
+        ] as [string, string][])),
     ['Prix', app.prix],
-    ['Poids', `${app.tailleMo} Mo`],
     ['iOS minimum', app.iosMini],
     ['Langues', app.langues.join(', ')],
-    ['Mon rôle', 'Tout : idée, conception, développement, publication, maintenance'],
+    ['Mon rôle', app.role ?? 'Tout : idée, conception, développement, publication, maintenance'],
   ];
 
   return (
@@ -83,12 +87,16 @@ export default async function EtudeDeCas({ params }: { params: Params }) {
       name: app.nom,
       applicationCategory: 'MobileApplication',
       operatingSystem: `iOS ${app.iosMini}+`,
-      softwareVersion: app.version,
-      datePublished: app.sortie,
-      dateModified: app.majLe,
+      ...(app.bientot
+        ? {}
+        : {
+            softwareVersion: app.version,
+            datePublished: app.sortie,
+            dateModified: app.majLe,
+          }),
       description: app.probleme,
       image: `${profil.site}${app.icone}`,
-      url: app.appStoreUrl,
+      url: app.bientot && app.site ? app.site : app.appStoreUrl,
       author: { '@type': 'Person', name: profil.nom, url: profil.site },
       // Aucun aggregateRating : les notes réelles sont trop peu nombreuses
       // pour être affichées, et une donnée structurée inventée est interdite.
@@ -168,6 +176,7 @@ export default async function EtudeDeCas({ params }: { params: Params }) {
                 <h1 className="t-h1">{app.nomCourt}</h1>
                 <p className="t-petit t-3" style={{ marginTop: 6 }}>
                   {app.categorie} · {app.prix}
+                  {app.bientot && ' · bientôt sur l’App Store'}
                 </p>
               </div>
             </div>
@@ -184,22 +193,24 @@ export default async function EtudeDeCas({ params }: { params: Params }) {
                 marginTop: 'var(--e-5)',
               }}
             >
-              <a
-                href={app.appStoreUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-app={app.slug}
-                className="btn btn-principal"
-              >
-                Voir sur l’App&nbsp;Store
-              </a>
+              {!app.bientot && (
+                <a
+                  href={app.appStoreUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-app={app.slug}
+                  className="btn btn-principal"
+                >
+                  Voir sur l’App&nbsp;Store
+                </a>
+              )}
               {app.site && (
                 <a
                   href={app.site}
                   target="_blank"
                   rel="noopener noreferrer"
                   data-sortie="site_produit"
-                  className="btn btn-secondaire"
+                  className={app.bientot ? 'btn btn-principal' : 'btn btn-secondaire'}
                 >
                   Le site du produit
                 </a>

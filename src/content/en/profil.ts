@@ -26,20 +26,17 @@ export const profileEn = {
   cv: '/assets/cv/cv-nadir-ben-salah.pdf',
 } as const;
 
-/**
- * The positioning, in one paragraph.
- *
- * Deliberately narrow. "Full-stack developer available for hire" competes
- * with every marketplace on earth. "React Native developer who writes the
- * Swift when React Native runs out" competes with almost nobody, and it is
- * what four of the eight published apps actually prove.
- */
+/** The positioning, in one paragraph: the project first, the code second. */
 export const positioningEn =
-  'Most React Native work stops where iOS begins. Live Activities, the Dynamic Island, App Intents, widgets, a Watch companion: none of them have a JavaScript equivalent, and that is usually where a project stalls. I write the Swift, wire it to the React Native side, and ship it through App Review. Twice I decided the bridge was not worth paying for, and wrote the whole app in Swift.';
+  'Since 2025 I have been running ForgeMe, a productivity app on iOS, Android and the web, in six languages. I am the owner’s direct counterpart for requirements, specs, estimates, budget and delivery. I also build it, down to the Swift when React Native runs out.';
 
 export type ProofEn = { title: string; body: string };
 
 export const proofsEn: ProofEn[] = [
+  {
+    title: 'I run the project, and I can build it',
+    body: 'Requirements, specifications, estimates, planning, budget, delivery. Because I also write the code, I know what a request costs before I promise it.',
+  },
   {
     title: 'I write the native layer',
     body: 'Six of my published apps contain Swift I wrote, and two are written in Swift from top to bottom: ActivityKit for Live Activities, App Intents for Siri and the Control Center, WidgetKit, SwiftData, a SwiftUI Watch app. That is the part most React Native teams outsource or abandon.',
@@ -49,10 +46,6 @@ export const proofsEn: ProofEn[] = [
     body: 'Signing, privacy questionnaire, screenshots, rejections and the replies that get them overturned. The gap between a working build and a live app is a job of its own, and it is where most projects stop.',
   },
   {
-    title: 'I hold real constraints',
-    body: 'A flight computer that makes no network calls, ever. A parking timer in 3.3 MB driving the Dynamic Island. A pet health record you can verify in airplane mode. The constraint is decided before the first line of code.',
-  },
-  {
     title: 'I work as a European contractor',
     body: 'Invoicing from France, one hour ahead of London, four hours of overlap with New York. No visa question, no agency in between, no intermediary reading your brief before I do.',
   },
@@ -60,6 +53,10 @@ export const proofsEn: ProofEn[] = [
 
 /** What I take on, phrased as outcomes rather than a service menu. */
 export const servicesEn = [
+  {
+    title: 'Running a web or mobile project',
+    body: 'From the first brief to production: scope, specifications, estimates, planning, budget, coordination, testing and release.',
+  },
   {
     title: 'Native iOS features in a React Native app',
     body: 'Live Activities and the Dynamic Island, App Intents for Siri and the Control Center, home screen widgets, a Watch companion, NFC. Written in Swift, bridged properly, shipped.',
@@ -71,10 +68,6 @@ export const servicesEn = [
   {
     title: 'Taking over a stalled project',
     body: 'An app someone else started and left. I find out what is really there, what it costs to finish, and whether finishing is the right call. Sometimes it is not, and I say so.',
-  },
-  {
-    title: 'Getting unblocked in App Review',
-    body: 'Repeated rejections, a privacy questionnaire that contradicts the binary, a build that will not sign. These are known problems with known fixes.',
   },
 ];
 
@@ -101,6 +94,6 @@ export const objectionsEn = [
   },
   {
     q: 'What do you not do?',
-    a: 'Flutter, native Android as a specialism, backend at scale, game development, design from scratch. I also turn down projects where an app is not the right answer, which happens more often than you would think.',
+    a: 'Flutter, native Android as a specialism, backend at scale, game development. I also turn down projects where an app is not the right answer, which happens more often than you would think.',
   },
 ];

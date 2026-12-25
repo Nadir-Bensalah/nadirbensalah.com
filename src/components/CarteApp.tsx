@@ -19,7 +19,13 @@ export default function CarteApp({
 }) {
   const en = langue === 'en';
   const lien = en ? `/en/apps` : `/realisations/${app.slug}`;
-  const date = en ? dateEn(app.sortie) : dateFr(app.sortie);
+  const date = app.bientot
+    ? en
+      ? 'coming soon to the App Store'
+      : 'bientôt sur l’App Store'
+    : en
+      ? `live since ${dateEn(app.sortie)}`
+      : `en ligne depuis le ${dateFr(app.sortie)}`;
   return (
     <article
       className="carte-app"
@@ -62,8 +68,7 @@ export default function CarteApp({
             </Link>
           </h3>
           <p className="t-micro t-3">
-            {en ? app.categoryEn : app.categorie} · {en ? 'live since' : 'en ligne depuis le'}{' '}
-            {date}
+            {en ? app.categoryEn : app.categorie} · {date}
           </p>
         </div>
       </div>
@@ -106,12 +111,12 @@ export default function CarteApp({
           {en ? 'Read more' : 'L’étude de cas'}
         </Link>
         <LienAppStore
-          url={app.appStoreUrl}
+          url={app.bientot && app.site ? app.site : app.appStoreUrl}
           app={app.slug}
           className="t-petit lien-sobre lien-action-carte"
           style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}
         >
-          App&nbsp;Store
+          {app.bientot ? en ? 'Website' : 'Le site' : <>App&nbsp;Store</>}
           <svg
             width="12"
             height="12"

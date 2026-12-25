@@ -6,20 +6,19 @@ import Footer from '@/components/en/Footer';
 import Apparait from '@/components/Apparait';
 import RangeeApps from '@/components/RangeeApps';
 import CarteApp from '@/components/CarteApp';
-import { apps, appParSlug } from '@/content/apps';
+import { appParSlug } from '@/content/apps';
 import { objectionsEn, positioningEn, proofsEn, profileEn, servicesEn } from '@/content/en/profil';
 import { alternatives } from '@/lib/langues';
 import LienEvitement from '@/components/LienEvitement';
 
 export const metadata: Metadata = {
-  title: 'React Native Developer Who Writes the Swift Too',
+  title: 'IT Project Manager & Product Engineer, France',
   description:
-    'Live Activities, App Intents, widgets and Watch apps added to React Native projects. Eight apps on the App Store. Remote from France, UK hours.',
+    'Web, iOS and Android projects run from the first brief to production, by someone who can also build them. Nine apps on the App Store. Based in France.',
   alternates: alternatives('/en'),
   openGraph: {
-    title: 'React Native Developer who writes the Swift too',
-    description:
-      'Native iOS features in React Native apps: Live Activities, App Intents, widgets, Watch. Shipped in production.',
+    title: 'Nadir Ben Salah · IT Project Manager & Product Engineer',
+    description: 'Web, iOS and Android projects, from the first brief to production.',
     url: '/en',
     images: ['/assets/images/og.png'],
     locale: 'en_GB',
@@ -105,13 +104,17 @@ export default function EnHome() {
                   }}
                 >
                   <span className="point-vert" aria-hidden />
-                  Eight apps on the App&nbsp;Store, four with native Swift modules
+                  Nine apps on the App&nbsp;Store, designed, built and shipped by me
                 </p>
               </Apparait>
 
               <Apparait retard={1}>
-                <h1 className="t-display" style={{ marginTop: 'var(--e-4)' }}>
-                  Most React Native work stops where iOS begins.
+                <h1
+                  className="t-display"
+                  style={{ marginTop: 'var(--e-4)', fontSize: 'clamp(36px, 5vw, 58px)' }}
+                >
+                  IT Project Manager
+                  <br />& Product Engineer.
                 </h1>
               </Apparait>
 
@@ -120,10 +123,9 @@ export default function EnHome() {
                   className="t-lead"
                   style={{ marginTop: 'var(--e-5)', maxWidth: 660, marginInline: 'auto' }}
                 >
-                  Live Activities, the Dynamic Island, App Intents, widgets, a Watch companion. None
-                  of them have a JavaScript equivalent, and that is usually where a project stalls.
-                  I write the Swift, bridge it properly, and ship it through App Review. AI agents
-                  speed up the work; I scope them, and I sign off on every change.
+                  I run web, iOS and Android projects from the first brief to production, and I can
+                  build them too. AI agents speed up the work; I scope them, and I sign off on every
+                  change.
                 </p>
               </Apparait>
 
@@ -137,11 +139,11 @@ export default function EnHome() {
                     marginTop: 'var(--e-6)',
                   }}
                 >
-                  <Link href="/en/ios-native-modules" className="btn btn-principal btn-large">
-                    What I can add to your app
-                  </Link>
-                  <Link href="/en/apps" className="btn btn-secondaire btn-large">
+                  <Link href="/en/apps" className="btn btn-principal btn-large">
                     See what I&apos;ve shipped
+                  </Link>
+                  <Link href="/en/hire" className="btn btn-secondaire btn-large">
+                    Hire me
                   </Link>
                 </div>
               </Apparait>
@@ -175,8 +177,8 @@ export default function EnHome() {
                   Shipping is a separate job from building.
                 </h2>
                 <p className="t-lead" style={{ maxWidth: 640 }}>
-                  Plenty of developers write code. The work really starts when it has to reach
-                  somebody&apos;s phone.
+                  Plenty of projects stop at a demo that works. The real job starts when it has to
+                  reach somebody&apos;s phone.
                 </p>
               </div>
 
@@ -215,7 +217,7 @@ export default function EnHome() {
 
               <div>
                 <Link href="/en/apps" className="btn btn-secondaire">
-                  All eight apps
+                  All my apps
                 </Link>
               </div>
             </section>
@@ -281,9 +283,8 @@ export default function EnHome() {
                   Tell me what you&apos;re building.
                 </h2>
                 <p className="t-lead" style={{ marginBottom: 'var(--e-5)' }}>
-                  A stalled project, a native feature you can&apos;t get working, a codebase
-                  somebody left behind. I reply within a day, and I say so when it isn&apos;t for
-                  me.
+                  A project to run, a role to fill, a product that has stalled. I reply within a
+                  day, and I say so when it isn&apos;t for me.
                 </p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--e-3)' }}>
                   <Link href="/en/contact" className="btn btn-principal btn-large">

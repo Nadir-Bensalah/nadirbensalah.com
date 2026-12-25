@@ -11,7 +11,7 @@ import LienEvitement from '@/components/LienEvitement';
 export const metadata: Metadata = {
   title: 'Get in Touch',
   description:
-    'A stalled project, a native iOS feature you cannot get working, a role to fill. I reply within a day, and I say so when it is not for me.',
+    'A role to fill, a project to run, a product that has stalled. I reply within a day, and I say so when it is not for me.',
   alternates: alternatives('/en/contact'),
   openGraph: {
     title: 'Get in touch',
@@ -66,9 +66,8 @@ export default function Contact() {
               </p>
               <h1 className="t-h1">Tell me what you&apos;re building.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                A native feature that will not work, a codebase somebody left behind, a role to
-                fill, or just a technical question. I reply within a day, and I say so plainly when
-                it is not for me.
+                A role to fill, a project to run, a product that has stalled, or just a technical
+                question. I reply within a day, and I say so plainly when it is not for me.
               </p>
             </div>
 

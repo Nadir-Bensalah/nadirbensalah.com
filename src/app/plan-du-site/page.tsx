@@ -28,7 +28,7 @@ export default function PlanDuSite() {
     {
       titre: 'Travailler ensemble',
       liens: [
-        { libelle: 'Mission freelance', href: '/freelance' },
+        { libelle: 'Missions', href: '/freelance' },
         { libelle: 'Recrutement & CDI', href: '/cdi' },
         { libelle: 'Avant de publier votre offre', href: '/recruter-developpeur' },
         { libelle: 'Me soumettre un problème', href: '/challenge' },
@@ -39,8 +39,11 @@ export default function PlanDuSite() {
       liens: [
         { libelle: 'Expertise React Native', href: '/expertise-react-native' },
         { libelle: 'Audit d’application React Native', href: '/audit-application-react-native' },
-        { libelle: 'Développeur mobile à Amiens', href: '/developpeur-application-mobile-amiens' },
-        { libelle: 'Développeur freelance à Amiens', href: '/developpeur-freelance-amiens' },
+        {
+          libelle: 'Applications mobiles à Amiens',
+          href: '/developpeur-application-mobile-amiens',
+        },
+        { libelle: 'Chef de projet freelance à Amiens', href: '/developpeur-freelance-amiens' },
       ],
     },
     {

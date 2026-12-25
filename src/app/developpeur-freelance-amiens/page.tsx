@@ -8,12 +8,12 @@ import { disponibilite, profil } from '@/content/profil';
 import LienEvitement from '@/components/LienEvitement';
 
 export const metadata: Metadata = {
-  title: 'Développeur freelance à Amiens',
+  title: 'Chef de projet et développeur freelance à Amiens',
   description:
-    'Développeur freelance à Amiens : applications mobiles, sites et outils métier sur mesure. Un interlocuteur unique, pas d’agence intermédiaire.',
+    'Chef de projet et développeur freelance à Amiens : applications mobiles, sites et outils métier. Un interlocuteur unique, pas d’agence intermédiaire.',
   alternates: { canonical: '/developpeur-freelance-amiens' },
   openGraph: {
-    title: 'Développeur freelance à Amiens',
+    title: 'Chef de projet et développeur freelance à Amiens',
     description: 'Applications mobiles, plateformes web et outils métier. Un seul interlocuteur.',
     url: '/developpeur-freelance-amiens',
     images: ['/assets/images/og.png'],
@@ -51,10 +51,10 @@ export default function FreelanceAmiens() {
     {
       '@context': 'https://schema.org',
       '@type': 'ProfessionalService',
-      name: `${profil.nom} · développeur freelance`,
+      name: `${profil.nom} · chef de projet et développeur freelance`,
       url: `${profil.site}/developpeur-freelance-amiens`,
       description:
-        'Développeur freelance à Amiens : applications mobiles, plateformes web et outils métier sur mesure.',
+        'Chef de projet et développeur freelance à Amiens : applications mobiles, plateformes web et outils métier sur mesure.',
       address: {
         '@type': 'PostalAddress',
         addressLocality: 'Amiens',
@@ -101,14 +101,14 @@ export default function FreelanceAmiens() {
                 Accueil
               </Link>
               <span aria-hidden> › </span>
-              <span>Développeur freelance à Amiens</span>
+              <span>Chef de projet freelance à Amiens</span>
             </nav>
 
             <div style={{ maxWidth: 740 }}>
               <p className="etiquette" style={{ marginBottom: 'var(--e-3)' }}>
                 Amiens · Hauts-de-France
               </p>
-              <h1 className="t-h1">Développeur freelance à Amiens.</h1>
+              <h1 className="t-h1">Chef de projet et développeur freelance à Amiens.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
                 Applications mobiles, plateformes web et outils métier sur mesure. Vous parlez
                 directement à la personne qui pilote et qui développe : pas de commercial, pas
@@ -139,10 +139,10 @@ export default function FreelanceAmiens() {
             <section className="article-corps">
               <h2>Ce que je fais</h2>
               <p>
-                Mon cœur de métier, c’est l’application mobile : iOS et Android, en React Native,
-                avec du code natif quand le système l’exige. Mes applications sont aujourd’hui en
-                ligne sur l’App Store, conçues, développées et publiées de bout en bout. L’une
-                d’elles porte sur le réseau de bus amiénois.
+                Je mène des projets web et mobiles du besoin à la production : cadrage, chiffrage,
+                planning, puis réalisation. Côté mobile, c’est iOS et Android, en React Native, avec
+                du code natif quand le système l’exige. Mes applications sont en ligne sur l’App
+                Store. L’une d’elles porte sur le réseau de bus amiénois.
               </p>
               <p>
                 Autour de ça, je construis ce que l’application nécessite : une API, une base de
@@ -159,14 +159,14 @@ export default function FreelanceAmiens() {
               </p>
               <p>
                 Ce que j’apporte est différent. Ce que vous dites arrive sans déformation jusqu’au
-                code, parce que la personne qui écoute est celle qui développe. Les arbitrages
-                techniques se prennent dans l’heure. Et quand quelque chose casse en production,
-                vous savez qui appeler.
+                code, parce que la personne qui écoute est celle qui pilote et qui développe. Les
+                arbitrages techniques se prennent dans l’heure. Et quand quelque chose casse en
+                production, vous savez qui appeler.
               </p>
               <p>
-                La contrepartie est réelle et je préfère l’annoncer : je suis seul. Un projet qui
-                demande cinq développeurs simultanés n’est pas pour moi, et je le dis avant de
-                commencer.
+                La contrepartie est réelle et je préfère l’annoncer : un projet qui demande cinq
+                développeurs simultanés ne se fait pas avec une seule personne, et je le dis avant
+                de commencer.
               </p>
 
               <h2>Être à Amiens, concrètement</h2>
@@ -233,7 +233,7 @@ export default function FreelanceAmiens() {
                     href="/developpeur-application-mobile-amiens"
                     className="btn btn-secondaire btn-large"
                   >
-                    Développeur mobile à Amiens
+                    Applications mobiles à Amiens
                   </Link>
                 </div>
               </div>

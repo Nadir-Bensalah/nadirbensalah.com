@@ -107,7 +107,7 @@ export default function PageGuide({
                 Me soumettre un problème
               </Link>
               <Link href="/realisations" className="btn btn-secondaire">
-                Voir les huit applications
+                Voir toutes les applications
               </Link>
             </div>
           </section>

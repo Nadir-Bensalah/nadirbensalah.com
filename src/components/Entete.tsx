@@ -7,9 +7,9 @@ import { profil } from '@/content/profil';
 import { equivalent } from '@/lib/langues';
 
 const liens = [
-  { libelle: 'Réalisations', href: '/realisations' },
   { libelle: 'Recrutement', href: '/cdi' },
-  { libelle: 'Mission freelance', href: '/freelance' },
+  { libelle: 'Réalisations', href: '/realisations' },
+  { libelle: 'Missions', href: '/freelance' },
   { libelle: 'Expertise', href: '/expertise-react-native' },
   { libelle: 'Guides', href: '/guides' },
 ];

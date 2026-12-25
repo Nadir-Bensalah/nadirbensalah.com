@@ -5,17 +5,17 @@ import Entete from '@/components/Entete';
 import Pied from '@/components/Pied';
 import Apparait from '@/components/Apparait';
 import CarteApp from '@/components/CarteApp';
-import { appParSlug, apps } from '@/content/apps';
+import { appParSlug } from '@/content/apps';
 import { disponibilite, profil } from '@/content/profil';
 import LienEvitement from '@/components/LienEvitement';
 
 export const metadata: Metadata = {
-  title: 'Développeur application mobile à Amiens',
+  title: 'Création d’application mobile à Amiens',
   description:
-    'Développeur mobile indépendant à Amiens. Applications iOS et Android en React Native, dont une sur le réseau de bus amiénois.',
+    'Applications iOS et Android pilotées et développées à Amiens, dont une sur le réseau de bus amiénois. Un chef de projet qui construit aussi.',
   alternates: { canonical: '/developpeur-application-mobile-amiens' },
   openGraph: {
-    title: 'Développeur d’applications mobiles à Amiens',
+    title: 'Création d’applications mobiles à Amiens',
     description:
       'Des applications publiées sur l’App Store, dont une construite sur les données ouvertes du réseau amiénois.',
     url: '/developpeur-application-mobile-amiens',
@@ -25,16 +25,16 @@ export const metadata: Metadata = {
 
 export default function AmiensMobile() {
   const amiens = appParSlug('amiens-bus-velam')!;
-  const autres = [apps[0], apps[1]];
+  const autres = ['ticket', 'pilou'].map((s) => appParSlug(s)!);
 
   const schema = [
     {
       '@context': 'https://schema.org',
       '@type': 'ProfessionalService',
-      name: `${profil.nom} · développeur d’applications mobiles`,
+      name: `${profil.nom} · applications mobiles`,
       url: `${profil.site}/developpeur-application-mobile-amiens`,
       description:
-        'Développeur d’applications mobiles indépendant basé à Amiens. Applications iOS et Android en React Native, de la conception à la publication.',
+        'Chef de projet informatique et Product Engineer basé à Amiens. Applications iOS et Android, du cadrage à la publication.',
       address: {
         '@type': 'PostalAddress',
         addressLocality: 'Amiens',
@@ -59,7 +59,7 @@ export default function AmiensMobile() {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Développeur mobile à Amiens',
+          name: 'Applications mobiles à Amiens',
           item: `${profil.site}/developpeur-application-mobile-amiens`,
         },
       ],
@@ -87,14 +87,14 @@ export default function AmiensMobile() {
                 Accueil
               </Link>
               <span aria-hidden> › </span>
-              <span>Développeur mobile à Amiens</span>
+              <span>Applications mobiles à Amiens</span>
             </nav>
 
             <div style={{ maxWidth: 740 }}>
               <p className="etiquette" style={{ marginBottom: 'var(--e-3)' }}>
                 Amiens · Hauts-de-France
               </p>
-              <h1 className="t-h1">Développeur d’applications mobiles à Amiens.</h1>
+              <h1 className="t-h1">Votre application mobile, pilotée et développée à Amiens.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
                 Je vis à Amiens, j’y ai fait mes études, et l’une de mes applications est construite
                 sur les données ouvertes du réseau de bus amiénois. Si vous cherchez quelqu’un de
@@ -192,7 +192,7 @@ export default function AmiensMobile() {
               <div className="section-tete">
                 <p className="etiquette">Ce que ça change</p>
                 <h2 id="t-pourquoi" className="t-h2">
-                  Vous parlez à la personne qui écrit le code.
+                  Vous parlez à la personne qui pilote et qui construit.
                 </h2>
               </div>
               <div className="grille grille-3">
@@ -207,7 +207,7 @@ export default function AmiensMobile() {
                   ],
                   [
                     'Une limite assumée',
-                    'Je suis seul. Sur un projet qui demande cinq développeurs en parallèle, je vous le dirai plutôt que d’accepter et de tenir un an.',
+                    'Un projet qui demande cinq développeurs en parallèle ne se fait pas avec une seule personne. Je vous le dirai avant de commencer.',
                   ],
                 ].map(([titre, texte], i) => (
                   <Apparait key={titre} retard={(i % 3) as 0 | 1 | 2} className="carte-creuse">
@@ -237,7 +237,7 @@ export default function AmiensMobile() {
                     href="/developpeur-freelance-amiens"
                     className="btn btn-secondaire btn-large"
                   >
-                    Développeur freelance à Amiens
+                    Chef de projet freelance à Amiens
                   </Link>
                 </div>
               </div>

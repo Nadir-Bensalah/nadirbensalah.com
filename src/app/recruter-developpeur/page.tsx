@@ -6,17 +6,17 @@ import Pied from '@/components/Pied';
 import Apparait from '@/components/Apparait';
 import CarteApp from '@/components/CarteApp';
 import BoutonCv from '@/components/BoutonCv';
-import { apps } from '@/content/apps';
+import { appParSlug } from '@/content/apps';
 import { disponibilite } from '@/content/profil';
 import LienEvitement from '@/components/LienEvitement';
 
 export const metadata: Metadata = {
-  title: 'Avant de publier votre offre de développeur',
+  title: 'Avant de publier votre offre',
   description:
     'Vous allez recevoir des dizaines de candidatures à trier. Avant ça, soixante secondes : des applications publiées, vérifiables tout de suite.',
   alternates: { canonical: '/recruter-developpeur' },
   openGraph: {
-    title: 'Avant de publier votre offre de développeur',
+    title: 'Avant de publier votre offre',
     description:
       'Soixante secondes, et des applications que vous pouvez installer pendant que vous lisez.',
     url: '/recruter-developpeur',
@@ -44,7 +44,7 @@ const coutsCaches = [
 ];
 
 export default function RecruterDeveloppeur() {
-  const troisApps = [apps[0], apps[3], apps[5]];
+  const troisApps = ['forgeme', 'dealou', 'cocomind'].map((s) => appParSlug(s)!);
 
   return (
     <>
@@ -74,12 +74,12 @@ export default function RecruterDeveloppeur() {
                 Vous alliez publier une offre. Accordez-moi soixante secondes d’abord.
               </h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                Une offre de développeur, c’est des semaines de tri, d’entretiens et de tests
-                techniques, pour répondre à une question simple : est-ce que cette personne sait
-                finir ce qu’elle commence ?
+                Une offre de chef de projet ou de développeur, c’est des semaines de tri,
+                d’entretiens et de tests, pour répondre à une question simple : est-ce que cette
+                personne sait finir ce qu’elle commence ?
               </p>
               <p className="t-lead" style={{ marginTop: 'var(--e-3)' }}>
-                Je propose de répondre à cette question tout de suite. Huit applications sont en
+                Je propose de répondre à cette question tout de suite. Neuf applications sont en
                 ligne sur l’App&nbsp;Store. Installez-en une pendant que vous lisez cette page.
               </p>
 
@@ -112,8 +112,8 @@ export default function RecruterDeveloppeur() {
                   Ce qu’une offre vous coûte avant même la première signature.
                 </h2>
                 <p className="t-lead" style={{ maxWidth: 640 }}>
-                  Rien de tout cela n’est évitable si vous recrutez un poste permanent. Mais si
-                  votre besoin est un produit à construire, il y a peut-être un chemin plus court.
+                  Tout cela reste utile. Mais une partie des réponses est déjà en ligne, et vous
+                  pouvez les vérifier avant même le premier entretien.
                 </p>
               </div>
 
@@ -131,10 +131,9 @@ export default function RecruterDeveloppeur() {
               <div className="encadre encadre--attention" style={{ maxWidth: 760 }}>
                 <div>
                   <strong style={{ color: 'var(--texte)' }}>Soyons clairs.</strong> Si vous
-                  construisez une équipe sur plusieurs années, recrutez. Un salarié et un freelance
-                  ne répondent pas au même besoin, et je ne vais pas vous raconter le contraire pour
-                  décrocher une mission. Cette page s’adresse à ceux dont le besoin réel est : « ce
-                  produit doit exister, et vite ».
+                  construisez une équipe sur plusieurs années, parlons d’un CDI. Si votre besoin est
+                  un produit qui doit exister vite, parlons d’une mission longue. Je suis ouvert aux
+                  deux, et je vous dirai laquelle me semble juste.
                 </div>
               </div>
             </section>
@@ -172,8 +171,8 @@ export default function RecruterDeveloppeur() {
               </div>
               <ul className="liste-marque" style={{ maxWidth: 720 }}>
                 <li style={{ fontSize: 16.5 }}>
-                  Une application mobile complète, de la première maquette à la publication sur les
-                  deux stores.
+                  Le pilotage d’un projet web ou mobile : besoins, spécifications, chiffrage,
+                  planning, budget et livraisons.
                 </li>
                 <li style={{ fontSize: 16.5 }}>
                   Une application existante à reprendre, stabiliser, ou faire passer la revue Apple.
@@ -187,7 +186,7 @@ export default function RecruterDeveloppeur() {
                   réellement couvrir.
                 </li>
                 <li style={{ fontSize: 16.5 }}>
-                  Et si le CDI reste la bonne réponse : je suis aussi ouvert à cette conversation.
+                  Un poste de chef de projet informatique ou de Product Engineer, en CDI.
                 </li>
               </ul>
             </section>

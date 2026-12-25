@@ -11,7 +11,7 @@ import { alternatives } from '@/lib/langues';
 import LienEvitement from '@/components/LienEvitement';
 
 export const metadata: Metadata = {
-  title: 'Les 8 applications publiées sur l’App Store',
+  title: 'Les applications publiées sur l’App Store',
   description:
     'Ce que j’ai conçu, développé et publié sur l’App Store : contexte, contraintes techniques et choix d’architecture, application par application.',
   alternates: alternatives('/realisations'),
@@ -70,14 +70,14 @@ export default function Realisations() {
               <p className="etiquette" style={{ marginBottom: 'var(--e-3)' }}>
                 Les réalisations
               </p>
-              <h1 className="t-h1">Huit applications conçues, développées et publiées.</h1>
+              <h1 className="t-h1">Neuf applications publiées, une dixième qui arrive.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                Toutes conçues, développées et publiées par mes soins. Toutes sont téléchargeables
-                aujourd’hui. Chaque étude de cas raconte la contrainte de départ, ce qu’elle a
-                imposé à l’architecture, et ce que le projet démontre.
+                Toutes conçues et développées par mes soins. Neuf sont téléchargeables aujourd’hui,
+                Voilà est en examen chez Apple. Chaque étude de cas raconte la contrainte de départ,
+                ce qu’elle a imposé à l’architecture, et ce que le projet démontre.
               </p>
               <p className="t-petit t-3" style={{ marginTop: 'var(--e-4)' }}>
-                Données relevées sur l’App&nbsp;Store le 19 septembre 2026. Aucune note ni aucun
+                Données relevées sur l’App&nbsp;Store le 25 décembre 2026. Aucune note ni aucun
                 chiffre de téléchargement n’est affiché : l’effectif réel est trop faible pour
                 signifier quoi que ce soit.
               </p>
@@ -93,8 +93,8 @@ export default function Realisations() {
                   Les applications
                 </h2>
                 <p className="t-lead" style={{ maxWidth: 620 }}>
-                  Conçues, développées, publiées et maintenues seul. Personne d’autre pour arbitrer,
-                  dessiner, corriger ou répondre à la revue Apple.
+                  De l’idée à la mise en ligne, puis le suivi : arbitrages, interface,
+                  développement, revue Apple et mises à jour.
                 </p>
               </div>
               <div className="grille grille-3">
