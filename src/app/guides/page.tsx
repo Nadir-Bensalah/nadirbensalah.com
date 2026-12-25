@@ -12,7 +12,7 @@ import LienEvitement from '@/components/LienEvitement';
 export const metadata: Metadata = {
   title: 'Guides',
   description:
-    'Ce que neuf applications publiées sur l’App Store m’ont appris : choix de technologie, revue Apple, préparation d’une soumission.',
+    'Ce que dix applications publiées sur l’App Store m’ont appris : choix de technologie, revue Apple, préparation d’une soumission.',
   alternates: alternatives('/guides'),
   openGraph: {
     title: 'Guides · Nadir Ben Salah',

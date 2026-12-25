@@ -100,7 +100,7 @@ export default function Expertise() {
               </p>
               <h1 className="t-h1">Expertise React Native : audit, conseil, reprise de projet.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                Neuf applications mobiles publiées sur l’App&nbsp;Store : sept en React Native, deux
+                Dix applications mobiles publiées sur l’App&nbsp;Store : sept en React Native, trois
                 entièrement en Swift. Trois des applications React Native embarquent du code natif
                 Swift ou Kotlin. Quand un projet React Native se bloque, c’est presque toujours à
                 l’un des endroits que je connais bien.

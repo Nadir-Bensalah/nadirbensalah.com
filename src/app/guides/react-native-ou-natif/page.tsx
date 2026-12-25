@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: guide.description,
   alternates: { canonical: '/guides/react-native-ou-natif' },
   openGraph: {
-    title: 'React Native ou natif : ce que j’ai constaté après neuf applications',
+    title: 'React Native ou natif : ce que j’ai constaté après dix applications',
     description: guide.description,
     url: '/guides/react-native-ou-natif',
     images: ['/assets/images/og.png'],
@@ -30,14 +30,14 @@ export default function Article() {
         mois.
       </p>
       <p>
-        Voici ce que neuf applications publiées m’ont appris, en commençant par le cas où la réponse
+        Voici ce que dix applications publiées m’ont appris, en commençant par le cas où la réponse
         est la moins évidente.
       </p>
 
       <h2>Ce qui a réellement exigé du natif</h2>
       <p>
-        Sur mes neuf applications publiées, <strong>sept</strong> ont un tronc commun en React
-        Native, et <strong>deux sont écrites entièrement en Swift</strong>. Les sept React Native
+        Sur mes dix applications publiées, <strong>sept</strong> ont un tronc commun en React
+        Native, et <strong>trois sont écrites entièrement en Swift</strong>. Les sept React Native
         contiennent toutes du Swift, à des degrés très différents. Jamais pour des raisons de
         performance : toujours pour des raisons d’accès au système.
       </p>
@@ -88,7 +88,7 @@ export default function Article() {
 
       <h2>Le critère qui tranche vraiment</h2>
       <p>
-        Après neuf applications, mon critère de décision n’est plus technique. Il est le suivant :{' '}
+        Après dix applications, mon critère de décision n’est plus technique. Il est le suivant :{' '}
         <strong>qui va maintenir ce code, et combien de personnes faut-il pour le faire ?</strong>
       </p>
       <p>

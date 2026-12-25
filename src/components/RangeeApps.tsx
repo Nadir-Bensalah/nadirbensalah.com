@@ -72,31 +72,33 @@ export default function RangeeApps({ langue = 'fr' }: { langue?: 'fr' | 'en' }) 
         }
         .tuile-app a { display: block; width: 100%; height: 100%; }
         .tuile-app img { width: 100%; height: 100%; border-radius: inherit; }
-        .tuile-app:nth-child(1) { --r: -10deg; --y: 14px; }
-        .tuile-app:nth-child(2) { --r: -8deg; --y: 8px; }
-        .tuile-app:nth-child(3) { --r: -6deg; --y: 4px; }
-        .tuile-app:nth-child(4) { --r: -3deg; --y: 0px; }
-        .tuile-app:nth-child(5) { --r: -1deg; --y: -3px; --s: 1.05; }
-        .tuile-app:nth-child(6) { --r: 1deg; --y: -3px; --s: 1.05; }
-        .tuile-app:nth-child(7) { --r: 3deg; --y: 0px; }
-        .tuile-app:nth-child(8) { --r: 6deg; --y: 4px; }
-        .tuile-app:nth-child(9) { --r: 8deg; --y: 8px; }
-        .tuile-app:nth-child(10) { --r: 11deg; --y: 14px; }
+        .tuile-app:nth-child(1) { --r: -11deg; --y: 15px; }
+        .tuile-app:nth-child(2) { --r: -9deg; --y: 10px; }
+        .tuile-app:nth-child(3) { --r: -7deg; --y: 6px; }
+        .tuile-app:nth-child(4) { --r: -4deg; --y: 2px; }
+        .tuile-app:nth-child(5) { --r: -2deg; --y: -1px; --s: 1.05; }
+        .tuile-app:nth-child(6) { --r: 0deg; --y: -3px; --s: 1.05; }
+        .tuile-app:nth-child(7) { --r: 2deg; --y: -1px; --s: 1.05; }
+        .tuile-app:nth-child(8) { --r: 4deg; --y: 2px; }
+        .tuile-app:nth-child(9) { --r: 7deg; --y: 6px; }
+        .tuile-app:nth-child(10) { --r: 9deg; --y: 10px; }
+        .tuile-app:nth-child(11) { --r: 11deg; --y: 15px; }
         .tuile-app:hover,
         .tuile-app:focus-within {
           transform: rotate(0deg) translateY(-6px) scale(1.12);
           z-index: 2;
           box-shadow: var(--ombre-flottant);
         }
-        /* Sur téléphone, deux rangées de cinq : sur une seule ligne, les tuiles
-           deviendraient trop petites pour le doigt. */
+        /* Sur téléphone, deux rangées centrées, six puis cinq : sur une seule
+           ligne, les tuiles deviendraient trop petites pour le doigt. */
         @media (max-width: 560px) {
           .rangee-apps {
-            display: grid;
-            grid-template-columns: repeat(5, minmax(0, 52px));
-            gap: 12px;
+            --espace-tuiles: 10px;
+            flex-wrap: wrap;
+            max-width: 372px;
+            margin-inline: auto;
           }
-          .tuile-app { width: 100%; --y: 0px !important; --s: 1 !important; }
+          .tuile-app { width: calc((100% - 5 * var(--espace-tuiles)) / 6 - 0.1px); --y: 0px !important; --s: 1 !important; }
         }
         @media (prefers-reduced-motion: reduce) {
           .tuile-app,

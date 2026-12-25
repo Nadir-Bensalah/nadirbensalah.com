@@ -39,7 +39,7 @@ export const proofsEn: ProofEn[] = [
   },
   {
     title: 'I write the native layer',
-    body: 'Six of my published apps contain Swift I wrote, and two are written in Swift from top to bottom: ActivityKit for Live Activities, App Intents for Siri and the Control Center, WidgetKit, SwiftData, a SwiftUI Watch app. That is the part most React Native teams outsource or abandon.',
+    body: 'Seven of my published apps contain Swift I wrote, and three are written in Swift from top to bottom: ActivityKit for Live Activities, App Intents for Siri and the Control Center, WidgetKit, SwiftData, a SwiftUI Watch app. That is the part most React Native teams outsource or abandon.',
   },
   {
     title: 'I ship through App Review',

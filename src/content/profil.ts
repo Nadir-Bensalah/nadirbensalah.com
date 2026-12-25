@@ -59,7 +59,7 @@ export const experiences: Experience[] = [
       'Architecture logicielle et cloud, conception UX/UI, développement mobile, web et backend.',
       'Déploiement, supervision et gestion des incidents en production. Abonnements et paiements avec Stripe et RevenueCat.',
       'Conception de Capmedia Hub, la plateforme où mes clients suivent leurs demandes, les anomalies, les livraisons et les résultats des tests.',
-      'Neuf applications mobiles conçues et publiées, dont deux entièrement en Swift.',
+      'Dix applications mobiles conçues et publiées, dont trois entièrement en Swift.',
       'Développement propulsé par l’IA : des agents (Claude Code, Codex) interviennent sur l’implémentation, l’analyse, les tests et la documentation, dans un périmètre que je définis. Je relis et je valide chaque livraison.',
     ],
   },

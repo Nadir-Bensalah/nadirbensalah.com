@@ -79,7 +79,7 @@ export default function RecruterDeveloppeur() {
                 personne sait finir ce qu’elle commence ?
               </p>
               <p className="t-lead" style={{ marginTop: 'var(--e-3)' }}>
-                Je propose de répondre à cette question tout de suite. Neuf applications sont en
+                Je propose de répondre à cette question tout de suite. Dix applications sont en
                 ligne sur l’App&nbsp;Store. Installez-en une pendant que vous lisez cette page.
               </p>
 

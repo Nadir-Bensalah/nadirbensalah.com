@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Qui je suis · Nadir Ben Salah',
     description:
-      'Le parcours, la façon de travailler, et ce que publier neuf applications m’a appris.',
+      'Le parcours, la façon de travailler, et ce que publier dix applications m’a appris.',
     url: '/a-propos',
     images: ['/assets/images/og.png'],
   },
@@ -74,12 +74,12 @@ export default function APropos() {
               </p>
               <p>
                 Sept autres sont sorties entre le 7 août et le 2 septembre 2026, onze mois après la
-                première, puis Dealou en décembre. Chacune a été choisie pour m’imposer une
-                contrainte que les précédentes n’avaient pas. Un calculateur de vol qui ne doit
-                passer <strong>aucun appel réseau</strong>, parce qu’en vol il n’y a pas de réseau.
-                Un horodateur qui doit vivre dans la Dynamic Island, donc en Swift natif, et tenir
-                en 3,3 Mo. Un carnet de santé animal dont on doit pouvoir vérifier, en mode avion,
-                qu’il n’envoie rien nulle part.
+                première, puis Runeo en novembre et Dealou en décembre. Chacune a été choisie pour
+                m’imposer une contrainte que les précédentes n’avaient pas. Un calculateur de vol
+                qui ne doit passer <strong>aucun appel réseau</strong>, parce qu’en vol il n’y a pas
+                de réseau. Un horodateur qui doit vivre dans la Dynamic Island, donc en Swift natif,
+                et tenir en 3,3 Mo. Un carnet de santé animal dont on doit pouvoir vérifier, en mode
+                avion, qu’il n’envoie rien nulle part.
               </p>
               <p>
                 C’est devenu ma façon d’apprendre : décider la contrainte avant la première ligne de
@@ -106,7 +106,7 @@ export default function APropos() {
                 les mains de quelqu’un. Entre un dépôt Git et une application installée sur le
                 téléphone d’un inconnu, il reste la signature, les fiches de magasin, les captures,
                 la revue Apple et les correctifs qui suivent la mise en ligne. C’est la partie que
-                je préfère, et celle que j’ai faite neuf fois.
+                je préfère, et celle que j’ai faite dix fois.
               </p>
 
               <h2>Comment je travaille</h2>

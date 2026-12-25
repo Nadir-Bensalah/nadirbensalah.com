@@ -125,7 +125,7 @@ export const apps: App[] = [
     appStoreId: '6851716989',
     appStoreUrl: 'https://apps.apple.com/fr/app/id6851716989',
     // Le jour de la sortie : retirer « bientot », renseigner sortie, version,
-    // majLe et tailleMo, et passer « neuf » à « dix » dans les textes du site.
+    // majLe et tailleMo, et passer « dix » à « onze » dans les textes du site.
     bientot: true,
     sortie: '',
     version: '',
@@ -164,6 +164,52 @@ export const apps: App[] = [
     site: 'https://nadir-bensalah.github.io/voila/',
   },
 
+  {
+    slug: 'runeo',
+    nom: 'Runeo - Coach Course à Pied',
+    nomCourt: 'Runeo',
+    baseline: 'Le coach de course à pied qui sait dire non.',
+    baselineEn: 'The running coach that will tell you no.',
+    categorie: 'Sport',
+    categoryEn: 'Sports',
+    appStoreId: '6813945066',
+    appStoreUrl: 'https://apps.apple.com/fr/app/id6813945066',
+    sortie: '2026-11-11',
+    version: '1.0',
+    majLe: '2026-11-11',
+    prix: 'Gratuit, avec abonnement',
+    tailleMo: 21,
+    iosMini: '18.0',
+    langues: ['Français'],
+    icone: '/assets/apps/runeo.webp',
+    captures: [
+      '/assets/shots/runeo-1.webp',
+      '/assets/shots/runeo-2.webp',
+      '/assets/shots/runeo-3.webp',
+      '/assets/shots/runeo-4.webp',
+    ],
+    probleme:
+      'Un plan trop ambitieux blesse avant la course. Runeo part de ce que l’on court vraiment, refuse un objectif irréaliste et en propose un autre, puis guide chaque séance.',
+    pourQui:
+      'Coureurs qui préparent une course et veulent un plan adapté à leur niveau, sans créer de compte.',
+    technique: [
+      'Plan calculé sur l’iPhone, sans IA, à partir de méthodes d’entraînement publiques : le même profil donne toujours le même plan',
+      'Plan qui se réajuste après des séances manquées ou un arrêt, et qui bloque deux séances dures à la suite',
+      'Séance guidée à la voix, avec l’allure et le bloc en cours sur l’écran verrouillé et dans la Dynamic Island',
+      'Application Apple Watch autonome : fréquence cardiaque, distance et allure, sans l’iPhone',
+      'Trois widgets : la séance du jour, la semaine et les jours restants avant la course',
+      'Filtre du signal GPS : un téléphone posé sur un bureau ne doit pas enregistrer de course',
+      'Aucun serveur, aucun compte : les courses restent sur l’iPhone et dans l’iCloud privé de l’utilisateur',
+    ],
+    stack: ['Swift', 'SwiftUI', 'SwiftData', 'HealthKit', 'ActivityKit', 'WidgetKit', 'watchOS'],
+    demontre: [
+      'Traduire un domaine métier en règles de calcul vérifiables',
+      'Isoler le moteur de calcul de l’interface, pour le tester sans téléphone ni GPS',
+      'Compléter les tests automatiques par des scénarios de terrain, là où aucun test ne peut remplacer une vraie course',
+    ],
+    saillant:
+      '259 tests automatisés couvrent le calcul du plan, les allures et le déroulé d’une séance.',
+  },
   {
     slug: 'ticket',
     nom: 'Ticket · Horodateur & Parking',

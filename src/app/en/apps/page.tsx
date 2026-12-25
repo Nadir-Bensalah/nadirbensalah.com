@@ -13,10 +13,10 @@ import LienEvitement from '@/components/LienEvitement';
 export const metadata: Metadata = {
   title: 'Apps I’ve Shipped on the App Store',
   description:
-    'Nine apps published on the App Store, from ActivityKit and App Intents to SwiftData and a SwiftUI Watch companion. What each one demanded.',
+    'Ten apps published on the App Store, from ActivityKit and App Intents to SwiftData and a SwiftUI Watch companion. What each one demanded.',
   alternates: alternatives('/en/apps'),
   openGraph: {
-    title: 'Nine apps on the App Store',
+    title: 'Ten apps on the App Store',
     description:
       'Designed, built and shipped end to end. Live Activities, App Intents, widgets, Watch, NFC, offline-first.',
     url: '/en/apps',
@@ -70,9 +70,9 @@ export default function Apps() {
               <p className="etiquette" style={{ marginBottom: 'var(--e-3)' }}>
                 The proof
               </p>
-              <h1 className="t-h1">Nine apps on the App&nbsp;Store, a tenth on its way.</h1>
+              <h1 className="t-h1">Ten apps on the App&nbsp;Store, an eleventh on its way.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                All designed and built by me. Nine are downloadable today, and Voilà is in App
+                All designed and built by me. Ten are downloadable today, and Voilà is in App
                 Review. Each case study covers the constraint it started from, what that forced on
                 the architecture, and what the project demonstrates.
               </p>

@@ -18,7 +18,7 @@ import LienEvitement from '@/components/LienEvitement';
 export const metadata: Metadata = {
   title: 'Nadir Ben Salah · Chef de projet informatique · Amiens',
   description:
-    'Chef de projet informatique et Product Engineer à Amiens. Applications web, iOS et Android pilotées du besoin à la production. Neuf applications publiées.',
+    'Chef de projet informatique et Product Engineer à Amiens. Applications web, iOS et Android pilotées du besoin à la production. Dix applications publiées.',
   alternates: alternatives('/'),
   openGraph: {
     title: 'Nadir Ben Salah · Chef de projet informatique & Product Engineer',
@@ -148,7 +148,7 @@ export default function Accueil() {
                     }}
                   >
                     <span className="point-vert" aria-hidden />
-                    Neuf applications en ligne sur l’App&nbsp;Store, toutes conçues, développées et
+                    Dix applications en ligne sur l’App&nbsp;Store, toutes conçues, développées et
                     publiées par mes soins
                   </p>
                 </div>
@@ -156,7 +156,10 @@ export default function Accueil() {
                 <div data-intro>
                   <h1
                     className="t-display"
-                    style={{ marginTop: 'var(--e-4)', fontSize: 'clamp(36px, 5vw, 58px)' }}
+                    style={{
+                      marginTop: 'var(--e-4)',
+                      fontSize: 'clamp(28px, min(9.2vw, max(36px, 5vw)), 58px)',
+                    }}
                   >
                     Chef de projet informatique
                     <br />& Product&nbsp;Engineer.
@@ -170,7 +173,7 @@ export default function Accueil() {
                   >
                     Je pilote des applications web, iOS et Android, du recueil des besoins jusqu’à
                     la production, et je sais les construire. Des agents IA accélèrent mon travail,
-                    sous ma supervision. Neuf des dix applications présentées ici sont installables
+                    sous ma supervision. Dix des onze applications présentées ici sont installables
                     aujourd’hui.
                   </p>
                 </div>

@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 const questions = [
   {
     q: 'Pourquoi êtes-vous indépendant aujourd’hui ?',
-    r: 'Parce que j’ai voulu vérifier que je savais mener un produit seul, du premier écran jusqu’à la revue Apple. Neuf applications plus tard, la réponse est documentée. Ce n’est pas une position de repli : c’est une période où j’ai appris ce qu’un poste salarié ne m’aurait pas appris aussi vite, notamment la publication, la maintenance et l’arbitrage de périmètre.',
+    r: 'Parce que j’ai voulu vérifier que je savais mener un produit seul, du premier écran jusqu’à la revue Apple. Dix applications plus tard, la réponse est documentée. Ce n’est pas une position de repli : c’est une période où j’ai appris ce qu’un poste salarié ne m’aurait pas appris aussi vite, notamment la publication, la maintenance et l’arbitrage de périmètre.',
   },
   {
     q: 'Pouvez-vous prendre les rênes d’un projet ?',

@@ -29,7 +29,7 @@ export default function Article() {
         exactement ? »
       </p>
       <p>
-        La bonne nouvelle, c’est que les motifs se répètent. Après neuf applications publiées, voici
+        La bonne nouvelle, c’est que les motifs se répètent. Après dix applications publiées, voici
         ceux que je rencontre le plus, et ce qu’ils signifient réellement.
       </p>
 

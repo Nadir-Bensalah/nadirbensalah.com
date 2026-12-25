@@ -70,9 +70,9 @@ export default function Realisations() {
               <p className="etiquette" style={{ marginBottom: 'var(--e-3)' }}>
                 Les réalisations
               </p>
-              <h1 className="t-h1">Neuf applications publiées, une dixième qui arrive.</h1>
+              <h1 className="t-h1">Dix applications publiées, une onzième qui arrive.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                Toutes conçues et développées par mes soins. Neuf sont téléchargeables aujourd’hui,
+                Toutes conçues et développées par mes soins. Dix sont téléchargeables aujourd’hui,
                 Voilà est en examen chez Apple. Chaque étude de cas raconte la contrainte de départ,
                 ce qu’elle a imposé à l’architecture, et ce que le projet démontre.
               </p>

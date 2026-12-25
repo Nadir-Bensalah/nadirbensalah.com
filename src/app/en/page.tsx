@@ -14,7 +14,7 @@ import LienEvitement from '@/components/LienEvitement';
 export const metadata: Metadata = {
   title: 'IT Project Manager & Product Engineer, France',
   description:
-    'Web, iOS and Android projects run from the first brief to production, by someone who can also build them. Nine apps on the App Store. Based in France.',
+    'Web, iOS and Android projects run from the first brief to production, by someone who can also build them. Ten apps on the App Store. Based in France.',
   alternates: alternatives('/en'),
   openGraph: {
     title: 'Nadir Ben Salah · IT Project Manager & Product Engineer',
@@ -104,14 +104,17 @@ export default function EnHome() {
                   }}
                 >
                   <span className="point-vert" aria-hidden />
-                  Nine apps on the App&nbsp;Store, designed, built and shipped by me
+                  Ten apps on the App&nbsp;Store, designed, built and shipped by me
                 </p>
               </Apparait>
 
               <Apparait retard={1}>
                 <h1
                   className="t-display"
-                  style={{ marginTop: 'var(--e-4)', fontSize: 'clamp(36px, 5vw, 58px)' }}
+                  style={{
+                    marginTop: 'var(--e-4)',
+                    fontSize: 'clamp(28px, min(9.2vw, max(36px, 5vw)), 58px)',
+                  }}
                 >
                   IT Project Manager
                   <br />& Product Engineer.
