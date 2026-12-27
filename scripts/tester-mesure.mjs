@@ -34,6 +34,10 @@ const PORT_CDP = 9555;
 const CHROME =
   process.env.CHROME_PATH ?? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const SANS_CLE = process.argv.includes('--sans-cle');
+/** `--seul nom` : un seul parcours, pour vérifier une correction sans tout rejouer. */
+const SEUL = process.argv.includes('--seul')
+  ? process.argv[process.argv.indexOf('--seul') + 1]
+  : '';
 const RAPPORT = process.env.RAPPORT_MESURE || path.resolve('.rapport-mesure.json');
 
 // Les coordonnées tapées pendant le test. Aucune ne doit sortir du navigateur.
@@ -776,7 +780,7 @@ const PARCOURS = SANS_CLE
         {},
         async (p) => {
           await p.va('/mentions-legales');
-          await p.clic('button', 'Ne plus mesurer');
+          await p.clic('button', 'Désactiver la mesure');
           await p.va('/');
           await p.va('/realisations');
         },
@@ -805,6 +809,7 @@ await cdp.pret;
 
 const resultats = [];
 for (const [nom, options, parcours, attentes] of PARCOURS) {
+  if (SEUL && nom !== SEUL) continue;
   process.stdout.write(`… ${nom}\n`);
   const r = await scenario(cdp, nom, options, parcours);
   r.attentes = attentes(r);
@@ -921,7 +926,10 @@ for (const r of resultats) {
 const verdicts = [
   ['aucune coordonnée dans les envois', fuites.length === 0],
   ['replay lisible (contrôle positif)', replayLisible],
-  [`saisies enregistrées et toutes masquées (${saisies.length})`, saisiesMasquees],
+  // Un parcours isolé peut ne remplir aucun formulaire : rien à contrôler alors.
+  ...(SEUL && saisies.length === 0
+    ? []
+    : [[`saisies enregistrées et toutes masquées (${saisies.length})`, saisiesMasquees]]),
   ['aucune violation de la CSP', cspKo.length === 0],
   ['aucun cookie déposé', cookies.length === 0],
 ];
