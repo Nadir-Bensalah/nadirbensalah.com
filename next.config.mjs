@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 import { imageHosts } from './image-hosts.config.mjs';
 
 /** @type {import('next').NextConfig} */
@@ -19,6 +20,18 @@ const nextConfig = {
   eslint: {
     ignoreDuringBuilds: false,
     dirs: ['src'],
+  },
+
+  // Les espaces insécables du français, posées à la compilation : voir
+  // scripts/chargeur-typographie.cjs.
+  webpack(config) {
+    config.module.rules.push({
+      test: /[\\/]src[\\/](app|components|content)[\\/].*\.tsx?$/,
+      exclude: /[\\/]src[\\/](app|components|content)[\\/]en[\\/]/,
+      enforce: 'pre',
+      loader: fileURLToPath(new URL('./scripts/chargeur-typographie.cjs', import.meta.url)),
+    });
+    return config;
   },
 
   images: {

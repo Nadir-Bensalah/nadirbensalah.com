@@ -23,7 +23,6 @@ export const profil = {
   github: 'https://github.com/Nadir-Bensalah',
   capmedia: 'https://capmedia.app',
   site: 'https://nadirbensalah.com',
-  cv: '/assets/cv/cv-nadir-ben-salah.pdf',
   siren: '814 051 769',
 } as const;
 
@@ -210,8 +209,8 @@ export const competences: GroupeCompetences[] = [
 ];
 
 /**
- * Ce qui me distingue, formulé en capacités démontrables et non en adjectifs.
- * Chaque ligne doit pouvoir être prouvée par une application publiée.
+ * Ma façon de faire : des faits, jamais des adjectifs ni des preuves réclamées
+ * par personne. Le ton du site montre, il ne cherche pas à convaincre.
  */
 export const preuves = [
   {
@@ -222,7 +221,7 @@ export const preuves = [
   {
     titre: 'Je vais jusqu’à la mise en ligne',
     texte:
-      'Mes applications sont passées par la revue Apple et sont téléchargeables aujourd’hui. Ce n’est pas un dépôt Git : c’est un produit que n’importe qui peut installer.',
+      'Après le développement viennent la signature, la fiche, la revue Apple et les correctifs qui suivent la sortie. C’est la partie que je préfère, et je l’ai menée dix fois.',
   },
   {
     titre: 'Je descends en natif quand il le faut',
@@ -232,7 +231,7 @@ export const preuves = [
   {
     titre: 'Je tiens les contraintes réelles',
     texte:
-      'Une application de vol qui ne passe aucun appel réseau. Un horodateur en 3,3 Mo. Un carnet de santé vérifiable en mode avion. La contrainte est décidée avant la première ligne de code.',
+      'Une application de vol qui ne passe aucun appel réseau. Un horodateur en 3,6 Mo. Un carnet de santé vérifiable en mode avion. La contrainte est décidée avant la première ligne de code.',
   },
 ];
 

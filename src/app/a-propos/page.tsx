@@ -4,7 +4,7 @@ import Link from 'next/link';
 import Entete from '@/components/Entete';
 import Pied from '@/components/Pied';
 import Apparait from '@/components/Apparait';
-import BoutonCv from '@/components/BoutonCv';
+
 import { disponibilite, experiences, formations, profil } from '@/content/profil';
 import { alternatives } from '@/lib/langues';
 import LienEvitement from '@/components/LienEvitement';
@@ -78,8 +78,8 @@ export default function APropos() {
                 m’imposer une contrainte que les précédentes n’avaient pas. Un calculateur de vol
                 qui ne doit passer <strong>aucun appel réseau</strong>, parce qu’en vol il n’y a pas
                 de réseau. Un horodateur qui doit vivre dans la Dynamic Island, donc en Swift natif,
-                et tenir en 3,3 Mo. Un carnet de santé animal dont on doit pouvoir vérifier, en mode
-                avion, qu’il n’envoie rien nulle part.
+                et tenir en quelques mégaoctets. Un carnet de santé animal dont on doit pouvoir
+                vérifier, en mode avion, qu’il n’envoie rien nulle part.
               </p>
               <p>
                 C’est devenu ma façon d’apprendre : décider la contrainte avant la première ligne de
@@ -231,17 +231,20 @@ export default function APropos() {
             <Apparait as="section" className="creux">
               <div style={{ maxWidth: 620 }}>
                 <h2 className="t-h2" style={{ marginBottom: 'var(--e-4)' }}>
-                  La suite
+                  Parlons-en.{' '}
                 </h2>
                 <p className="t-lead" style={{ marginBottom: 'var(--e-5)' }}>
-                  Les applications sont là pour être inspectées. Le CV est là si votre processus le
-                  demande. Et je réponds aux messages.
+                  Si un sujet vous parle, écrivez-moi. Je réponds sous {disponibilite.delaiReponse}.
                 </p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--e-3)' }}>
-                  <Link href="/realisations" className="btn btn-principal btn-large">
-                    Voir les réalisations
+                  <Link href="/contact" className="btn btn-principal btn-large">
+                    {' '}
+                    Me contacter{' '}
+                  </Link>{' '}
+                  <Link href="/realisations" className="btn btn-secondaire btn-large">
+                    {' '}
+                    Voir les réalisations{' '}
                   </Link>
-                  <BoutonCv depuis="a_propos" variante="secondaire" />
                 </div>
               </div>
             </Apparait>

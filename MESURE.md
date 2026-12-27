@@ -14,7 +14,6 @@ automatiques. Les autres sont nommés, et chacun sert une décision.
 | ---------------------- | ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | `intent_select`        | clic sur une porte de l'accueil                                     | `intention_choisie`, `destination`                                                        |
 | `cta_click`            | bouton interne, ou tout lien vers /contact, /en/contact, /challenge | `cta_id`, `cta_texte`, `cta_style`, `destination`, `vers_contact`, `emplacement`          |
-| `cv_download`          | lien vers le PDF du CV                                              | `emplacement`, `fichier`                                                                  |
 | `app_store_click`      | lien vers l'App Store                                               | `app`, `app_store_id`, `type_lien`, `emplacement`                                         |
 | `contact_click`        | lien `mailto:` ou `tel:`                                            | `moyen` (email, telephone), `emplacement`                                                 |
 | `outbound_click`       | tout autre lien externe                                             | `destination` (github, linkedin, capmedia, site_produit, autre), `domaine`, `emplacement` |
@@ -99,7 +98,6 @@ site ni dans le dépôt : il est écrit au déploiement dans
 | Signal     | Notification                                                                                                                            |
 | ---------- | --------------------------------------------------------------------------------------------------------------------------------------- |
 | `lead`     | immédiate, après confirmation de Web3Forms                                                                                              |
-| `cv`       | immédiate                                                                                                                               |
 | `prospect` | immédiate, à chaque page d'une visite arrivée par `utm_source=prospection` ou `utm_medium=email` (une fois par page et par 10 minutes)  |
 | `visite`   | immédiate, une fois par visite, à la première page (sauf prospect, qui a déjà la sienne). Se coupe avec le secret `NOTIF_VISITES = off` |
 | `lecture`  | comptée une fois par visite, pour le résumé de 19 h                                                                                     |

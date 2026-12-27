@@ -4,7 +4,9 @@ name: Résumé quotidien sur ntfy
 # la journée sur le téléphone de Nadir. Deux déclenchements (17 h et 18 h
 # UTC) : un seul tombe à 19 h à Paris, été comme hiver, le relais ignore
 # l'autre. GitHub peut retarder un déclenchement programmé de quelques
-# minutes, et le suspend si le dépôt reste soixante jours sans activité.
+# minutes, et suspend tout programme après soixante jours sans activité dans le
+# dépôt : c'est arrivé le 3 décembre 2026. La dernière étape le réactive à
+# chaque passage, ce qui remet ce compteur à zéro.
 on:
   schedule:
     - cron: '0 17 * * *'
@@ -15,6 +17,9 @@ on:
         description: 'Envoyer tout de suite, sans attendre 19 h'
         type: boolean
         default: true
+
+permissions:
+  actions: write
 
 jobs:
   resume:
@@ -31,3 +36,9 @@ jobs:
             "https://nadirbensalah.com/notifier.php?action=resume$condition")
           echo "$reponse"
           echo "$reponse" | grep -q '"ok":true'
+
+      - name: Rester actif malgré l'inactivité du dépôt
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/resume-quotidien.yml/enable"

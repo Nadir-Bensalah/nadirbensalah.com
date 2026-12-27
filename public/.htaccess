@@ -27,6 +27,10 @@ RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
 RewriteRule ^cv-numerique/?$ / [R=301,L]
 RewriteRule ^cv-numerique/(.*)$ / [R=301,L]
 
+# Le CV n'est plus sur le site (decembre 2026) : il se demande, et c'est
+# l'occasion d'une conversation. Les anciens liens menent au contact.
+RewriteRule ^assets/cv/(.*)$ /contact [R=302,L]
+
 # Portfolio et etudes de cas -> les realisations
 RewriteRule ^projets/?$ /realisations [R=301,L]
 RewriteRule ^etudes-de-cas/?$ /realisations [R=301,L]

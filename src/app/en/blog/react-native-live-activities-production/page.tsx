@@ -67,7 +67,7 @@ export default function Post() {
         For a countdown, the answer is not to update at all. Pass the end date once and let SwiftUI
         render the countdown natively with a <code>Text</code> timer. Ticket runs a full parking
         session with essentially no updates after the initial start. It is the cheapest and most
-        reliable approach, and it is what makes a 3.3 MB app feel instant.
+        reliable approach, and it is what makes a 3.6 MB app feel instant.
       </p>
       <p>
         Update only when the underlying fact changes: the user adds fifteen minutes, the train is

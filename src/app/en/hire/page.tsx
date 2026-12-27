@@ -6,7 +6,7 @@ import Footer from '@/components/en/Footer';
 import Apparait from '@/components/Apparait';
 import CarteApp from '@/components/CarteApp';
 import { appParSlug } from '@/content/apps';
-import { objectionsEn, profileEn } from '@/content/en/profil';
+import { objectionsEn } from '@/content/en/profil';
 import { alternatives } from '@/lib/langues';
 import LienEvitement from '@/components/LienEvitement';
 
@@ -106,9 +106,10 @@ export default function Hire() {
                 <Link href="/en/contact" className="btn btn-principal btn-large">
                   Tell me about the role
                 </Link>
-                <a href={profileEn.cv} download className="btn btn-secondaire btn-large">
-                  Download CV
-                </a>
+                <Link href="/en/apps" className="btn btn-secondaire btn-large">
+                  {' '}
+                  See the apps{' '}
+                </Link>
               </div>
             </div>
           </div>

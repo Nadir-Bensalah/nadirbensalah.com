@@ -489,7 +489,7 @@ const PARCOURS = SANS_CLE
         async (p) => {
           await p.va('/');
           await p.clic('[data-porte-intention="recruteur"]');
-          await p.clic('a[download]', 'Télécharger');
+          await p.va('/cdi');
           await p.va('/realisations/cocomind');
           await p.defile();
           await p.clic('a[data-app]', 'App');
@@ -515,12 +515,12 @@ const PARCOURS = SANS_CLE
             un(r, 'intent_select', (p) => p.intention_choisie === 'recruteur'),
           ],
           [
-            'CV téléchargé, intention portée',
+            'intention déclarée, portée jusqu’à la page Recrutement',
             un(
               r,
-              'cv_download',
+              '$pageview',
               (p) =>
-                p.emplacement === 'cdi_heros' &&
+                p.$pathname?.startsWith('/cdi') &&
                 p.intention === 'recruteur' &&
                 p.intention_origine === 'declaree'
             ),
@@ -568,10 +568,6 @@ const PARCOURS = SANS_CLE
           ['aucun échec d’envoi', combien(r, 'form_submit_failed') === 0],
           ['relais : UNE visite signalée pour toute la session', signaux(r, 'visite').length === 1],
           ['relais : la lecture des réalisations, une fois', signaux(r, 'lecture').length === 1],
-          [
-            'relais : CV signalé avec l’intention',
-            signaux(r, 'cv').length === 1 && signaux(r, 'cv')[0].intention === 'recruteur',
-          ],
           [
             'relais : UN message signalé',
             signaux(r, 'lead').length === 1 && signaux(r, 'lead')[0].formulaire === 'contact',

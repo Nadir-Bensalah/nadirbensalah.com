@@ -377,14 +377,13 @@ for (const [chemin, liens] of declarations) {
 console.log(`hreflang : ${declarations.size} page(s) traduites, réciprocité vérifiée.`);
 
 // ── Fichiers attendus à la racine ─────────────────────────────────────
-for (const attendu of [
-  'sitemap.xml',
-  'robots.txt',
-  '.htaccess',
-  'assets/cv/cv-nadir-ben-salah.pdf',
-]) {
+for (const attendu of ['sitemap.xml', 'robots.txt', '.htaccess']) {
   if (!existsSync(join(sortie, attendu))) problemes.push(`Fichier manquant : ${attendu}`);
 }
+
+// Le CV ne se telecharge plus : il se demande. S'il revenait dans l'export
+// par inadvertance, il serait de nouveau public et indexable.
+if (existsSync(join(sortie, 'assets', 'cv'))) problemes.push('Le CV est revenu dans l’export.');
 
 // ── Le sitemap ne doit lister que des pages réelles ───────────────────
 const sitemap = join(sortie, 'sitemap.xml');

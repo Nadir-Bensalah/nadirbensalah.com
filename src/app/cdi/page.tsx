@@ -6,19 +6,19 @@ import Pied from '@/components/Pied';
 import Apparait from '@/components/Apparait';
 import ExempleForgeMe from '@/components/ExempleForgeMe';
 import CarteApp from '@/components/CarteApp';
-import BoutonCv from '@/components/BoutonCv';
+
 import { appParSlug } from '@/content/apps';
 import { competences, disponibilite, experiences, formations, profil } from '@/content/profil';
 import LienEvitement from '@/components/LienEvitement';
 
 export const metadata: Metadata = {
-  title: 'Recrutement & CDI · le dossier complet',
+  title: 'Recrutement & CDI',
   description:
-    'Tout ce qu’un recruteur veut vérifier : parcours, niveau d’autonomie, technologies, produits livrés, disponibilité, mobilité et CV.',
+    'Chef de projet informatique à Amiens : un projet piloté en détail, mon parcours, ma façon de travailler et mes disponibilités.',
   alternates: { canonical: '/cdi' },
   openGraph: {
     title: 'Recrutement & CDI · Nadir Ben Salah',
-    description: 'Parcours, produits livrés, technologies, disponibilité et CV. En une page.',
+    description: 'Un projet en détail, mon parcours, ma façon de travailler et mes disponibilités.',
     url: '/cdi',
     images: ['/assets/images/og.png'],
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 const questions = [
   {
     q: 'Pourquoi êtes-vous indépendant aujourd’hui ?',
-    r: 'Parce que j’ai voulu vérifier que je savais mener un produit seul, du premier écran jusqu’à la revue Apple. Dix applications plus tard, la réponse est documentée. Ce n’est pas une position de repli : c’est une période où j’ai appris ce qu’un poste salarié ne m’aurait pas appris aussi vite, notamment la publication, la maintenance et l’arbitrage de périmètre.',
+    r: 'Parce que je voulais mener des produits de bout en bout, du premier écran jusqu’à la revue Apple. Je l’ai fait dix fois, et j’y ai appris la publication, la maintenance et l’arbitrage de périmètre.',
   },
   {
     q: 'Pouvez-vous prendre les rênes d’un projet ?',
@@ -48,7 +48,7 @@ const questions = [
   },
   {
     q: 'Pourquoi un CDI, après avoir monté votre propre structure ?',
-    r: 'Parce que je veux piloter un produit plus gros que ce qu’une personne seule peut porter, avec une équipe autour. Travailler seul apprend beaucoup, mais personne ne me contredit et personne ne me montre une autre façon de faire. Ce que je cherche, c’est exactement ce qui me manque aujourd’hui : des arbitrages discutés, des métiers que je ne couvre pas, et une échelle d’utilisateurs que je n’atteins pas seul. Je souhaite conserver mes projets personnels, et définir clairement leur place avec mon futur employeur.',
+    r: 'Parce que je veux piloter un produit plus gros que ce qu’une personne seule peut porter, avec une équipe autour. Des arbitrages discutés, des métiers que je ne couvre pas, et une autre échelle d’utilisateurs. Je souhaite conserver mes projets personnels, et définir clairement leur place avec mon futur employeur.',
   },
   {
     q: 'Comment utilisez-vous l’IA ?',
@@ -103,15 +103,12 @@ export default function Cdi() {
 
             <div style={{ maxWidth: 740 }}>
               <p className="etiquette" style={{ marginBottom: 'var(--e-3)' }}>
-                Pour un recruteur
+                Recrutement{' '}
               </p>
-              <h1 className="t-h1">
-                Vous avez sans doute d’autres CV ouverts. Celui-ci se vérifie en trois minutes.
-              </h1>
+              <h1 className="t-h1">Ce que je fais, et comment je travaille.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                Mes applications sont en ligne sur l’App&nbsp;Store. Vous pouvez les installer
-                pendant que vous lisez cette page. C’est la forme de preuve la plus rapide que je
-                connaisse.
+                Je prends un projet au moment du besoin et je l’accompagne jusqu’à la production.
+                Voici un projet en détail, mon parcours, et ma façon de travailler.
               </p>
 
               <div
@@ -122,7 +119,10 @@ export default function Cdi() {
                   marginTop: 'var(--e-6)',
                 }}
               >
-                <BoutonCv depuis="cdi_heros" />
+                <Link href="/contact" className="btn btn-principal btn-large">
+                  {' '}
+                  Me contacter{' '}
+                </Link>
                 <Link href="/realisations" className="btn btn-secondaire btn-large">
                   Voir les réalisations
                 </Link>
@@ -192,13 +192,12 @@ export default function Cdi() {
             {/* ── LA PREUVE ────────────────────────────────────────────── */}
             <section className="section" aria-labelledby="t-preuve">
               <div className="section-tete">
-                <p className="etiquette">La preuve, d’abord</p>
+                <p className="etiquette">Trois projets</p>
                 <h2 id="t-preuve" className="t-h2">
-                  Trois applications qui montrent trois compétences différentes.
+                  Trois applications, trois exigences différentes.
                 </h2>
                 <p className="t-lead" style={{ maxWidth: 640 }}>
-                  Pas les plus jolies : les plus révélatrices. Chacune a exigé quelque chose que les
-                  deux autres n’exigeaient pas.
+                  Chacune demandait quelque chose que les deux autres ne demandaient pas.
                 </p>
               </div>
 
@@ -212,13 +211,11 @@ export default function Cdi() {
 
               <div className="encadre encadre--astuce" style={{ maxWidth: 760 }}>
                 <div>
-                  <strong style={{ color: 'var(--texte)' }}>Comment lire ces trois-là.</strong>{' '}
-                  Ticket et Pilou sont écrits entièrement en Swift : ils prouvent que je choisis la
-                  pile au lieu de la subir, et Ticket tient en 3,3 Mo. Pilou prouve en plus que je
-                  sais modéliser un domaine métier réel et générer des documents exploitables.
-                  Amiens, lui, est en React Native avec une application Apple Watch en SwiftUI : il
-                  prouve que je sais ingérer un jeu de données ouvert normalisé et le rendre
-                  utilisable hors ligne.
+                  <strong style={{ color: 'var(--texte)' }}>Ce qu’il y a derrière.</strong> Ticket
+                  et Pilou sont écrits entièrement en Swift, parce que tout s’y passe au plus près
+                  du système. Ticket tient en 3,6 Mo. Pilou suit la santé d’un animal et prépare le
+                  carnet pour le vétérinaire. Amiens est en React Native, avec une application Apple
+                  Watch en SwiftUI, et rend les horaires du réseau consultables hors ligne.
                 </div>
               </div>
 
@@ -234,7 +231,7 @@ export default function Cdi() {
               <div className="section-tete">
                 <p className="etiquette">Les questions qui viennent</p>
                 <h2 id="t-questions" className="t-h2">
-                  Autant y répondre tout de suite.
+                  Quelques réponses.
                 </h2>
                 <p className="t-lead" style={{ maxWidth: 680 }}>
                   Ce que je cherche en équipe : un produit plus gros que ce qu’une personne seule
@@ -399,17 +396,15 @@ export default function Cdi() {
             <Apparait as="section" className="creux">
               <div style={{ maxWidth: 620 }}>
                 <h2 className="t-h2" style={{ marginBottom: 'var(--e-4)' }}>
-                  La suite vous appartient.
+                  Parlons-en.
                 </h2>
                 <p className="t-lead" style={{ marginBottom: 'var(--e-5)' }}>
-                  Un message, un appel, ou le CV en PDF si votre processus l’exige. Je réponds sous{' '}
-                  {disponibilite.delaiReponse}.
+                  Dites-moi ce que vous avez en tête. Je réponds sous {disponibilite.delaiReponse}.
                 </p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--e-3)' }}>
                   <Link href="/contact" className="btn btn-principal btn-large">
                     Me contacter
                   </Link>
-                  <BoutonCv depuis="cdi_bas" variante="secondaire" />
                 </div>
               </div>
             </Apparait>

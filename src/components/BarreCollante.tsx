@@ -2,20 +2,16 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { useIntention } from '@/components/SelecteurIntention';
-import { profil } from '@/content/profil';
 
 /**
  * La barre d'appel à l'action du mobile.
  *
  * Elle n'apparaît qu'une fois le héros dépassé, pour ne jamais recouvrir la
- * première viewport. Son libellé suit l'intention choisie si le visiteur en a
- * exprimé une : un recruteur se voit proposer le CV, un porteur de projet se
- * voit proposer l'échange.
+ * première viewport. Les mêmes deux portes pour tout le monde : regarder, ou
+ * écrire.
  */
 export default function BarreCollante() {
   const [visible, setVisible] = useState(false);
-  const intention = useIntention();
 
   useEffect(() => {
     const auDefilement = () => {
@@ -33,8 +29,6 @@ export default function BarreCollante() {
       window.removeEventListener('resize', auDefilement);
     };
   }, []);
-
-  const recruteur = intention === 'recrute';
 
   return (
     <div
@@ -58,49 +52,24 @@ export default function BarreCollante() {
         pointerEvents: visible ? 'auto' : 'none',
       }}
     >
-      {recruteur ? (
-        <>
-          <a
-            href={profil.cv}
-            download
-            className="btn btn-secondaire"
-            style={{ flex: 1 }}
-            tabIndex={visible ? 0 : -1}
-          >
-            Le CV
-          </a>
-          <Link
-            prefetch={false}
-            href="/contact"
-            className="btn btn-principal"
-            style={{ flex: 1 }}
-            tabIndex={visible ? 0 : -1}
-          >
-            Me contacter
-          </Link>
-        </>
-      ) : (
-        <>
-          <Link
-            prefetch={false}
-            href="/realisations"
-            className="btn btn-secondaire"
-            style={{ flex: 1 }}
-            tabIndex={visible ? 0 : -1}
-          >
-            Réalisations
-          </Link>
-          <Link
-            prefetch={false}
-            href="/contact"
-            className="btn btn-principal"
-            style={{ flex: 1 }}
-            tabIndex={visible ? 0 : -1}
-          >
-            Me contacter
-          </Link>
-        </>
-      )}
+      <Link
+        prefetch={false}
+        href="/realisations"
+        className="btn btn-secondaire"
+        style={{ flex: 1 }}
+        tabIndex={visible ? 0 : -1}
+      >
+        Réalisations
+      </Link>
+      <Link
+        prefetch={false}
+        href="/contact"
+        className="btn btn-principal"
+        style={{ flex: 1 }}
+        tabIndex={visible ? 0 : -1}
+      >
+        Me contacter
+      </Link>
 
       <style>{`
         @media (min-width: 860px) {

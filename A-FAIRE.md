@@ -248,23 +248,11 @@ faites pour être envoyées, pas trouvées.
 Un lien de campagne avec QR code fonctionne tel quel :
 `nadirbensalah.com/hello/entreprise?utm_source=physical&utm_medium=qr`
 
-### Le CV en PDF
+### Le CV
 
-Le fichier `public/assets/cv/cv-nadir-ben-salah.pdf` est celui d'avant la
-refonte. Il fonctionne, mais **il dit « sept applications » là où le site dit
-« huit »**. Les deux sont vrais (sept sous ton compte, une pour Perseus
-Capital), mais un recruteur qui compare les deux documents voit une
-contradiction, et c'est le genre de détail qui élimine au tri.
-
-La page d'accueil le dit maintenant en toutes lettres (« sept sous mon nom,
-une pour un client »), donc le plus urgent est réglé côté site. Reste à
-reprendre le PDF quand tu auras un moment.
-
-Deuxième point à vérifier sur le CV : les dates. Capmedia commence en
-**juillet 2024** et Decayeux se termine en **octobre 2024**. Quatre mois se
-recouvrent, sans explication. Ce n'est pas nécessairement faux, mais un
-recruteur le repère en trois secondes et le note comme question d'entretien.
-Si c'est une période de cumul, autant l'écrire.
+Retiré du site le 27 décembre 2026, à la demande de Nadir : il se demande. La
+source et le PDF sont sur son Mac, dans `Downloads/Administratif/Candidatures
+et CV/`. Les anciens liens `/assets/cv/…` mènent à la page contact.
 
 ---
 

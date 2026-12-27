@@ -6,7 +6,7 @@ import Entete from '@/components/Entete';
 import Pied from '@/components/Pied';
 import Apparait from '@/components/Apparait';
 import CarteApp from '@/components/CarteApp';
-import BoutonCv from '@/components/BoutonCv';
+
 import { appParSlug } from '@/content/apps';
 import { prospectParSlug, prospects } from '@/content/prospects';
 import { disponibilite } from '@/content/profil';
@@ -100,7 +100,6 @@ export default async function Hello({ params }: { params: Params }) {
                 <Link href="/contact" className="btn btn-principal btn-large">
                   Prendre contact
                 </Link>
-                <BoutonCv depuis={`hello_${p.slug}`} variante="secondaire" />
               </div>
             </div>
           </div>

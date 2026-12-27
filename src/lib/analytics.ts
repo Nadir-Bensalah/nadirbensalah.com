@@ -64,8 +64,6 @@ export const EVENEMENTS = {
   intention: 'intent_select',
   /** Clic sur un appel à l'action interne, ou sur tout lien vers le contact. */
   cta: 'cta_click',
-  /** Téléchargement du CV. */
-  cv: 'cv_download',
   /** Sortie vers une fiche App Store ou la page développeur. */
   appStore: 'app_store_click',
   /** Clic sur l'adresse e-mail ou le numéro de téléphone. */
@@ -384,7 +382,7 @@ export function nettoie(props: Properties): Properties {
 /* Le relais de notifications (public/notifier.php → ntfy)                  */
 /* ------------------------------------------------------------------------ */
 
-type Signal = 'visite' | 'lecture' | 'cv' | 'lead' | 'prospect';
+type Signal = 'visite' | 'lecture' | 'lead' | 'prospect';
 
 /** Les visites arrivées par un e-mail de prospection ou une page nominative. */
 const CANAUX_PROSPECTION = new Set(['email', 'prospection']);
@@ -671,7 +669,6 @@ export function initialiseMesure(): Promise<PostHog | null> {
 export function suit(evenement: NomEvenement, proprietes?: Proprietes): void {
   if (!MESURE_ACTIVE || typeof window === 'undefined' || mesureRefusee()) return;
   const ici = window.location.pathname.replace(/\.html$/, '') || '/';
-  if (evenement === EVENEMENTS.cv) signale('cv', ici, { emplacement: proprietes?.emplacement });
   // Le lead n'arrive ici qu'après la confirmation de Web3Forms (Formulaire.tsx).
   if (evenement === EVENEMENTS.leadContact || evenement === EVENEMENTS.leadChallenge) {
     signale('lead', ici, { formulaire: proprietes?.formulaire });

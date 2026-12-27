@@ -5,7 +5,7 @@ import Entete from '@/components/Entete';
 import Pied from '@/components/Pied';
 import Apparait from '@/components/Apparait';
 import CarteApp from '@/components/CarteApp';
-import BoutonCv from '@/components/BoutonCv';
+
 import { appParSlug } from '@/content/apps';
 import { disponibilite } from '@/content/profil';
 import LienEvitement from '@/components/LienEvitement';
@@ -205,7 +205,6 @@ export default function RecruterDeveloppeur() {
                   <Link href="/contact" className="btn btn-principal btn-large">
                     Me décrire votre besoin
                   </Link>
-                  <BoutonCv depuis="recruter_bas" variante="secondaire" />
                 </div>
               </div>
             </Apparait>

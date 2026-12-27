@@ -122,8 +122,8 @@ export default function MentionsLegales() {
                       est mesurée avec PostHog, hébergé dans l’Union européenne (Francfort). Sont
                       collectés : les pages consultées, la page d’arrivée, le site, le moteur ou la
                       campagne d’où vous venez, le type d’appareil et de navigateur, le pays déduit
-                      de la connexion, et les actions sur le site : clic sur un bouton,
-                      téléchargement du CV, début et envoi d’un formulaire.
+                      de la connexion, et les actions sur le site : clic sur un bouton, début et
+                      envoi d’un formulaire.
                     </p>
                     <p>
                       Les visites peuvent être rediffusées sous forme d’enregistrement des
@@ -142,12 +142,12 @@ export default function MentionsLegales() {
                     <p>
                       Certaines actions me sont aussi signalées sur mon téléphone, par
                       l’intermédiaire de mon hébergeur et du service de notification ntfy : votre
-                      arrivée sur le site, l’envoi d’un message, le téléchargement du CV, et
-                      l’arrivée par un lien que je vous ai adressé. Ces signaux ne contiennent ni
-                      votre nom, ni votre adresse, ni votre message : seulement la page consultée et
-                      la provenance de la visite. Votre adresse IP sert uniquement, sur mon
-                      hébergement, à limiter les abus : elle n’est jamais transmise, et seule une
-                      empreinte chiffrée en est gardée, vingt-quatre heures.
+                      arrivée sur le site, l’envoi d’un message, et l’arrivée par un lien que je
+                      vous ai adressé. Ces signaux ne contiennent ni votre nom, ni votre adresse, ni
+                      votre message : seulement la page consultée et la provenance de la visite.
+                      Votre adresse IP sert uniquement, sur mon hébergement, à limiter les abus :
+                      elle n’est jamais transmise, et seule une empreinte chiffrée en est gardée,
+                      vingt-quatre heures.
                     </p>
                     <p>
                       Aucune mesure n’a lieu si votre navigateur envoie le signal Global Privacy

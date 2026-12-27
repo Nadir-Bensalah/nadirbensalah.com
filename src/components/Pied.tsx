@@ -25,7 +25,6 @@ const colonnes = [
     titre: 'À propos',
     liens: [
       { libelle: 'Qui je suis', href: '/a-propos' },
-      { libelle: 'Le CV en PDF', href: '/assets/cv/cv-nadir-ben-salah.pdf' },
       { libelle: 'Me contacter', href: '/contact' },
       { libelle: 'Plan du site', href: '/plan-du-site' },
       { libelle: 'Mentions légales', href: '/mentions-legales' },

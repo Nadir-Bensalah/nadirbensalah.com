@@ -173,8 +173,7 @@ export default function Accueil() {
                   >
                     Je pilote des applications web, iOS et Android, du recueil des besoins jusqu’à
                     la production, et je sais les construire. Des agents IA accélèrent mon travail,
-                    sous ma supervision. Dix des onze applications présentées ici sont installables
-                    aujourd’hui.
+                    sous ma supervision.
                   </p>
                 </div>
 
@@ -223,7 +222,7 @@ export default function Accueil() {
             {/* ── PREUVES ──────────────────────────────────────────────── */}
             <section className="section" aria-labelledby="titre-preuves">
               <div className="section-tete">
-                <p className="etiquette">Ce qui me distingue</p>
+                <p className="etiquette">Ma façon de faire</p>
                 <h2 id="titre-preuves" className="t-h2">
                   Livrer, c’est un métier à part entière.
                 </h2>
@@ -253,7 +252,7 @@ export default function Accueil() {
                   Chaque application, une contrainte différente.
                 </h2>
                 <p className="t-lead" style={{ maxWidth: 640 }}>
-                  Un calculateur de vol qui ne passe aucun appel réseau. Un horodateur de 3,3 Mo qui
+                  Un calculateur de vol qui ne passe aucun appel réseau. Un horodateur de 3,6 Mo qui
                   vit dans la Dynamic Island. Un carnet de santé qu’on peut vérifier en mode avion.
                   Chacune a été conçue, développée et publiée de bout en bout.
                 </p>
@@ -434,9 +433,6 @@ export default function Accueil() {
                 <Link prefetch={false} href="/a-propos" className="btn btn-secondaire">
                   Le parcours complet
                 </Link>
-                <a href={profil.cv} className="btn btn-fantome" download>
-                  Télécharger le CV (PDF)
-                </a>
               </div>
             </section>
 
@@ -447,7 +443,7 @@ export default function Accueil() {
                   Disponibilité
                 </p>
                 <h2 id="titre-contact" className="t-h2" style={{ marginBottom: 'var(--e-4)' }}>
-                  Si vous cherchez quelqu’un comme moi, parlons-en.
+                  Un poste ou un projet en tête ? Parlons-en.
                 </h2>
                 <p className="t-lead" style={{ marginBottom: 'var(--e-5)' }}>
                   Ouvert à un CDI ou à une mission longue durée. Basé à {profil.ville},{' '}
@@ -457,9 +453,6 @@ export default function Accueil() {
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--e-3)' }}>
                   <Link prefetch={false} href="/contact" className="btn btn-principal btn-large">
                     Me contacter
-                  </Link>
-                  <Link prefetch={false} href="/challenge" className="btn btn-secondaire btn-large">
-                    Me soumettre un problème
                   </Link>
                 </div>
               </div>

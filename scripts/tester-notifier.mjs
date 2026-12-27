@@ -168,14 +168,9 @@ verifie(
   r.corps?.ignore === 'verification' && nouvelles().length === 0
 );
 
-// 4. Le CV
+// 4. Le CV n'est plus sur le site : ce signal n'existe plus
 r = await appel({ type: 'cv', page: '/cdi', canal: 'recherche', intention: 'recruteur' });
-n = nouvelles();
-verifie(
-  'CV : une notification',
-  n.length === 1 && n[0].title === 'CV téléchargé' && n[0].message.includes('Depuis : /cdi'),
-  JSON.stringify(n)
-);
+verifie('type inconnu (cv) : refusé, aucune notification', nouvelles().length === 0);
 
 // 5. Les prospects : une notification par page, pas de doublon
 await appel({ type: 'prospect', page: '/', ...PROVENANCE });
@@ -239,7 +234,6 @@ verifie(
   'résumé : les bons chiffres',
   resume.includes('4 visites') &&
     resume.includes('1 a regardé vos réalisations') &&
-    resume.includes('1 CV téléchargé') &&
     resume.includes('2 messages reçus') &&
     resume.includes('1 prospect est venu'),
   resume
@@ -272,7 +266,7 @@ verifie('IP de Nadir : lead ignoré', r.corps?.ignore === 'nadir' && nouvelles()
 r = await appel(null, { methode: 'GET', action: 'action=etat' });
 verifie('IP de Nadir : l’état le dit', r.corps?.exclu === true);
 r = await appel(
-  { type: 'cv', page: '/cdi' },
+  { type: 'lead', formulaire: 'contact' },
   { action: 'action=test', entetes: { ...MEME_SITE, 'X-Jeton': JETON } }
 );
 n = nouvelles();

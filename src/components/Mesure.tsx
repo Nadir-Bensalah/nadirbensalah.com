@@ -18,7 +18,7 @@ import {
  * toutes les pages, françaises et anglaises, sur tous les écrans.
  *
  * Les clics ne sont pas suivis lien par lien. Un seul écouteur, posé sur le
- * document, qualifie chaque clic sur un lien selon sa destination : CV, App
+ * document, qualifie chaque clic sur un lien selon sa destination : App
  * Store, e-mail, téléphone, site externe, appel à l'action interne. Les
  * quarante-six boutons du site sont ainsi couverts sans qu'aucun ne porte de
  * code de suivi, et un bouton ajouté demain est mesuré sans y penser.
@@ -102,10 +102,6 @@ export function qualifieClic(a: HTMLAnchorElement): [NomEvenement, Proprietes] |
   }
 
   const interne = url.origin === window.location.origin;
-
-  if (interne && /\/assets\/cv\/[^/]+\.pdf$/.test(url.pathname)) {
-    return [EVENEMENTS.cv, { emplacement, fichier: url.pathname.split('/').pop() }];
-  }
 
   if (url.hostname === 'apps.apple.com') {
     const page = contextePage(window.location.pathname);

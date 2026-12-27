@@ -141,18 +141,6 @@ writeFileSync(join(dossierSortie, 'robots.txt'), robots, 'utf8');
 console.log(`sitemap.xml : ${urls.length} URL`);
 console.log('robots.txt : écrit, une seule déclaration de sitemap');
 
-// Garde-fou : le CV est référencé sur presque toutes les pages. S'il manque
-// dans l'export, autant que le build échoue plutôt que de livrer un 404.
-const cv = join(dossierSortie, 'assets', 'cv', 'cv-nadir-ben-salah.pdf');
-try {
-  const taille = statSync(cv).size;
-  if (taille < 1024) throw new Error('fichier suspect');
-  console.log(`CV présent : ${Math.round(taille / 1024)} Ko`);
-} catch {
-  console.error(`ERREUR : le CV est absent de l'export (${cv}).`);
-  process.exit(1);
-}
-
 // Garde-fou : une page sans <title> signale un export cassé.
 const sansTitre = fichiersHtml(dossierSortie).filter(
   (f) => !/<title[^>]*>[^<]+<\/title>/.test(readFileSync(f, 'utf8'))

@@ -26,7 +26,6 @@ jobs:
           envoie "visite" '{"type":"visite","page":"/realisations/ticket","canal":"recherche","source":"","intention":"portfolio"}'
           envoie "message reçu" '{"type":"lead","formulaire":"contact","canal":"social","source":"linkedin","intention":"recruteur","landing_page":"/cdi"}'
           envoie "problème soumis" '{"type":"lead","formulaire":"challenge","canal":"recherche","intention":"projet","landing_page":"/expertise-react-native"}'
-          envoie "CV téléchargé" '{"type":"cv","page":"/cdi","canal":"recherche","intention":"recruteur"}'
           envoie "prospect" '{"type":"prospect","page":"/realisations","canal":"email","source":"prospection","campagne":"ville-albert"}'
           echo "Résumé du soir :"
           curl -s --max-time 30 -X POST -H "X-Jeton: $RESUME_JETON" "$relais?action=resume"

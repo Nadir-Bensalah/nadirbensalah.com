@@ -1,19 +1,11 @@
 /**
- * Typographie française : les espaces insécables, posées après le build.
+ * Le contrôle de la typographie française, et la langue des pages anglaises.
  *
- * En français, une espace précède « : ; ? ! » et suit « « » et précède « » ».
- * Si c'est une espace ordinaire, le navigateur peut y couper la ligne et
- * laisser un deux-points seul en début de ligne. Le site en comptait plus de
- * deux cents, dont 167 avant un « : » qui est son signe de ponctuation
- * signature.
- *
- * Le traitement se fait sur le HTML exporté plutôt que dans les sources :
- * écrire une insécable dans du JSX est invisible à la relecture, se perd au
- * copier-coller et se fait effacer par un formateur. Ici c'est systématique,
- * vérifiable, et ça ne change rien à la lecture du code.
- *
- * Seul le texte visible est traité : ni les balises, ni les scripts, ni les
- * styles, ni le JSON-LD.
+ * Les espaces insécables sont posées à la compilation par
+ * scripts/chargeur-typographie.cjs. Ici on ne corrige plus rien : on relit le
+ * HTML exporté et on arrête le build si une espace ordinaire précède encore un
+ * « : ; ? ! ». La corriger à ce stade ferait diverger le HTML et le code, et
+ * React réafficherait toute la page.
  */
 
 import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
@@ -52,8 +44,7 @@ function corriger(texte) {
   );
 }
 
-let fichiers = 0;
-let remplacements = 0;
+const oublis = [];
 let langCorriges = 0;
 
 for (const fichier of htmls(sortie)) {
@@ -75,27 +66,18 @@ for (const fichier of htmls(sortie)) {
 
   const original = readFileSync(fichier, 'utf8');
 
-  // Découper sur les balises et les blocs à ne jamais toucher, puis ne
-  // traiter que les morceaux de texte qui restent.
+  // Découper sur les balises et les blocs qui ne sont pas du texte lu.
   const morceaux = original.split(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>)/);
-
-  let compte = 0;
-  const traite = morceaux
-    .map((m) => {
-      if (!m || m.startsWith('<')) return m;
-      const corrige = corriger(m);
-      if (corrige !== m) compte++;
-      return corrige;
-    })
-    .join('');
-
-  if (traite !== original) {
-    writeFileSync(fichier, traite, 'utf8');
-    fichiers++;
-    remplacements += compte;
-    console.log(`  ${relative(sortie, fichier)} : ${compte} passage(s)`);
+  for (const m of morceaux) {
+    if (!m || m.startsWith('<') || corriger(m) === m) continue;
+    oublis.push(`${nom} : « ${m.trim().slice(0, 90)} »`);
   }
 }
 
-console.log(`Typographie : ${remplacements} passages corrigés dans ${fichiers} fichier(s).`);
 console.log(`Langue : ${langCorriges} page(s) anglaise(s) passée(s) en lang="en".`);
+if (oublis.length) {
+  console.error(`Typographie : ${oublis.length} espace(s) ordinaire(s) avant un signe :`);
+  oublis.slice(0, 20).forEach((o) => console.error(`  ✕ ${o}`));
+  process.exit(1);
+}
+console.log('Typographie : toutes les espaces insécables sont en place.');

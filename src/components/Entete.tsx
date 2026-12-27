@@ -3,7 +3,6 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { profil } from '@/content/profil';
 import { equivalent } from '@/lib/langues';
 
 const liens = [
@@ -145,18 +144,6 @@ export default function Entete() {
           English
         </Link>
 
-        {/* Le CV doit être atteignable depuis n'importe quelle page : c'est
-            le document que tout recruteur vient chercher, et le laisser au
-            bas de l'accueil revenait à le cacher. */}
-        <a
-          href={profil.cv}
-          download
-          className="btn btn-fantome cta-bureau"
-          style={{ flex: 'none' }}
-        >
-          Le CV
-        </a>
-
         <Link
           prefetch={false}
           href="/contact"
@@ -250,13 +237,6 @@ export default function Entete() {
             >
               Me contacter
             </Link>
-            <a
-              href="/assets/cv/cv-nadir-ben-salah.pdf"
-              className="btn btn-secondaire btn-large btn-bloc"
-              style={{ marginTop: 'var(--e-3)' }}
-            >
-              Télécharger le CV
-            </a>
           </nav>
         </div>
       )}

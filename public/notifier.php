@@ -10,7 +10,6 @@
  * Ce qui arrive sur le téléphone de Nadir :
  * - l'arrivée d'un visiteur, une fois par visite (coupable par la config) ;
  * - un message reçu par le formulaire (confirmé par Web3Forms) ;
- * - un CV téléchargé ;
  * - un prospect arrivé par un lien de prospection (utm_source=prospection) ;
  * - chaque soir à 19 h, le résumé de la journée.
  *
@@ -229,20 +228,19 @@ if ($action === 'resume') {
     });
     $visites = (int) ($c['visite'] ?? 0);
     $lectures = (int) ($c['lecture'] ?? 0);
-    $cv = (int) ($c['cv'] ?? 0);
     $leads = (int) ($c['lead'] ?? 0);
     $prospects = (int) ($c['prospect_visite'] ?? 0);
     $s = function (int $n, string $un, string $plusieurs): string {
         return $n . ' ' . ($n > 1 ? $plusieurs : $un);
     };
 
-    if ($visites === 0 && $leads === 0 && $cv === 0) {
+    if ($visites === 0 && $leads === 0) {
         $message = 'Aucune visite aujourd’hui.';
     } else {
         $lignes = [
             $s($visites, 'visite', 'visites')
                 . ' · ' . $s($lectures, 'a regardé vos réalisations', 'ont regardé vos réalisations'),
-            $s($cv, 'CV téléchargé', 'CV téléchargés') . ' · ' . $s($leads, 'message reçu', 'messages reçus'),
+            $s($leads, 'message reçu', 'messages reçus'),
         ];
         if ($prospects > 0) {
             $lignes[] = $s($prospects, 'prospect est venu', 'prospects sont venus') . ' par vos liens';
@@ -322,7 +320,7 @@ $formulaire = propre($brut['formulaire'] ?? '', 20);
 $emplacement = propre($brut['emplacement'] ?? '', 40);
 $test = $jetonValide && ($_GET['action'] ?? '') === 'test';
 
-if (!in_array($type, ['visite', 'lecture', 'cv', 'lead', 'prospect'], true)) {
+if (!in_array($type, ['visite', 'lecture', 'lead', 'prospect'], true)) {
     repondre(400);
 }
 
@@ -394,19 +392,6 @@ switch ($type) {
             'Le message est dans votre boîte mail.',
         ]);
         $ok = envoyerNtfy($ntfy, (string) $config['sujet'], $prefixe . $titre, implode("\n", $lignes), ['envelope_with_arrow'], 5);
-        repondre($ok ? 200 : 502, ['ok' => $ok]);
-        break;
-
-    case 'cv':
-        if (!$test && !plafondNotifications($donnees, $maintenant)) {
-            repondre(202, ['ok' => true, 'ignore' => 'plafond']);
-        }
-        $lignes = array_filter([
-            $page !== '' ? 'Depuis : ' . $page : '',
-            $provenance !== '' ? 'Venu de : ' . $provenance : '',
-            $profil !== '' ? 'Profil : ' . $profil : '',
-        ]);
-        $ok = envoyerNtfy($ntfy, (string) $config['sujet'], $prefixe . 'CV téléchargé', implode("\n", $lignes), ['page_facing_up'], 4);
         repondre($ok ? 200 : 502, ['ok' => $ok]);
         break;
 

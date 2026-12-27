@@ -23,7 +23,6 @@ export const profileEn = {
   linkedin: 'https://www.linkedin.com/in/nadir-ben-salah/',
   github: 'https://github.com/Nadir-Bensalah',
   site: 'https://nadirbensalah.com',
-  cv: '/assets/cv/cv-nadir-ben-salah.pdf',
 } as const;
 
 /** The positioning, in one paragraph: the project first, the code second. */

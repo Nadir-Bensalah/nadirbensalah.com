@@ -4,7 +4,6 @@ import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { equivalent } from '@/lib/langues';
-import { profileEn } from '@/content/en/profil';
 
 const links = [
   { label: 'Apps', href: '/en/apps' },
@@ -131,16 +130,6 @@ export default function Header() {
             Français
           </Link>
         )}
-
-        <a
-          href={profileEn.cv}
-          download
-          className="btn btn-fantome cta-bureau"
-          style={{ flex: 'none' }}
-        >
-          CV
-        </a>
-
         <Link
           prefetch={false}
           href="/en/contact"
@@ -234,14 +223,6 @@ export default function Header() {
             >
               Get in touch
             </Link>
-            <a
-              href={profileEn.cv}
-              download
-              className="btn btn-secondaire btn-large btn-bloc"
-              style={{ marginTop: 'var(--e-3)' }}
-            >
-              Download CV
-            </a>
             {other && (
               <Link
                 prefetch={false}

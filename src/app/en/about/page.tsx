@@ -75,7 +75,7 @@ export default function About() {
                 Dealou in December. Each one was chosen to force a constraint the previous ones had
                 not. A flight computer that must make <strong>no network call at all</strong>,
                 because there is no signal in a cockpit. A parking timer that has to live in the
-                Dynamic Island, so Swift, and fit in 3.3 MB. A pet health record you can verify in
+                Dynamic Island, so Swift, and fit in 3.6 MB. A pet health record you can verify in
                 airplane mode, because claiming a server does not exist is easy and proving it is
                 not.
               </p>
@@ -128,19 +128,20 @@ export default function About() {
             <Apparait as="section" className="creux">
               <div style={{ maxWidth: 620 }}>
                 <h2 className="t-h2" style={{ marginBottom: 'var(--e-4)' }}>
-                  Next
+                  Get in touch{' '}
                 </h2>
                 <p className="t-lead" style={{ marginBottom: 'var(--e-5)' }}>
-                  The apps are there to be inspected. The CV is there if your process needs it. And
-                  I answer messages.
+                  If something here speaks to you, write to me. I reply within 24 hours.
                 </p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--e-3)' }}>
-                  <Link href="/en/apps" className="btn btn-principal btn-large">
-                    See the apps
+                  <Link href="/en/contact" className="btn btn-principal btn-large">
+                    {' '}
+                    Get in touch{' '}
+                  </Link>{' '}
+                  <Link href="/en/apps" className="btn btn-secondaire btn-large">
+                    {' '}
+                    See the apps{' '}
                   </Link>
-                  <a href={profileEn.cv} download className="btn btn-secondaire btn-large">
-                    Download CV
-                  </a>
                 </div>
               </div>
             </Apparait>

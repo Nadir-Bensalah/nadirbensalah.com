@@ -18,7 +18,6 @@ const columns = [
       { label: 'Hire me', href: '/en/hire' },
       { label: 'How I work', href: '/en/about' },
       { label: 'Get in touch', href: '/en/contact' },
-      { label: 'Download CV', href: '/assets/cv/cv-nadir-ben-salah.pdf' },
     ],
   },
 ];
