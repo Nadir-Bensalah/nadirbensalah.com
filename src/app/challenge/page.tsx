@@ -9,12 +9,12 @@ import { disponibilite } from '@/content/profil';
 import LienEvitement from '@/components/LienEvitement';
 
 export const metadata: Metadata = {
-  title: 'Ne me croyez pas sur parole',
+  title: 'Un problème à regarder ?',
   description:
     'Décrivez-moi un problème technique, une architecture ou un bug. Je vous réponds avec la manière dont je l’aborderais, sans engagement.',
   alternates: { canonical: '/challenge' },
   openGraph: {
-    title: 'Ne me croyez pas sur parole',
+    title: 'Un problème à regarder ?',
     description: 'Un problème, et ma manière de l’aborder. Sans engagement.',
     url: '/challenge',
     images: ['/assets/images/og.png'],
@@ -42,13 +42,12 @@ const exemples = [
 const ceQueJeFais = [
   'Je lis le problème et je pose les questions qui manquent.',
   'Je vous écris comment je l’aborderais : la piste que je suivrais en premier, et pourquoi celle-là.',
-  'Je vous dis honnêtement si je pense que ce n’est pas mon domaine.',
+  'Je vous dis si ce n’est pas mon domaine.',
 ];
 
 const ceQueJeNeFaisPas = [
   'Je ne livre pas plusieurs jours de travail gratuit.',
   'Je ne promets pas de résoudre le problème à distance sans voir le code.',
-  'Je ne transforme pas la réponse en argumentaire commercial.',
 ];
 
 export default function Challenge() {
@@ -74,16 +73,11 @@ export default function Challenge() {
 
             <div style={{ maxWidth: 740 }}>
               <p className="etiquette" style={{ marginBottom: 'var(--e-3)' }}>
-                Une autre façon de me jauger
+                Une question technique
               </p>
-              <h1 className="t-h1">Ne me croyez pas sur parole. Donnez-moi un problème.</h1>
+              <h1 className="t-h1">Un problème technique ? Décrivez-le-moi.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                Un portfolio montre ce qui a marché. Il ne montre jamais comment quelqu’un réfléchit
-                face à une situation qu’il n’a pas choisie. Alors choisissez-en une.
-              </p>
-              <p className="t-lead" style={{ marginTop: 'var(--e-3)' }}>
-                Décrivez-moi un problème technique ou produit. Je vous réponds avec la manière dont
-                je l’aborderais. C’est tout, et c’est déjà beaucoup plus parlant qu’un CV.
+                Je vous réponds avec la manière dont je l’aborderais.
               </p>
             </div>
           </div>
@@ -112,7 +106,7 @@ export default function Challenge() {
 
             <section className="section" aria-labelledby="t-regles">
               <div className="section-tete">
-                <p className="etiquette">Les règles du jeu</p>
+                <p className="etiquette">Comment ça se passe</p>
                 <h2 id="t-regles" className="t-h2">
                   Pour que ce soit clair des deux côtés.
                 </h2>
@@ -143,11 +137,7 @@ export default function Challenge() {
               </div>
 
               <div className="encadre" style={{ maxWidth: 760 }}>
-                <div>
-                  Si l’échange est utile des deux côtés, la suite peut prendre la forme d’un audit,
-                  d’une preuve de concept ou d’une mission pilote cadrée. Mais ça ne se décide pas
-                  ici, et rien ne vous y engage.
-                </div>
+                <div>Si l’échange est utile, on peut continuer ensemble.</div>
               </div>
             </section>
 

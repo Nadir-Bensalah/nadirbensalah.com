@@ -281,8 +281,7 @@ export default function Accueil() {
                   Ce que je sais faire, et ce que ça permet.
                 </h2>
                 <p className="t-lead" style={{ maxWidth: 620 }}>
-                  Une liste de technologies ne dit rien. Voici plutôt ce que chaque bloc rend
-                  possible.
+                  Ce que chaque compétence rend possible, et les outils que j’utilise.
                 </p>
               </div>
 

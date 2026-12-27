@@ -11,7 +11,7 @@ import LienEvitement from '@/components/LienEvitement';
 export const metadata: Metadata = {
   title: 'Get in Touch',
   description:
-    'A role to fill, a project to run, a product that has stalled. I reply within a day, and I say so when it is not for me.',
+    'A role to fill, a project to run, a product that has stalled. I reply within a day.',
   alternates: alternatives('/en/contact'),
   openGraph: {
     title: 'Get in touch',
@@ -67,7 +67,7 @@ export default function Contact() {
               <h1 className="t-h1">Tell me what you&apos;re building.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
                 A role to fill, a project to run, a product that has stalled, or just a technical
-                question. I reply within a day, and I say so plainly when it is not for me.
+                question. I reply within a day.
               </p>
             </div>
 
@@ -81,8 +81,9 @@ export default function Contact() {
               }}
             >
               <Formulaire
-                titreChamp="Your project, or your role"
-                placeholder="A few lines: what the product does, who it is for, and where you are stuck. Technical detail is welcome."
+                langue="en"
+                titreChamp="The role, or the project"
+                placeholder="For a role: the title, the place, the team. For a project: what the product does, who it is for, and by when."
               />
 
               <aside style={{ display: 'flex', flexDirection: 'column', gap: 'var(--e-5)' }}>

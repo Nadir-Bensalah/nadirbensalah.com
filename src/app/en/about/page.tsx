@@ -4,7 +4,6 @@ import Link from 'next/link';
 import Header from '@/components/en/Header';
 import Footer from '@/components/en/Footer';
 import Apparait from '@/components/Apparait';
-import { profileEn } from '@/content/en/profil';
 import { alternatives } from '@/lib/langues';
 import LienEvitement from '@/components/LienEvitement';
 
@@ -63,21 +62,18 @@ export default function About() {
 
               <h2>What a year of publishing taught me</h2>
               <p>
-                In September 2025 I put my first app on the App Store. It was a party game, and
-                honestly there is nothing remarkable about it. What it taught me does not exist in
-                any tutorial: the developer account, signing, certificates, the listing, the
-                screenshots, the privacy questionnaire, and above all what App Review actually looks
-                at.
+                In September 2025 I put my first app on the App Store. It is a simple party game. It
+                taught me what you only learn by publishing: the developer account, signing,
+                certificates, the listing, the screenshots, the privacy questionnaire, and above all
+                what App Review actually looks at.
               </p>
               <p>
-                Seven more came out roughly a year later, between 7 August and 2 September 2026,
-                after eleven months of building them in parallel. Runeo followed in November and
-                Dealou in December. Each one was chosen to force a constraint the previous ones had
-                not. A flight computer that must make <strong>no network call at all</strong>,
-                because there is no signal in a cockpit. A parking timer that has to live in the
-                Dynamic Island, so Swift, and fit in 3.6 MB. A pet health record you can verify in
-                airplane mode, because claiming a server does not exist is easy and proving it is
-                not.
+                Seven more came out between 7 August and 2 September 2026, eleven months after the
+                first. Runeo followed in November and Dealou in December. Apart from ForgeMe, a
+                client project, each one forced a constraint the previous ones had not. A flight
+                computer that must make <strong>no network call at all</strong>, because there is no
+                signal in a cockpit. A parking timer that has to live in the Dynamic Island, so
+                Swift, and fit in 3.6 MB. A pet health record you can verify in airplane mode.
               </p>
               <p>
                 That has become how I work: decide the constraint before the first line of code,
@@ -113,15 +109,15 @@ export default function About() {
 
               <h2>Practicalities</h2>
               <p>
-                I am in France, so {profileEn.timezone.toLowerCase()}. I invoice as a registered
-                sole trader, which for a UK or US company is an ordinary international supplier
-                invoice, with no employer of record and no umbrella company involved.
+                I am in France, one hour ahead of London, with four hours of overlap with New York.
+                I invoice as a registered sole trader, which for a UK or US company is an ordinary
+                international supplier invoice, with no employer of record and no umbrella company
+                involved.
               </p>
               <p>
                 My written English is solid, including for code review, specs and documentation.
-                Calls are fine. I am not going to pretend to be a native speaker, and if a role
-                needs client-facing presentations in English every day, somebody else is a better
-                fit. I would rather say that now than three weeks in.
+                Calls are fine. For daily client presentations in English, a native speaker is a
+                better fit.
               </p>
             </section>
 

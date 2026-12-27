@@ -185,10 +185,9 @@ export default function Audit() {
 
                 <div className="encadre encadre--astuce" style={{ marginTop: 'var(--e-5)' }}>
                   <div>
-                    <strong style={{ color: 'var(--texte)' }}>Ce que l’audit n’est pas.</strong> Ce
-                    n’est pas un devis déguisé. Si le rapport conclut que votre application est en
-                    bon état et n’a besoin de personne, c’est ce qu’il dira. Le rapport vous
-                    appartient, y compris pour le faire exécuter par quelqu’un d’autre.
+                    <strong style={{ color: 'var(--texte)' }}>Le rapport est à vous.</strong> Vous
+                    pouvez le confier à qui vous voulez. Si votre application est en bon état, il le
+                    dira.
                   </div>
                 </div>
               </div>

@@ -12,7 +12,7 @@ import LienEvitement from '@/components/LienEvitement';
 export const metadata: Metadata = {
   title: 'Me contacter',
   description:
-    'Un poste, une mission, un projet d’application ou une question technique. Réponse sous 24 h, et je dis quand ce n’est pas pour moi.',
+    'Un poste, une mission, un projet d’application ou une question technique. Je réponds sous 24 h.',
   alternates: alternatives('/contact'),
   openGraph: {
     title: 'Me contacter · Nadir Ben Salah',
@@ -67,8 +67,7 @@ export default function Contact() {
               <h1 className="t-h1">Dites-moi ce que vous cherchez.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
                 Un poste, une mission longue, un projet à mener, ou simplement une question
-                technique. Je réponds sous {disponibilite.delaiReponse}, et je vous dis franchement
-                quand ce n’est pas pour moi.
+                technique. Je réponds sous {disponibilite.delaiReponse}.
               </p>
             </div>
 

@@ -52,7 +52,7 @@ export const experiences: Experience[] = [
     fin: 'Aujourd’hui',
     courant: true,
     faits: [
-      'Entreprise individuelle en France, doublée d’une SUARL en Tunisie. Créée en juillet 2024, pendant mes derniers mois chez Decayeux, et devenue mon activité principale à mon départ en octobre.',
+      'J’exerce sous cette enseigne depuis juillet 2024 : entreprise individuelle en France, SUARL en Tunisie. C’est mon activité principale depuis mon départ de Decayeux, en octobre 2024.',
       'Pilotage de ForgeMe depuis 2025, une application de productivité sur iOS, Android et le web. Je suis l’interlocuteur direct du dirigeant sur les sujets techniques, fonctionnels et stratégiques.',
       'Recueil des besoins, spécifications, chiffrage, planification, arbitrages budgétaires, coordination des intervenants et suivi des livraisons.',
       'Architecture logicielle et cloud, conception UX/UI, développement mobile, web et backend.',

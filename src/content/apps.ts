@@ -351,10 +351,9 @@ export const apps: App[] = [
     demontre: [
       'Ingérer et exploiter un jeu de données ouvert normalisé (GTFS) et le rendre utilisable hors ligne',
       'Porter une expérience sur trois surfaces : iPhone, Apple Watch et écran verrouillé',
-      'Dire la vérité au lecteur : quand le temps réel manque, l’horaire théorique s’affiche et c’est signalé',
+      'Quand le temps réel manque, afficher l’horaire théorique et le signaler',
     ],
-    saillant:
-      'Construite sur les données ouvertes du réseau, sans dépendre d’une API privée, et honnête sur ses propres limites.',
+    saillant: 'Construite sur les données ouvertes du réseau, sans dépendre d’une API privée.',
     apresPublication: {
       constat:
         'Après la mise en ligne, des utilisateurs ont reçu beaucoup trop de notifications : l’alerte se redéclenchait à chaque passage de bus de la plage horaire au lieu de sonner une fois. Un second défaut est apparu en déplacement : les alertes suivaient le fuseau du téléphone, et non l’heure d’Amiens.',
@@ -490,7 +489,7 @@ export const apps: App[] = [
       '/assets/shots/isogonic-4.webp',
     ],
     probleme:
-      'Donner aux pilotes un calculateur de vol qui montre son raisonnement, avec une masse et centrage traitée sérieusement là où les concurrents l’ont abandonnée.',
+      'Donner aux pilotes un calculateur de vol qui montre son raisonnement, avec un vrai calcul de masse et centrage.',
     pourQui: 'Pilotes en préparation de checkride et en vol réel, sur le référentiel FAA/ACS.',
     technique: [
       'Masse et centrage : tracé de l’enveloppe, et suivi du centre de gravité sur toute la consommation carburant, en courbe et non en segment',
@@ -550,7 +549,7 @@ export const apps: App[] = [
     demontre: [
       'Piloter un projet client : besoins, spécifications, chiffrage, planning et arbitrages budgétaires',
       'Tenir un écosystème complet : mobile, web et fonctions serveur',
-      'Assurer le suivi après la mise en ligne : l’application a été mise à jour un mois après sa sortie',
+      'Assurer le suivi après la mise en ligne : la version 1.1.9 est sortie le 25 décembre 2026',
     ],
     saillant:
       'Le projet le plus large de cette sélection : mobile, web et back-office, maintenu après la mise en ligne.',
@@ -586,7 +585,7 @@ export const apps: App[] = [
     technique: [
       'Nombre de joueurs illimité',
       'Plusieurs catégories de défis, mélangeables',
-      'Contenu ajouté régulièrement',
+
       'Mode premium qui débloque des catégories supplémentaires',
     ],
     stack: ['React Native', 'TypeScript'],

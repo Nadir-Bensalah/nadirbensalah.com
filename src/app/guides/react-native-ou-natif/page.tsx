@@ -37,8 +37,8 @@ export default function Article() {
       <h2>Ce qui a réellement exigé du natif</h2>
       <p>
         Sur mes dix applications publiées, <strong>sept</strong> ont un tronc commun en React
-        Native, et <strong>trois sont écrites entièrement en Swift</strong>. Les sept React Native
-        contiennent toutes du Swift, à des degrés très différents. Jamais pour des raisons de
+        Native, et <strong>trois sont écrites entièrement en Swift</strong>. Parmi les sept,
+        CocoMind, Qindil et Amiens embarquent du Swift écrit à la main. Jamais pour des raisons de
         performance : toujours pour des raisons d’accès au système.
       </p>
       <p>
@@ -60,10 +60,10 @@ export default function Article() {
         Watch. Une app Watch s’écrit en SwiftUI, point final. React Native ne cible pas watchOS.
       </p>
       <p>
-        Le point important : dans ces quatre cas, le natif représente une <strong>fraction</strong>{' '}
-        du code, pas la majorité. L’essentiel de l’application, les écrans, la navigation, la
-        logique métier, le stockage, reste en React Native. Écrire un module natif de 300 lignes ne
-        justifie pas de réécrire 20 000 lignes d’interface deux fois.
+        Le point important : dans Qindil et dans Amiens, le natif représente une{' '}
+        <strong>fraction</strong> du code, pas la majorité. L’essentiel de l’application, les
+        écrans, la navigation, la logique métier, le stockage, reste en React Native. Écrire un
+        module natif de 300 lignes ne justifie pas de réécrire 20 000 lignes d’interface deux fois.
       </p>
 
       <h2>Ce qui n’a jamais exigé de natif</h2>

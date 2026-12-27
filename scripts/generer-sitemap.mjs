@@ -35,7 +35,7 @@ function reglage(chemin) {
   if (chemin === '/realisations') return { priorite: '0.9', frequence: 'monthly' };
   if (chemin.startsWith('/realisations/')) return { priorite: '0.8', frequence: 'monthly' };
   if (chemin === '/contact') return { priorite: '0.9', frequence: 'yearly' };
-  if (['/cdi', '/freelance', '/recruter-developpeur', '/challenge'].includes(chemin))
+  if (['/cdi', '/freelance', '/challenge'].includes(chemin))
     return { priorite: '0.85', frequence: 'monthly' };
   if (chemin.startsWith('/guides/')) return { priorite: '0.7', frequence: 'monthly' };
   if (chemin === '/guides') return { priorite: '0.75', frequence: 'weekly' };

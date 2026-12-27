@@ -74,12 +74,10 @@ export default function Realisations() {
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
                 Toutes conçues et développées par mes soins. Dix sont téléchargeables aujourd’hui,
                 Voilà est en examen chez Apple. Chaque étude de cas raconte la contrainte de départ,
-                ce qu’elle a imposé à l’architecture, et ce que le projet démontre.
+                ce qu’elle a imposé à l’architecture, et ce que le projet m’a appris.
               </p>
               <p className="t-petit t-3" style={{ marginTop: 'var(--e-4)' }}>
-                Données relevées sur l’App&nbsp;Store le 25 décembre 2026. Aucune note ni aucun
-                chiffre de téléchargement n’est affiché : l’effectif réel est trop faible pour
-                signifier quoi que ce soit.
+                Données relevées sur l’App&nbsp;Store le 27 décembre 2026.
               </p>
             </div>
           </div>
@@ -109,18 +107,15 @@ export default function Realisations() {
             <Apparait as="section" className="creux">
               <div style={{ maxWidth: 620 }}>
                 <h2 className="t-h2" style={{ marginBottom: 'var(--e-3)' }}>
-                  Vous voulez voir comment je raisonne sur votre cas ?
+                  Un poste ou un projet en tête ?
                 </h2>
                 <p className="t-lead" style={{ marginBottom: 'var(--e-5)' }}>
-                  Décrivez un problème technique ou produit. Je vous réponds avec la manière dont je
-                  l’aborderais, sans engagement.
+                  Quelques lignes suffisent. Je réponds sous 24 h.
                 </p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--e-3)' }}>
-                  <Link href="/challenge" className="btn btn-principal btn-large">
-                    Me soumettre un problème
-                  </Link>
-                  <Link href="/contact" className="btn btn-secondaire btn-large">
-                    Me contacter
+                  <Link href="/contact" className="btn btn-principal btn-large">
+                    {' '}
+                    Me contacter{' '}
                   </Link>
                 </div>
               </div>

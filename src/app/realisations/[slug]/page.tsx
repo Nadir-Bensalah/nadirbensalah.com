@@ -44,7 +44,7 @@ function Fiche({ app }: { app: App }) {
       : ([
           ['En ligne depuis', dateFr(app.sortie)],
           ['Version', `${app.version} (mise à jour le ${dateFr(app.majLe)})`],
-          ['Poids', `${app.tailleMo} Mo`],
+          ['Poids', `${String(app.tailleMo).replace('.', ',')} Mo`],
         ] as [string, string][])),
     ['Prix', app.prix],
     ['iOS minimum', app.iosMini],

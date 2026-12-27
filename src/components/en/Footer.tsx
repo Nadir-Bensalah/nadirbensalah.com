@@ -146,7 +146,7 @@ export default function Footer() {
 
           <nav aria-label="Language">
             <p className="etiquette" style={{ marginBottom: 'var(--e-3)' }}>
-              Langue
+              Language{' '}
             </p>
             <ul
               style={{

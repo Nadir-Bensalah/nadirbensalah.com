@@ -7,6 +7,10 @@ import LienAppStore from '@/components/LienAppStore';
  * La carte d'une application dans une grille.
  * Une bordure fine, un rayon court, pas d'ombre : la carte ne flotte pas.
  */
+/** Les deux seules pastilles écrites en français, traduites côté anglais. */ const STACK_EN: Record<
+  string,
+  string
+> = { 'Audio natif': 'Native audio', 'Calcul hors ligne': 'Offline computation' };
 export default function CarteApp({
   app,
   prioritaire = false,
@@ -18,7 +22,7 @@ export default function CarteApp({
   langue?: 'fr' | 'en';
 }) {
   const en = langue === 'en';
-  const lien = en ? `/en/apps` : `/realisations/${app.slug}`;
+  const lien = `/realisations/${app.slug}`;
   const date = app.bientot
     ? en
       ? 'coming soon to the App Store'
@@ -84,7 +88,8 @@ export default function CarteApp({
             rendait invisibles à qui survole. */}
         {app.stack.slice(0, 5).map((t) => (
           <span key={t} className="pastille">
-            {t}
+            {' '}
+            {en ? (STACK_EN[t] ?? t) : t}{' '}
           </span>
         ))}
         {app.stack.length > 5 && (
@@ -108,7 +113,7 @@ export default function CarteApp({
           className="t-petit t-fort lien-action-carte"
           style={{ color: 'var(--action)' }}
         >
-          {en ? 'Read more' : 'L’étude de cas'}
+          {en ? 'Case study (in French)' : 'L’étude de cas'}
         </Link>
         <LienAppStore
           url={app.bientot && app.site ? app.site : app.appStoreUrl}

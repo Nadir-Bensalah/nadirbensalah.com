@@ -66,20 +66,19 @@ export default function APropos() {
               <h2>Ce qu’une année à publier m’a appris</h2>
               <p>
                 En septembre 2025, j’ai publié ma première application sur l’App Store. Elle
-                s’appelle Ose+, c’est un jeu de soirée, et honnêtement elle n’a rien
-                d’extraordinaire. Ce qu’elle m’a appris, en revanche, ne s’apprend nulle part
-                ailleurs : le compte développeur, la signature, les certificats, la fiche, les
-                captures, le questionnaire de confidentialité, et surtout ce qu’Apple regarde
-                réellement pendant la revue.
+                s’appelle Ose+, c’est un jeu de soirée tout simple. Elle m’a appris ce qu’on
+                n’apprend qu’en publiant : le compte développeur, la signature, les certificats, la
+                fiche, les captures, le questionnaire de confidentialité, et surtout ce qu’Apple
+                regarde réellement pendant la revue.
               </p>
               <p>
                 Sept autres sont sorties entre le 7 août et le 2 septembre 2026, onze mois après la
-                première, puis Runeo en novembre et Dealou en décembre. Chacune a été choisie pour
-                m’imposer une contrainte que les précédentes n’avaient pas. Un calculateur de vol
-                qui ne doit passer <strong>aucun appel réseau</strong>, parce qu’en vol il n’y a pas
-                de réseau. Un horodateur qui doit vivre dans la Dynamic Island, donc en Swift natif,
-                et tenir en quelques mégaoctets. Un carnet de santé animal dont on doit pouvoir
-                vérifier, en mode avion, qu’il n’envoie rien nulle part.
+                première, puis Runeo en novembre et Dealou en décembre. À part ForgeMe, un projet
+                client, chacune m’a imposé une contrainte que les précédentes n’avaient pas. Un
+                calculateur de vol qui ne doit passer <strong>aucun appel réseau</strong>, parce
+                qu’en vol il n’y a pas de réseau. Un horodateur qui doit vivre dans la Dynamic
+                Island, donc en Swift natif, et tenir en quelques mégaoctets. Un carnet de santé
+                animal dont on doit pouvoir vérifier, en mode avion, qu’il n’envoie rien nulle part.
               </p>
               <p>
                 C’est devenu ma façon d’apprendre : décider la contrainte avant la première ligne de

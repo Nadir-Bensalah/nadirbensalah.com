@@ -38,7 +38,7 @@ export const proofsEn: ProofEn[] = [
   },
   {
     title: 'I write the native layer',
-    body: 'Seven of my published apps contain Swift I wrote, and three are written in Swift from top to bottom: ActivityKit for Live Activities, App Intents for Siri and the Control Center, WidgetKit, SwiftData, a SwiftUI Watch app. That is the part most React Native teams outsource or abandon.',
+    body: 'Six of my published apps contain Swift I wrote, and three of them are Swift from top to bottom: ActivityKit for Live Activities, App Intents for Siri and the Control Center, WidgetKit, SwiftData, a SwiftUI Watch app. ',
   },
   {
     title: 'I ship through App Review',
@@ -66,7 +66,7 @@ export const servicesEn = [
   },
   {
     title: 'Taking over a stalled project',
-    body: 'An app someone else started and left. I find out what is really there, what it costs to finish, and whether finishing is the right call. Sometimes it is not, and I say so.',
+    body: 'An app someone else started and left. I find out what is really there, what it costs to finish, and whether finishing is the right call. Sometimes it is not.',
   },
 ];
 
@@ -85,11 +85,11 @@ export const objectionsEn = [
   },
   {
     q: 'Is your English good enough for daily work?',
-    a: 'Written English, yes, including code review, specs and documentation. Calls are fine. I will not pretend to be a native speaker, and if a role needs client-facing presentations in English every day, someone else is a better fit.',
+    a: 'Written English, yes, including code review, specs and documentation. Calls are fine. For daily client presentations in English, a native speaker is a better fit.',
   },
   {
     q: 'Can you take a full-time role remotely?',
-    a: 'For a contract, yes, straightforwardly. For an employed role, a company outside France needs an employer of record, which most will not set up for one developer. Worth knowing before either of us spends time on it.',
+    a: 'For a contract, yes. For an employed role, a company outside France needs an employer of record. If you already work with one, let’s talk.',
   },
   {
     q: 'What do you not do?',

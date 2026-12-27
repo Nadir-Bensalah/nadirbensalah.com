@@ -63,7 +63,6 @@ const PAGES = [
   'realisations/ticket',
   'cdi',
   'freelance',
-  'recruter-developpeur',
   'challenge',
   'contact',
   'expertise-react-native',

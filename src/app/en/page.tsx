@@ -27,7 +27,9 @@ export const metadata: Metadata = {
 };
 
 export default function EnHome() {
-  const showcase = ['ticket', 'qindil', 'isogonic'].map(appParSlug).filter((a) => a !== undefined);
+  const showcase = ['ticket', 'qindil', 'amiens-bus-velam']
+    .map(appParSlug)
+    .filter((a) => a !== undefined);
 
   const schema = [
     {
@@ -175,7 +177,7 @@ export default function EnHome() {
             {/* ── PROOF ────────────────────────────────────────────────── */}
             <section className="section" aria-labelledby="t-proof">
               <div className="section-tete">
-                <p className="etiquette">Why me</p>
+                <p className="etiquette">How I work</p>
                 <h2 id="t-proof" className="t-h2">
                   Shipping is a separate job from building.
                 </h2>
@@ -200,13 +202,14 @@ export default function EnHome() {
             {/* ── SHOWCASE ─────────────────────────────────────────────── */}
             <section className="section" aria-labelledby="t-showcase">
               <div className="section-tete">
-                <p className="etiquette">The proof</p>
+                <p className="etiquette">A few apps</p>
                 <h2 id="t-showcase" className="t-h2">
-                  Three apps, three things React Native cannot do alone.
+                  Three apps that needed Swift.
                 </h2>
                 <p className="t-lead" style={{ maxWidth: 680 }}>
                   A parking timer living in the Dynamic Island. A prayer app with a SwiftUI Watch
-                  companion and a Live Activity. A flight computer that makes no network call, ever.
+                  companion and a Live Activity. A bus app with a widget, a Watch app and the full
+                  timetable offline.
                 </p>
               </div>
 
@@ -250,7 +253,7 @@ export default function EnHome() {
               <div className="section-tete">
                 <p className="etiquette">Working with someone in France</p>
                 <h2 id="t-objections" className="t-h2">
-                  The questions you were going to ask anyway.
+                  Practical questions.
                 </h2>
               </div>
               <div style={{ maxWidth: 780 }}>
@@ -287,7 +290,7 @@ export default function EnHome() {
                 </h2>
                 <p className="t-lead" style={{ marginBottom: 'var(--e-5)' }}>
                   A project to run, a role to fill, a product that has stalled. I reply within a
-                  day, and I say so when it isn&apos;t for me.
+                  day.
                 </p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--e-3)' }}>
                   <Link href="/en/contact" className="btn btn-principal btn-large">

@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 const questions: [string, React.ReactNode][] = [
   [
-    'J’ai payé et l’application est toujours limitée',
+    'Vous avez payé et l’application est toujours limitée',
     <>
       Ouvrez l&apos;écran d&apos;achat et touchez <strong>Restaurer un achat</strong>. Ose+
       redemande alors à Apple ce que votre identifiant a acheté. Assurez-vous d&apos;être connecté
@@ -22,7 +22,7 @@ const questions: [string, React.ReactNode][] = [
     </>,
   ],
   [
-    'J’ai changé d’iPhone, dois-je racheter ?',
+    'Vous avez changé d’iPhone : faut-il racheter ?',
     <>
       Non. L&apos;achat est lié à votre identifiant Apple, pas à l&apos;appareil. Sur le nouvel
       iPhone, touchez <strong>Restaurer un achat</strong>. Le partage familial est activé : les
@@ -45,7 +45,7 @@ const questions: [string, React.ReactNode][] = [
     </>,
   ],
   [
-    'L’application n’est pas dans ma langue',
+    'L’application n’est pas dans votre langue',
     <>
       Ose+ existe en treize langues et suit celle de votre iPhone. Vous pouvez aussi en choisir une
       autre dans Réglages, à l&apos;intérieur de l&apos;application.
@@ -59,7 +59,7 @@ const questions: [string, React.ReactNode][] = [
     </>,
   ],
   [
-    'Comment supprimer mes données ?',
+    'Comment supprimer vos données ?',
     <>
       Désinstallez l&apos;application. Tout ce qu&apos;Ose+ conserve est stocké sur votre appareil
       et disparaît avec elle. Aucun compte n&apos;est créé, aucune donnée n&apos;est gardée sur un

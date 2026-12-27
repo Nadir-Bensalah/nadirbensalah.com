@@ -20,7 +20,7 @@ export default function PlanDuSite() {
       titre: 'Les pages principales',
       liens: [
         { libelle: 'Accueil', href: '/' },
-        { libelle: 'Les 8 réalisations', href: '/realisations' },
+        { libelle: 'Les réalisations', href: '/realisations' },
         { libelle: 'Qui je suis', href: '/a-propos' },
         { libelle: 'Me contacter', href: '/contact' },
       ],
@@ -30,8 +30,8 @@ export default function PlanDuSite() {
       liens: [
         { libelle: 'Missions', href: '/freelance' },
         { libelle: 'Recrutement & CDI', href: '/cdi' },
-        { libelle: 'Avant de publier votre offre', href: '/recruter-developpeur' },
-        { libelle: 'Me soumettre un problème', href: '/challenge' },
+
+        { libelle: 'Décrire un problème', href: '/challenge' },
       ],
     },
     {
@@ -43,7 +43,7 @@ export default function PlanDuSite() {
           libelle: 'Applications mobiles à Amiens',
           href: '/developpeur-application-mobile-amiens',
         },
-        { libelle: 'Chef de projet freelance à Amiens', href: '/developpeur-freelance-amiens' },
+        { libelle: 'Chef de projet indépendant à Amiens', href: '/developpeur-freelance-amiens' },
       ],
     },
     {

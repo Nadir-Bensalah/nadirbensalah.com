@@ -34,7 +34,7 @@ const modules = [
     api: 'ActivityKit',
     title: 'Live Activities and the Dynamic Island',
     body: 'A countdown, a delivery, a match score that stays on the Lock Screen and in the Dynamic Island without anyone reopening the app. Three layouts to get right (compact, minimal, expanded) and update budgets Apple enforces quietly.',
-    proof: 'Shipped in Ticket, a parking timer, and in Qindil for prayer times.',
+    proof: 'Shipped in Ticket, Runeo, Qindil and Amiens.',
     app: 'ticket',
   },
   {
@@ -49,13 +49,14 @@ const modules = [
     api: 'WidgetKit',
     title: 'Home screen and Lock Screen widgets',
     body: 'The widget itself is straightforward. The part that breaks is data: an App Group, a shared store, and a refresh policy that decides when iOS actually redraws it. Most widgets that show stale data fail here.',
-    proof: 'Widgets in Pilou, Amiens and Qindil, each reading data the React Native side writes.',
+    proof:
+      'Widgets in Amiens and Qindil read data the React Native side writes. The one in Pilou is Swift all the way.',
     app: 'pilou',
   },
   {
     api: 'SwiftUI + WatchConnectivity',
     title: 'An Apple Watch companion',
-    body: 'React Native does not run on watchOS. The watch app is SwiftUI, full stop. What can be shared is the model and the logic; what has to be written twice is the interface. Worth knowing before anyone promises otherwise.',
+    body: 'React Native does not run on watchOS. The watch app is SwiftUI, full stop. What can be shared is the model and the logic; what has to be written twice is the interface. ',
     proof: 'Watch apps in Qindil and in Amiens · Bus & Vélam.',
     app: 'qindil',
   },
@@ -120,8 +121,7 @@ export default function NativeModules() {
               <h1 className="t-h1">Native iOS features, added to your React Native app.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
                 Your app works. Then someone asks for a Live Activity, a widget, a Siri shortcut or
-                a Watch app, and the JavaScript runs out. That is the moment most teams either drop
-                the feature or hire an iOS contractor who does not know the codebase.
+                a Watch app, and the JavaScript runs out. That is the part I write.
               </p>
 
               <div
@@ -208,7 +208,7 @@ export default function NativeModules() {
 
             <section className="section" aria-labelledby="t-proof">
               <div className="section-tete">
-                <p className="etiquette">Installed, not described</p>
+                <p className="etiquette">On the App Store</p>
                 <h2 id="t-proof" className="t-h2">
                   You can download these right now.
                 </h2>

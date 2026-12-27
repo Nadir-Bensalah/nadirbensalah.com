@@ -155,7 +155,6 @@ export function contextePage(chemin: string): ContextePage {
         ? { page_type: 'etude_de_cas', langue, contenu_id: second, signal: 'portfolio' }
         : { page_type: 'realisations', langue, signal: 'portfolio' };
     case 'cdi':
-    case 'recruter-developpeur':
       return { page_type: 'recrutement', langue, contenu_id: premier, signal: 'recruteur' };
     case 'freelance':
     case 'audit-application-react-native':

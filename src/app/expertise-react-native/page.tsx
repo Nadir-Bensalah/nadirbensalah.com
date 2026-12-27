@@ -58,7 +58,7 @@ const interventions = [
 ];
 
 export default function Expertise() {
-  const vitrine = ['ticket', 'amiens-bus-velam', 'isogonic'].map((s) => appParSlug(s)!);
+  const vitrine = ['ticket', 'amiens-bus-velam', 'qindil'].map((s) => appParSlug(s)!);
 
   const schema = {
     '@context': 'https://schema.org',
@@ -101,9 +101,9 @@ export default function Expertise() {
               <h1 className="t-h1">Expertise React Native : audit, conseil, reprise de projet.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
                 Dix applications mobiles publiées sur l’App&nbsp;Store : sept en React Native, trois
-                entièrement en Swift. Trois des applications React Native embarquent du code natif
-                Swift ou Kotlin. Quand un projet React Native se bloque, c’est presque toujours à
-                l’un des endroits que je connais bien.
+                entièrement en Swift. CocoMind, Qindil et Amiens, en React Native, embarquent aussi
+                du code natif. Quand un projet React Native se bloque, c’est presque toujours à l’un
+                des endroits que je connais bien.
               </p>
 
               <div
@@ -121,7 +121,7 @@ export default function Expertise() {
                   L’audit d’application
                 </Link>
                 <Link href="/challenge" className="btn btn-secondaire btn-large">
-                  Me soumettre un problème
+                  Décrire un problème
                 </Link>
               </div>
             </div>

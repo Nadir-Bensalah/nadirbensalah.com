@@ -13,7 +13,7 @@ import LienEvitement from '@/components/LienEvitement';
 export const metadata: Metadata = {
   title: 'Hire an IT Project Manager & Product Engineer',
   description:
-    'IT project manager and product engineer in France, for contracts and full-time roles. European invoicing, hours that overlap with the UK and US East Coast.',
+    'IT project manager and product engineer in France, for a permanent role or a long-term contract. Hours that overlap with the UK and US East Coast.',
   alternates: alternatives('/en/hire'),
   openGraph: {
     title: 'Available for project management and product roles',
@@ -28,11 +28,11 @@ export const metadata: Metadata = {
 const fits = [
   {
     title: 'A web or mobile project that needs an owner',
-    body: 'Requirements, specifications, estimates, planning, budget, coordination and delivery. This is what I have been doing on ForgeMe since 2025, and I can build part of it myself.',
+    body: 'Requirements, specifications, estimates, planning, budget, coordination and delivery. This is what I have been doing on ForgeMe since 2025, and I build it too.',
   },
   {
     title: 'A native feature nobody on the team can build',
-    body: 'Live Activities, App Intents, a widget, a Watch app. Usually a short, sharply defined engagement: I write the Swift, bridge it, and hand it back documented.',
+    body: 'Live Activities, App Intents, a widget, a Watch app. I write the Swift, bridge it, and hand it back documented.',
   },
   {
     title: 'A React Native codebase in trouble',
@@ -90,9 +90,9 @@ export default function Hire() {
               </p>
               <h1 className="t-h1">Available for project management and product roles.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                Remote from France. One hour ahead of London, four usable hours with New York. I
-                invoice as a registered European sole trader, which for a UK or US company is an
-                ordinary international supplier invoice.
+                Open to a permanent role or a long-term contract, remote from France. One hour ahead
+                of London, four usable hours with New York. I invoice as a registered European sole
+                trader, which for a UK or US company is an ordinary international supplier invoice.
               </p>
 
               <div
@@ -107,8 +107,7 @@ export default function Hire() {
                   Tell me about the role
                 </Link>
                 <Link href="/en/apps" className="btn btn-secondaire btn-large">
-                  {' '}
-                  See the apps{' '}
+                  See the apps
                 </Link>
               </div>
             </div>
@@ -138,14 +137,10 @@ export default function Hire() {
 
             <section className="section" aria-labelledby="t-proof">
               <div className="section-tete">
-                <p className="etiquette">Verifiable now</p>
+                <p className="etiquette">Already online</p>
                 <h2 id="t-proof" className="t-h2">
-                  Install one while you read this.
+                  Three apps you can install.
                 </h2>
-                <p className="t-lead" style={{ maxWidth: 660 }}>
-                  A technical test measures what somebody does in an hour, under pressure, on an
-                  artificial problem. This measures what I ship, in production, to strangers.
-                </p>
               </div>
               <div className="grille grille-3">
                 {showcase.map((app, i) => (
@@ -160,7 +155,7 @@ export default function Hire() {
               <div className="section-tete">
                 <p className="etiquette">The practical questions</p>
                 <h2 id="t-questions" className="t-h2">
-                  Answered before you have to ask.
+                  A few answers.
                 </h2>
               </div>
               <div style={{ maxWidth: 780 }}>
@@ -195,7 +190,7 @@ export default function Hire() {
                   What are you working on?
                 </h2>
                 <p className="t-lead" style={{ marginBottom: 'var(--e-5)' }}>
-                  A few lines is enough. I reply within a day, and I say so when it is not for me.
+                  A few lines is enough. I reply within a day.
                 </p>
                 <Link href="/en/contact" className="btn btn-principal btn-large">
                   Get in touch

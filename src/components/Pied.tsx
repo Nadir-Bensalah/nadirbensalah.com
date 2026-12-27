@@ -18,7 +18,7 @@ const colonnes = [
       { libelle: 'Recrutement & CDI', href: '/cdi' },
       { libelle: 'Missions', href: '/freelance' },
       { libelle: 'Applications à Amiens', href: '/developpeur-application-mobile-amiens' },
-      { libelle: 'Soumettre un problème', href: '/challenge' },
+      { libelle: 'Décrire un problème', href: '/challenge' },
     ],
   },
   {

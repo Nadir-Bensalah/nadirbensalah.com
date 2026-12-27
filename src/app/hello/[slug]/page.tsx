@@ -82,8 +82,7 @@ export default async function Hello({ params }: { params: Params }) {
               </p>
               <h1 className="t-h1">Bonjour {p.entreprise}.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                Cette page existe parce que j’aimerais travailler avec vous. Elle n’est pas
-                référencée et n’est envoyée à personne d’autre.
+                J’ai écrit cette page pour vous.
               </p>
               <p className="t-lead" style={{ marginTop: 'var(--e-3)' }}>
                 {p.accroche}
@@ -149,8 +148,7 @@ export default async function Hello({ params }: { params: Params }) {
                   Si ça vous parle, un message suffit.
                 </h2>
                 <p className="t-lead" style={{ marginBottom: 'var(--e-5)' }}>
-                  Et si ce n’est pas le moment, ça se dit aussi. Je réponds sous{' '}
-                  {disponibilite.delaiReponse}.
+                  Je réponds sous {disponibilite.delaiReponse}.
                 </p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--e-3)' }}>
                   <Link href="/contact" className="btn btn-principal btn-large">

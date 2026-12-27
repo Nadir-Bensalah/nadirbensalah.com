@@ -38,7 +38,7 @@ export default function RefusMesure() {
           setRefuse(!refuse);
         }}
       >
-        {refuse ? 'Réactiver la mesure d’audience' : 'Ne plus mesurer mes visites'}
+        {refuse ? 'Réactiver la mesure d’audience' : 'Désactiver la mesure d’audience'}
       </button>{' '}
       <span className="t-petit t-3" role="status">
         {refuse

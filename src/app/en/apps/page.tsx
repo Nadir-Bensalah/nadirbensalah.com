@@ -68,18 +68,16 @@ export default function Apps() {
 
             <div style={{ maxWidth: 740 }}>
               <p className="etiquette" style={{ marginBottom: 'var(--e-3)' }}>
-                The proof
+                Apps
               </p>
               <h1 className="t-h1">Ten apps on the App&nbsp;Store, an eleventh on its way.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
                 All designed and built by me. Ten are downloadable today, and Voilà is in App
-                Review. Each case study covers the constraint it started from, what that forced on
-                the architecture, and what the project demonstrates.
+                Review. Each case study, in French for now, covers the constraint it started from,
+                what that forced on the architecture, and what the project taught me.
               </p>
               <p className="t-petit t-3" style={{ marginTop: 'var(--e-4)' }}>
-                Figures taken from the App&nbsp;Store on 25 December 2026. No ratings and no
-                download numbers are shown: the real sample is far too small to mean anything, and
-                inventing one would be worse than showing nothing.
+                Figures taken from the App&nbsp;Store on 27 December 2026.
               </p>
             </div>
           </div>

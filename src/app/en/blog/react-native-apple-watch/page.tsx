@@ -25,8 +25,7 @@ export default function Post() {
     <ArticlePage article={article}>
       <p>
         React Native does not run on watchOS. There is no configuration flag, no community fork
-        worth depending on, and no realistic prospect of one. The watch app is SwiftUI, and if
-        somebody tells you otherwise they are either selling something or have not shipped one.
+        worth depending on, and no realistic prospect of one. The watch app is SwiftUI.
       </p>
       <p>
         That is the disappointing half. The useful half is that this matters far less than teams

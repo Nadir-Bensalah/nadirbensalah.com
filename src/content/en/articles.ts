@@ -25,7 +25,7 @@ export const articles: Article[] = [
     slug: 'react-native-app-intents-after-sirikit',
     title: 'App Intents in React Native, now that SiriKit is gone',
     description:
-      'Apple deprecated SiriKit at WWDC 2026. Since iOS 27 an app still using it is invisible to Siri. Here is what to write instead, from a React Native project.',
+      'Apple deprecated SiriKit at WWDC 2026. Since iOS 27 an app still using it is invisible to Siri. Here is what to write instead in a React Native project.',
     intent:
       'A developer whose Siri integration stopped receiving traffic, looking for the current answer.',
     published: '2026-09-19',
@@ -43,7 +43,7 @@ export const articles: Article[] = [
     published: '2026-09-19',
     minutes: 8,
     standfirst:
-      'Every tutorial stops at the hello world in the Dynamic Island. This is what happens after that, learned from shipping two of them.',
+      'Every tutorial stops at the hello world in the Dynamic Island. This is what happens after that, learned from shipping them in my own apps.',
   },
   {
     slug: 'react-native-apple-watch',
@@ -54,8 +54,7 @@ export const articles: Article[] = [
       'A team being asked for a Watch app and trying to find out whether their stack allows it.',
     published: '2026-09-19',
     minutes: 6,
-    standfirst:
-      'The honest answer disappoints people, so most articles avoid giving it. Here it is, along with the architecture that does work.',
+    standfirst: 'The watch app has to be SwiftUI. Here is the architecture that works.',
   },
 ];
 

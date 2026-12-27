@@ -125,15 +125,14 @@ export default function AmiensMobile() {
             {/* ── LA PREUVE LOCALE ─────────────────────────────────────── */}
             <section className="section" aria-labelledby="t-local">
               <div className="section-tete">
-                <p className="etiquette">La preuve locale</p>
+                <p className="etiquette">À Amiens</p>
                 <h2 id="t-local" className="t-h2">
                   J’ai développé une application pour le réseau de bus d’Amiens.
                 </h2>
                 <p className="t-lead" style={{ maxWidth: 680 }}>
-                  Pas une démonstration : une application publiée sur l’App&nbsp;Store, utilisée par
-                  des Amiénois, construite sur les données ouvertes du réseau et la fiche horaire
-                  embarquée pour fonctionner sans réseau. Elle affiche aussi les vélos Vélam en
-                  temps réel.
+                  Une application publiée sur l’App&nbsp;Store, utilisée par des Amiénois,
+                  construite sur les données ouvertes du réseau et la fiche horaire embarquée pour
+                  fonctionner sans réseau. Elle affiche aussi les vélos Vélam en temps réel.
                 </p>
               </div>
 
@@ -192,18 +191,18 @@ export default function AmiensMobile() {
               <div className="section-tete">
                 <p className="etiquette">Ce que ça change</p>
                 <h2 id="t-pourquoi" className="t-h2">
-                  Vous parlez à la personne qui pilote et qui construit.
+                  Je pilote, et je construis.
                 </h2>
               </div>
               <div className="grille grille-3">
                 {[
                   [
                     'Pas d’intermédiaire',
-                    'Ce que vous dites en réunion arrive sans déformation jusqu’au code, parce que c’est la même personne qui écoute et qui développe.',
+                    'Ce que vous dites en réunion arrive sans déformation jusqu’au code, parce que c’est moi qui écoute et qui développe.',
                   ],
                   [
                     'Des arbitrages rapides',
-                    'Une question technique trouve sa réponse dans l’heure, parce que la même personne pilote le projet et écrit le code.',
+                    'Une question technique trouve sa réponse dans l’heure, parce que je pilote le projet et j’écris le code.',
                   ],
                   [
                     'Une limite assumée',
@@ -237,7 +236,7 @@ export default function AmiensMobile() {
                     href="/developpeur-freelance-amiens"
                     className="btn btn-secondaire btn-large"
                   >
-                    Chef de projet freelance à Amiens
+                    Chef de projet indépendant à Amiens{' '}
                   </Link>
                 </div>
               </div>

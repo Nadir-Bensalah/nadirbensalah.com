@@ -27,7 +27,7 @@ const faq = [
   },
   {
     q: 'Peut-on se rencontrer avant de s’engager ?',
-    r: 'Oui, et je le recommande pour un premier projet. Un café à Amiens ou un appel de trente minutes : dans les deux cas, l’objectif est de comprendre votre besoin et de vous dire honnêtement si je suis la bonne personne.',
+    r: 'Oui, et je le recommande pour un premier projet. Un café à Amiens ou un appel de trente minutes : dans les deux cas, l’objectif est de comprendre votre besoin et de voir si on peut travailler ensemble.',
   },
   {
     q: 'Faites-vous aussi des sites web ?',
@@ -101,18 +101,17 @@ export default function FreelanceAmiens() {
                 Accueil
               </Link>
               <span aria-hidden> › </span>
-              <span>Chef de projet freelance à Amiens</span>
+              <span>Chef de projet indépendant à Amiens</span>
             </nav>
 
             <div style={{ maxWidth: 740 }}>
               <p className="etiquette" style={{ marginBottom: 'var(--e-3)' }}>
                 Amiens · Hauts-de-France
               </p>
-              <h1 className="t-h1">Chef de projet et développeur freelance à Amiens.</h1>
+              <h1 className="t-h1">Chef de projet informatique indépendant à Amiens.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                Applications mobiles, plateformes web et outils métier sur mesure. Vous parlez
-                directement à la personne qui pilote et qui développe : pas de commercial, pas
-                d’intermédiaire, pas de sous-traitance.
+                Applications mobiles, plateformes web et outils métier sur mesure. Vous me parlez
+                directement : je pilote et je développe, sans intermédiaire ni sous-traitance.
               </p>
 
               <div
@@ -155,18 +154,17 @@ export default function FreelanceAmiens() {
               <p>
                 Une agence apporte une capacité : plusieurs personnes en parallèle, une continuité
                 si quelqu’un part, des compétences variées. C’est un vrai avantage sur les gros
-                projets, et je ne vais pas prétendre le contraire.
+                projets.
               </p>
               <p>
                 Ce que j’apporte est différent. Ce que vous dites arrive sans déformation jusqu’au
-                code, parce que la personne qui écoute est celle qui pilote et qui développe. Les
-                arbitrages techniques se prennent dans l’heure. Et quand quelque chose casse en
-                production, vous savez qui appeler.
+                code, parce que c’est moi qui écoute, qui pilote et qui développe. Les arbitrages
+                techniques se prennent dans l’heure. Et quand quelque chose casse en production,
+                vous savez qui appeler.
               </p>
               <p>
-                La contrepartie est réelle et je préfère l’annoncer : un projet qui demande cinq
-                développeurs simultanés ne se fait pas avec une seule personne, et je le dis avant
-                de commencer.
+                Un projet qui demande cinq développeurs en même temps ne se fait pas avec une seule
+                personne. Je le dis avant de commencer.
               </p>
 
               <h2>Être à Amiens, concrètement</h2>
@@ -222,8 +220,7 @@ export default function FreelanceAmiens() {
                 </h2>
                 <p className="t-lead" style={{ marginBottom: 'var(--e-5)' }}>
                   Décrivez-moi votre besoin en quelques lignes. Je réponds sous{' '}
-                  {disponibilite.delaiReponse}, et je vous dis franchement quand ce n’est pas pour
-                  moi.
+                  {disponibilite.delaiReponse}.
                 </p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--e-3)' }}>
                   <Link href="/contact" className="btn btn-principal btn-large">

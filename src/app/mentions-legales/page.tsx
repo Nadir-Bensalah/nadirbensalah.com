@@ -108,9 +108,9 @@ export default function MentionsLegales() {
                 <p>
                   Le choix que vous exprimez éventuellement dans la section « Qu’est-ce qui vous
                   amène ? » est conservé dans le stockage local de votre navigateur, sur votre
-                  appareil uniquement. Il sert à adapter un bouton.
+                  appareil uniquement.{' '}
                   {MESURE
-                    ? ' Pendant la visite, il accompagne aussi les statistiques de fréquentation décrites ci-dessous, sans jamais être relié à votre identité.'
+                    ? ' Pendant la visite, il accompagne les statistiques de fréquentation décrites ci-dessous, sans jamais être relié à votre identité.'
                     : ' Il n’est jamais transmis.'}{' '}
                   Vider les données du site dans votre navigateur l’efface.
                 </p>
@@ -170,15 +170,15 @@ export default function MentionsLegales() {
 
                 <h2>Polices de caractères</h2>
                 <p>
-                  Le site charge la police Inter depuis Google Fonts. Cette requête transmet votre
-                  adresse IP à Google. Si vous souhaitez l’éviter, un bloqueur de contenu suffit :
-                  le site reste entièrement lisible avec la police système de votre appareil.
+                  La police Inter est hébergée sur ce site. Son affichage n’envoie aucune donnée à
+                  un tiers.
                 </p>
 
                 <h2>Liens externes</h2>
                 <p>
-                  Ce site renvoie vers l’App&nbsp;Store, LinkedIn et capmedia.app. Je n’ai aucun
-                  contrôle sur le contenu ni sur les pratiques de ces services.
+                  Ce site renvoie vers d’autres sites : App&nbsp;Store, LinkedIn, GitHub,
+                  capmedia.app et les sites de certaines applications. Je n’ai aucun contrôle sur le
+                  contenu ni sur les pratiques de ces services.
                 </p>
               </div>
             </div>

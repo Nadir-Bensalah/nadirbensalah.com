@@ -75,11 +75,10 @@ Soit 144 rendus contrôlés à chaque passage.
 src/
   app/
     page.tsx                                 accueil
-    realisations/                            index + [slug] : les 8 études de cas
+    realisations/                            index + [slug] : les études de cas
     cdi/                                     pour un recruteur
     freelance/                               pour un client
-    recruter-developpeur/                    pour qui s'apprête à publier une offre
-    challenge/                               « donnez-moi un problème »
+    challenge/                               une question technique
     expertise-react-native/                  pilier d'expertise
     audit-application-react-native/          prestation à périmètre fermé
     developpeur-application-mobile-amiens/   cluster local

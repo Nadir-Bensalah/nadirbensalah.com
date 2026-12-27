@@ -36,7 +36,7 @@ const questions = [
   },
   {
     q: 'Avez-vous déjà travaillé en équipe et en entreprise ?',
-    r: 'Oui, deux ans chez Decayeux à Abbeville, dans une équipe de cinq, sur l’application Android qui tourne sur les écrans tactiles posés dans les halls d’immeubles, à côté des boîtes aux lettres connectées du fabricant. On y consulte la météo et les informations de la résidence, on ouvre sa boîte, on dépose ou on récupère un colis. Mon principal apport a été la refonte : le produit fonctionnait mais était lent et daté, et un écran mural ne pardonne pas l’attente, personne ne patiente devant un hall. J’ai repris l’interface et la fluidité de bout en bout, puis assuré le suivi en production. C’est un exercice très différent de celui de mes propres applications, où je suis à la fois celui qui demande et celui qui décide.',
+    r: 'Oui, deux ans chez Decayeux à Abbeville, dans une équipe de cinq, sur l’application Android qui tourne sur les écrans tactiles posés dans les halls d’immeubles, à côté des boîtes aux lettres connectées du fabricant. On y consulte la météo et les informations de la résidence, on ouvre sa boîte, on dépose ou on récupère un colis. Mon principal apport a été la refonte : j’ai repris l’interface et la fluidité de bout en bout, puis assuré le suivi en production. C’est un exercice très différent de celui de mes propres applications, où je suis à la fois celui qui demande et celui qui décide.',
   },
   {
     q: 'Comment arrivez-vous dans une équipe déjà constituée ?',
@@ -48,7 +48,7 @@ const questions = [
   },
   {
     q: 'Pourquoi un CDI, après avoir monté votre propre structure ?',
-    r: 'Parce que je veux piloter un produit plus gros que ce qu’une personne seule peut porter, avec une équipe autour. Des arbitrages discutés, des métiers que je ne couvre pas, et une autre échelle d’utilisateurs. Je souhaite conserver mes projets personnels, et définir clairement leur place avec mon futur employeur.',
+    r: 'Parce que je veux piloter un produit plus gros que ce qu’une personne seule peut porter, avec une équipe autour. Des arbitrages discutés, des métiers que je ne couvre pas, et une autre échelle d’utilisateurs. Je souhaite conserver mes projets personnels, et définir clairement leur place avec vous.',
   },
   {
     q: 'Comment utilisez-vous l’IA ?',

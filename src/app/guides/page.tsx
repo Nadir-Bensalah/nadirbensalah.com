@@ -65,10 +65,9 @@ export default function Guides() {
               <p className="etiquette" style={{ marginBottom: 'var(--e-3)' }}>
                 Guides
               </p>
-              <h1 className="t-h1">Ce qu’on apprend en publiant, on l’écrit.</h1>
+              <h1 className="t-h1">Ce que j’apprends en publiant, je l’écris.</h1>
               <p className="t-lead" style={{ marginTop: 'var(--e-4)' }}>
-                Pas de contenu générique : chaque guide part de quelque chose que mes applications
-                publiées m’ont réellement appris. Quand un chiffre est cité, sa source est dite.
+                Chaque guide part de quelque chose que mes applications publiées m’ont appris.
               </p>
             </div>
 

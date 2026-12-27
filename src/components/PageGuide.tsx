@@ -78,8 +78,12 @@ export default function PageGuide({
                   {guide.chapeau}
                 </p>
                 <p className="t-petit t-3" style={{ marginTop: 'var(--e-4)' }}>
-                  <time dateTime={guide.publieLe}>{dateFrCourte(guide.publieLe)}</time> ·{' '}
-                  {guide.minutes} min de lecture · {profil.nom}
+                  {guide.majLe ? 'Mis à jour le ' : ''}{' '}
+                  <time dateTime={guide.majLe ?? guide.publieLe}>
+                    {' '}
+                    {dateFrCourte(guide.majLe ?? guide.publieLe)}{' '}
+                  </time>{' '}
+                  · {guide.minutes} min de lecture · {profil.nom}
                 </p>
               </div>
             </div>
@@ -99,12 +103,12 @@ export default function PageGuide({
               Un projet qui ressemble à ça ?
             </h2>
             <p className="t-corps t-2" style={{ marginBottom: 'var(--e-5)' }}>
-              Décrivez-moi votre cas. Je vous réponds avec la manière dont je l’aborderais, sans
-              engagement.
+              Quelques lignes suffisent. Je vous réponds sous 24 h.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--e-3)' }}>
-              <Link href="/challenge" className="btn btn-principal">
-                Me soumettre un problème
+              <Link href="/contact" className="btn btn-principal">
+                {' '}
+                Me contacter{' '}
               </Link>
               <Link href="/realisations" className="btn btn-secondaire">
                 Voir toutes les applications

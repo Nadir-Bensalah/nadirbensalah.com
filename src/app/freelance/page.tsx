@@ -155,8 +155,8 @@ export default function Freelance() {
                   Un interlocuteur, pas une chaîne de sous-traitance.
                 </h2>
                 <p className="t-lead" style={{ maxWidth: 640 }}>
-                  Vous parlez à la personne qui pilote le projet, qui prend les décisions techniques
-                  et qui répond quand quelque chose casse.
+                  Je pilote le projet, je prends les décisions techniques et je réponds quand
+                  quelque chose casse.
                 </p>
               </div>
 
@@ -174,7 +174,7 @@ export default function Freelance() {
 
             <section className="section" aria-labelledby="t-vitrine">
               <div className="section-tete">
-                <p className="etiquette">La preuve</p>
+                <p className="etiquette">En ligne aujourd’hui</p>
                 <h2 id="t-vitrine" className="t-h2">
                   Ce que « jusqu’à la production » veut dire concrètement.
                 </h2>
@@ -231,7 +231,7 @@ export default function Freelance() {
                   Une précision utile
                 </p>
                 <h2 className="t-h3" style={{ marginBottom: 'var(--e-3)', fontSize: 22 }}>
-                  Ce site parle de la personne. Capmedia Digital porte l’activité.
+                  Vous travaillez avec moi. Capmedia Digital est mon enseigne.
                 </h2>
                 <p className="t-corps t-2" style={{ marginBottom: 'var(--e-4)' }}>
                   J’exerce sous l’enseigne {profil.enseigne}. C’est le cadre qui émet les devis et
@@ -346,15 +346,15 @@ export default function Freelance() {
                   Le premier échange ne coûte rien.
                 </h2>
                 <p className="t-lead" style={{ marginBottom: 'var(--e-5)' }}>
-                  Trente minutes pour comprendre ce que vous voulez construire, et vous dire
-                  honnêtement si je suis la bonne personne. Il m’arrive de répondre que non.
+                  Trente minutes pour comprendre ce que vous voulez construire, et vous dire comment
+                  je m’y prendrais.
                 </p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--e-3)' }}>
                   <Link href="/contact" className="btn btn-principal btn-large">
                     Parler de votre projet
                   </Link>
                   <Link href="/challenge" className="btn btn-secondaire btn-large">
-                    Me soumettre un problème d’abord
+                    Décrire un problème
                   </Link>
                 </div>
               </div>

@@ -181,10 +181,8 @@ export default function Audit() {
 
                 <div className="encadre encadre--astuce" style={{ marginTop: 'var(--e-5)' }}>
                   <div>
-                    <strong style={{ color: 'var(--texte)' }}>What the audit is not.</strong> It is
-                    not a proposal in disguise. If the report concludes your app is in good shape
-                    and needs nobody, that is what it will say. The report is yours, including to
-                    hand to somebody else for the work.
+                    <strong style={{ color: 'var(--texte)' }}>The report is yours.</strong> Hand it
+                    to whoever you like. If your app is in good shape, it will say so.
                   </div>
                 </div>
               </div>

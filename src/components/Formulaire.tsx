@@ -31,15 +31,79 @@ import { profil } from '@/content/profil';
 
 type Etat = 'saisie' | 'envoi' | 'succes' | 'erreur';
 
+/** Tout ce que le visiteur lit, dans la langue de la page. */
+const TEXTES = {
+  fr: {
+    titreChamp: 'Votre projet, ou votre proposition de poste',
+    placeholder:
+      'Pour un poste : l’intitulé, le lieu, l’équipe. Pour un projet : ce que le produit doit faire, pour qui, et pour quand.',
+    leurre: 'Ne pas remplir ce champ',
+    nom: 'Votre nom',
+    entreprise: 'Entreprise',
+    facultatif: '(facultatif)',
+    email: 'Votre e-mail',
+    erreurNom: 'Indiquez au moins votre prénom.',
+    erreurEmail: 'Cette adresse ne semble pas valide.',
+    erreurMessage: 'Quelques lignes de plus m’aideraient à vous répondre utilement.',
+    sujet: 'Message de',
+    recu: 'Message reçu.',
+    messagerieOuverte: 'Votre messagerie devrait s’être ouverte.',
+    suite: 'Je réponds sous 24 h. Si vous voulez ajouter quelque chose, écrivez à',
+    aEnvoyer:
+      'Le message est prêt, il ne reste qu’à l’envoyer. Si rien ne s’est ouvert, copiez votre texte ci-dessous et envoyez-le à',
+    copier: 'Copier le message',
+    copie: 'Message copié',
+    autre: 'Écrire un autre message',
+    revoir: 'Revoir le message',
+    envoi: 'Envoi en cours…',
+    ouverture: 'Ouverture de votre messagerie…',
+    envoyer: 'Envoyer',
+    preparer: 'Préparer l’e-mail',
+    noteDirect: 'Le message m’est envoyé directement. Je réponds sous 24 h.',
+    noteMessagerie: 'Le message s’ouvre dans votre messagerie. Rien n’est stocké sur ce site.',
+  },
+  en: {
+    titreChamp: 'The role, or the project',
+    placeholder: '',
+    leurre: 'Leave this field empty',
+    nom: 'Your name',
+    entreprise: 'Company',
+    facultatif: '(optional)',
+    email: 'Your email',
+    erreurNom: 'Please enter at least your first name.',
+    erreurEmail: 'This address does not look right.',
+    erreurMessage: 'A few more lines would help me answer properly.',
+    sujet: 'Message from',
+    recu: 'Message received.',
+    messagerieOuverte: 'Your email app should have opened.',
+    suite: 'I reply within a day. To add something, write to',
+    aEnvoyer:
+      'The message is ready, you only need to send it. If nothing opened, copy your text below and send it to',
+    copier: 'Copy the message',
+    copie: 'Message copied',
+    autre: 'Write another message',
+    revoir: 'Read the message again',
+    envoi: 'Sending…',
+    ouverture: 'Opening your email app…',
+    envoyer: 'Send',
+    preparer: 'Prepare the email',
+    noteDirect: 'Your message comes straight to me. I reply within a day.',
+    noteMessagerie: 'The message opens in your email app. Nothing is stored on this site.',
+  },
+} as const;
+
 export default function Formulaire({
   variante = 'contact',
-  titreChamp = 'Votre projet, ou votre proposition de poste',
-  placeholder = 'Décrivez votre besoin en quelques lignes : ce que le produit doit faire, pour qui, et sous quelle contrainte de temps.',
+  langue = 'fr',
+  titreChamp = TEXTES[langue].titreChamp,
+  placeholder = TEXTES[langue].placeholder,
 }: {
   variante?: 'contact' | 'challenge';
+  langue?: 'fr' | 'en';
   titreChamp?: string;
   placeholder?: string;
 }) {
+  const txt = TEXTES[langue];
   const [etat, setEtat] = useState<Etat>('saisie');
 
   // Une cle Web3Forms permet l'envoi reel ; sans elle on ouvre la messagerie.
@@ -73,11 +137,9 @@ export default function Formulaire({
     const email = String(donnees.get('email') || '').trim();
     const message = String(donnees.get('message') || '').trim();
 
-    if (nom.length < 2) e.nom = 'Indiquez au moins votre prénom.';
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))
-      e.email = 'Cette adresse ne semble pas valide.';
-    if (message.length < 20)
-      e.message = 'Quelques lignes de plus m’aideraient à vous répondre utilement.';
+    if (nom.length < 2) e.nom = txt.erreurNom;
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) e.email = txt.erreurEmail;
+    if (message.length < 20) e.message = txt.erreurMessage;
 
     return e;
   };
@@ -131,7 +193,7 @@ export default function Formulaire({
     const sujet =
       variante === 'challenge'
         ? `Un problème à regarder : ${nom}${entreprise ? ` (${entreprise})` : ''}`
-        : `Projet : ${nom}${entreprise ? ` (${entreprise})` : ''}`;
+        : `${txt.sujet} ${nom}${entreprise ? ` (${entreprise})` : ''}`;
 
     const corps = [message, '', '--', `${nom}${entreprise ? ` · ${entreprise}` : ''}`, email].join(
       '\n'
@@ -221,29 +283,14 @@ export default function Formulaire({
       >
         <div>
           <p className="t-h3" style={{ marginBottom: 'var(--e-2)' }}>
-            {envoiReel ? 'Message reçu.' : 'Votre messagerie devrait s’être ouverte.'}
+            {envoiReel ? txt.recu : txt.messagerieOuverte}
           </p>
           <p className="t-corps t-2" style={{ marginBottom: 'var(--e-4)' }}>
-            {envoiReel ? (
-              <>
-                Je réponds sous 24 heures, y compris pour dire que ce n’est pas pour moi. Si vous
-                voulez ajouter quelque chose, écrivez directement à{' '}
-                <a href={`mailto:${profil.email}`} style={{ fontWeight: 600 }}>
-                  {profil.email}
-                </a>
-                .
-              </>
-            ) : (
-              <>
-                Le message est pré-rempli : il ne reste qu’à l’envoyer. Si rien ne s’est ouvert,
-                votre appareil n’a probablement pas de logiciel de messagerie configuré. Dans ce
-                cas, récupérez votre texte ci-dessous et envoyez-le à{' '}
-                <a href={`mailto:${profil.email}`} style={{ fontWeight: 600 }}>
-                  {profil.email}
-                </a>
-                .
-              </>
-            )}
+            {envoiReel ? txt.suite : txt.aEnvoyer}{' '}
+            <a href={`mailto:${profil.email}`} style={{ fontWeight: 600 }}>
+              {profil.email}
+            </a>
+            .
           </p>
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--e-3)' }}>
@@ -261,7 +308,7 @@ export default function Formulaire({
                 }
               }}
             >
-              {copie ? 'Message copié' : 'Copier mon message'}
+              {copie ? txt.copie : txt.copier}
             </button>
             <button
               type="button"
@@ -273,13 +320,13 @@ export default function Formulaire({
                 setEtat('saisie');
               }}
             >
-              Écrire un autre message
+              {txt.autre}
             </button>
           </div>
 
           <details style={{ marginTop: 'var(--e-4)' }}>
             <summary className="t-petit t-2" style={{ cursor: 'pointer' }}>
-              Revoir mon message
+              {txt.revoir}
             </summary>
             <pre
               className="ph-no-capture"
@@ -317,7 +364,7 @@ export default function Formulaire({
         aria-hidden
         style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, overflow: 'hidden' }}
       >
-        <label htmlFor={`site-${variante}`}>Ne pas remplir ce champ</label>
+        <label htmlFor={`site-${variante}`}>{txt.leurre}</label>
         <input
           ref={leurre}
           id={`site-${variante}`}
@@ -337,7 +384,7 @@ export default function Formulaire({
       >
         <div>
           <label className="etiquette-champ" htmlFor={`nom-${variante}`}>
-            Votre nom
+            {txt.nom}
           </label>
           <input
             id={`nom-${variante}`}
@@ -363,7 +410,7 @@ export default function Formulaire({
 
         <div>
           <label className="etiquette-champ" htmlFor={`entreprise-${variante}`}>
-            Entreprise <span className="t-3">(facultatif)</span>
+            {txt.entreprise} <span className="t-3">{txt.facultatif}</span>
           </label>
           <input
             id={`entreprise-${variante}`}
@@ -377,7 +424,7 @@ export default function Formulaire({
 
       <div>
         <label className="etiquette-champ" htmlFor={`email-${variante}`}>
-          Votre e-mail
+          {txt.email}
         </label>
         <input
           id={`email-${variante}`}
@@ -432,16 +479,14 @@ export default function Formulaire({
         <button type="submit" className="btn btn-principal btn-large" disabled={etat === 'envoi'}>
           {etat === 'envoi'
             ? envoiDirect
-              ? 'Envoi en cours…'
-              : 'Ouverture de votre messagerie…'
+              ? txt.envoi
+              : txt.ouverture
             : envoiDirect
-              ? 'Envoyer'
-              : 'Préparer l’e-mail'}
+              ? txt.envoyer
+              : txt.preparer}
         </button>
         <p className="t-petit t-3" style={{ maxWidth: 340 }}>
-          {envoiDirect
-            ? 'Le message m’est envoyé directement. Je réponds sous 24 heures ouvrées.'
-            : 'Le message s’ouvre dans votre messagerie. Rien n’est stocké sur ce site.'}
+          {envoiDirect ? txt.noteDirect : txt.noteMessagerie}
         </p>
       </div>
     </form>

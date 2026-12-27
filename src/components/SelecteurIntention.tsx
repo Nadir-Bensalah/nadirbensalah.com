@@ -32,21 +32,21 @@ const portes: {
 }[] = [
   {
     cle: 'recrute',
-    libelle: 'Je recrute',
+    libelle: 'Vous recrutez',
     sous: 'Poste, CDI, mission longue',
     href: '/cdi',
     mesure: 'recruteur',
   },
   {
     cle: 'projet',
-    libelle: 'J’ai un projet',
+    libelle: 'Vous avez un projet',
     sous: 'Une application à construire',
     href: '/freelance',
     mesure: 'projet',
   },
   {
     cle: 'travaux',
-    libelle: 'Je regarde son travail',
+    libelle: 'Vous voulez voir mon travail',
     sous: 'Ce qui est déjà en ligne',
     href: '/realisations',
     mesure: 'portfolio',
@@ -87,8 +87,7 @@ export default function SelecteurIntention() {
           Qu’est-ce qui vous amène ?
         </h2>
         <p className="t-lead" style={{ maxWidth: 560 }}>
-          Trois portes vers la même personne. Aucune n’est obligatoire : tout est lisible en
-          défilant.
+          Choisissez, ou continuez simplement à lire.
         </p>
       </div>
 

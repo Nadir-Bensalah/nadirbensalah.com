@@ -31,6 +31,10 @@ RewriteRule ^cv-numerique/(.*)$ / [R=301,L]
 # l'occasion d'une conversation. Les anciens liens menent au contact.
 RewriteRule ^assets/cv/(.*)$ /contact [R=302,L]
 
+# « Avant de publier votre offre » : la page faisait la lecon au recruteur.
+# La page Recrutement dit la meme chose en mieux.
+RewriteRule ^recruter-developpeur/?$ /cdi [R=302,L]
+
 # Portfolio et etudes de cas -> les realisations
 RewriteRule ^projets/?$ /realisations [R=301,L]
 RewriteRule ^etudes-de-cas/?$ /realisations [R=301,L]

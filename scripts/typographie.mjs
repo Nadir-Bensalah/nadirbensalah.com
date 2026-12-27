@@ -8,7 +8,7 @@
  * React réafficherait toute la page.
  */
 
-import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
 const racine = decodeURIComponent(new URL('..', import.meta.url).pathname);
@@ -43,6 +43,11 @@ function corriger(texte) {
       .replace(/ +»/g, `${INSECABLE}»`)
   );
 }
+
+// Le gabarit des pages de prospection sert à écrire, pas à être lu : Next exige
+// de le produire tant qu'aucune entreprise n'est déclarée, on le retire ici.
+for (const reste of ['hello/exemple.html', 'hello/exemple.txt', 'hello/exemple'])
+  if (existsSync(join(sortie, reste))) rmSync(join(sortie, reste), { recursive: true });
 
 const oublis = [];
 let langCorriges = 0;
